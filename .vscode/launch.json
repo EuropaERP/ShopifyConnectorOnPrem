@@ -2,11 +2,11 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Your own server",
+            "name": "Docker bcde",
             "request": "launch",
             "type": "al",
             "environmentType": "OnPrem",
-            "server": "http://bcserver",
+            "server": "http://bcde",
             "serverInstance": "BC",
             "authentication": "UserPassword",
             "startupObjectId": 22,
