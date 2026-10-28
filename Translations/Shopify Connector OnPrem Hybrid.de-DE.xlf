@@ -7845,23 +7845,20 @@
         </trans-unit>
         <trans-unit id="Codeunit 187207760 - NamedType 1521153057" size-unit="char" translate="yes" xml:space="preserve">
           <source>Automatic posting is enabled, but the journal template or journal batch is not configured.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Die automatische Buchung ist aktiviert, aber die Journalvorlage oder das Journalblatt ist nicht eingerichtet.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Auto Post Transactions - NamedType IncompleteSetupReasonLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - NamedType 2691353701" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify inventory sync for shop(s) %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Shopify-Lagerbestandssynchronisierung für Shop(s) %1</target>
           <note from="Developer" annotates="general" priority="2">%1 = Shopify shop code filter</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - NamedType InventorySyncDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - NamedType 1260200424" size-unit="char" translate="yes" xml:space="preserve">
           <source>You need to add items to Shopify first, do you want to do it now?</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Sie müssen zuerst Artikel zu Shopify hinzufügen. Möchten Sie dies jetzt tun?</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - NamedType NothingToSyncErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - NamedType 4037992571" size-unit="char" translate="yes" xml:space="preserve">
@@ -7878,44 +7875,38 @@
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - NamedType 1016867246" size-unit="char" translate="yes" xml:space="preserve">
           <source>Payouts</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Auszahlungen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - NamedType PayoutsSyncTypeTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - NamedType 2486270888" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify price sync for shop(s) %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Shopify-Preissynchronisierung für Shop(s) %1</target>
           <note from="Developer" annotates="general" priority="2">%1 = Shopify shop code filter</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - NamedType PriceSyncDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - NamedType 1237995508" size-unit="char" translate="yes" xml:space="preserve">
           <source>Product Images</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Produktbilder</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - NamedType ProductImagesSyncTypeTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - NamedType 3777908574" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify product sync for shop(s) %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Shopify-Produktsynchronisierung für Shop(s) %1</target>
           <note from="Developer" annotates="general" priority="2">%1 = Shopify shop code filter</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - NamedType ProductSyncDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - NamedType 2275570571" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify Sync of %1 for shop(s) %2</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Shopify-Synchronisierung von %1 für Shop(s) %2</target>
           <note from="Developer" annotates="general" priority="2">%1 = Synchronization Tyep, %2 = Synchronization Code</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - NamedType SyncDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 2717161398 - NamedType 2243336807" size-unit="char" translate="yes" xml:space="preserve">
           <source>Catalog Prices</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Katalogpreise</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - Method CatalogPricesSync - NamedType SyncTypeLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 2431936140 - NamedType 2243336807" size-unit="char" translate="yes" xml:space="preserve">
@@ -7928,9 +7919,8 @@
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 1828844537 - NamedType 2243336807" size-unit="char" translate="yes" xml:space="preserve">
           <source>Countries</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Länder</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - Method CountrySync - NamedType SyncTypeLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 2509146015 - NamedType 2243336807" size-unit="char" translate="yes" xml:space="preserve">
@@ -7949,30 +7939,26 @@
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 2832481531 - NamedType 888996426" size-unit="char" translate="yes" xml:space="preserve">
           <source>Job Queue started for: %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Aufgabenwarteschlange gestartet für: %1</target>
           <note from="Developer" annotates="general" priority="2">%1 = Synchronization Description</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - Method EnqueueJobEntry - NamedType SyncStartMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 2832481531 - NamedType 2998275722" size-unit="char" translate="yes" xml:space="preserve">
           <source>Show log info</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Protokollinformationen anzeigen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - Method EnqueueJobEntry - NamedType ShowLogMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 2832481531 - NamedType 2820409318" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify Background Sync Notification</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Shopify-Hintergrundsynchronisierungsbenachrichtigung</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - Method EnqueueJobEntry - NamedType NotificationNameTok</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 2832481531 - NamedType 576114730" size-unit="char" translate="yes" xml:space="preserve">
           <source>Show notification when user starts synchronization jobs in background</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Benachrichtigung anzeigen, wenn der Benutzer Synchronisierungsaufträge im Hintergrund startet</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - Method EnqueueJobEntry - NamedType DescriptionTok</note>
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 2832481531 - NamedType 942182862" size-unit="char" translate="yes" xml:space="preserve">
@@ -7984,317 +7970,272 @@
         </trans-unit>
         <trans-unit id="Codeunit 4014190514 - Method 1398042539 - NamedType 3417653324" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify order sync of orders: %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Shopify-Auftragssynchronisierung der Aufträge: %1</target>
           <note from="Developer" annotates="general" priority="2">%1 = Shop Code filter</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Background Syncs - Method OrderSync - NamedType SyncDescriptionMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 3521469783 - NamedType 2164942842" size-unit="char" translate="yes" xml:space="preserve">
           <source>Not Supported</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Nicht unterstützt</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy BC Document Type Convert - NamedType NotSupportedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1550130331 - NamedType 2319957109" size-unit="char" translate="yes" xml:space="preserve">
           <source>Bulk operation failed</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Massenoperation fehlgeschlagen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Bulk Operation API - NamedType BulkOperationFailedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 393738779 - NamedType 4127518601" size-unit="char" translate="yes" xml:space="preserve">
           <source>A bulk request was sent to Shopify. You can check the status of the synchronization in the Shopify Bulk Operations page.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Eine Massenanforderung wurde an Shopify gesendet. Sie können den Status der Synchronisierung auf der Seite „Shopify-Massenoperationen“ überprüfen.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Bulk Operation Mgt. - NamedType BulkOperationCreatedLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 393738779 - NamedType 4177491735" size-unit="char" translate="yes" xml:space="preserve">
           <source>You must sign in with a Business Central licensed user to enable the feature.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Sie müssen sich mit einem Business Central-lizenzierten Benutzer anmelden, um die Funktion zu aktivieren.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Bulk Operation Mgt. - NamedType InvalidUserErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1829948211 - NamedType 1981706351" size-unit="char" translate="yes" xml:space="preserve">
           <source>Update product image</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Produktbild aktualisieren</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Bulk UpdateProductImage - NamedType NameLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 435242949 - NamedType 1981706351" size-unit="char" translate="yes" xml:space="preserve">
           <source>Update product price</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Produktpreis aktualisieren</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Bulk UpdateProductPrice - NamedType NameLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 435242949 - NamedType 948625541" size-unit="char" translate="yes" xml:space="preserve">
           <source>The product price update was reverted because Shopify did not confirm the update.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Die Aktualisierung des Produktpreises wurde rückgängig gemacht, da Shopify die Aktualisierung nicht bestätigt hat.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Bulk UpdateProductPrice - NamedType PriceSyncRevertedLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 435242949 - NamedType 498162747" size-unit="char" translate="yes" xml:space="preserve">
           <source>The product price update was reverted because Shopify returned an error: %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Die Aktualisierung des Produktpreises wurde rückgängig gemacht, da Shopify einen Fehler zurückgegeben hat: %1</target>
           <note from="Developer" annotates="general" priority="2">%1 = the error message returned by Shopify</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Bulk UpdateProductPrice - NamedType PriceSyncRevertedWithErrorLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 517312657 - NamedType 896014342" size-unit="char" translate="yes" xml:space="preserve">
           <source>Catalog is not found.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Katalog nicht gefunden.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Catalog API - NamedType CatalogNotFoundLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 517312657 - NamedType 1203993491" size-unit="char" translate="yes" xml:space="preserve">
           <source>Catalog currency does not match with Shopify. Reimport the catalog.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Die Katalogwährung stimmt nicht mit Shopify überein. Importieren Sie den Katalog erneut.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Catalog API - NamedType CurrencyMismatchLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - NamedType 3191534689" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Shopify Admin API used by your current Shopify connector is no longer supported. To continue using the Shopify connector, please upgrade the Shopify connector and your Business Central environment.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Die von Ihrem aktuellen Shopify-Connector verwendete Shopify Admin API wird nicht mehr unterstützt. Aktualisieren Sie den Shopify-Connector und Ihre Business Central-Umgebung, um den Connector weiterhin zu verwenden.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - NamedType ApiVersionOutOfSupportErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - NamedType 2464839344" size-unit="char" translate="yes" xml:space="preserve">
           <source>Importing data to your Shopify shop is not enabled, do you want to go to shop card to enable?</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Der Datenimport in Ihren Shopify-Shop ist nicht aktiviert. Möchten Sie zur Shopkarte wechseln, um ihn zu aktivieren?</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - NamedType OutgoingRequestsNotEnabledConfirmLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - NamedType 4198223611" size-unit="char" translate="yes" xml:space="preserve">
           <source>Importing data to your Shopify shop is not enabled, navigate to shop card to enable.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Der Datenimport in Ihren Shopify-Shop ist nicht aktiviert. Wechseln Sie zur Shopkarte, um ihn zu aktivieren.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - NamedType OutgoingRequestsNotEnabledErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - NamedType 3973276347" size-unit="char" translate="yes" xml:space="preserve">
           <source>Request length exceeded Shopify API limit. This may be due to longer marketing text or embed images.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Die Anforderungslänge überschreitet das Shopify-API-Limit. Dies kann an längeren Marketingtexten oder eingebetteten Bildern liegen.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - NamedType ProductCreateQueryParamTooLongErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - NamedType 2820535834" size-unit="char" translate="yes" xml:space="preserve">
           <source>Request length exceeded Shopify API limit.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Die Anforderungslänge überschreitet das Shopify-API-Limit.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - NamedType QueryParamTooLongErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - Method 2453499666 - NamedType 1006015826" size-unit="char" translate="yes" xml:space="preserve">
           <source>Error(s) on Shopify:\ \%1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Fehler in Shopify:\ \%1</target>
           <note from="Developer" annotates="general" priority="2">%1 = Errors from json structure.</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - Method ExecuteGraphQL - NamedType ErrorOnShopifyErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - Method 2453499666 - NamedType 4188303008" size-unit="char" translate="yes" xml:space="preserve">
           <source>The response from Shopify contains no JSON. \Requested: %1 \Response: %2</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Die Antwort von Shopify enthält kein JSON. \Angefordert: %1 \Antwort: %2</target>
           <note from="Developer" annotates="general" priority="2">%1 = The request = %2 = Received data</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - Method ExecuteGraphQL - NamedType NoJsonErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - Method 790627987 - NamedType 2476648613" size-unit="char" translate="yes" xml:space="preserve">
           <source>No Access token for the store "%1".\Please request an access token for this store.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Kein Zugriffstoken für den Shop "%1" vorhanden.\Bitte fordern Sie ein Zugriffstoken für diesen Shop an.</target>
           <note from="Developer" annotates="general" priority="2">%1 = Store</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - Method GetAccessToken - NamedType NoAccessTokenErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - Method 790627987 - NamedType 4099524215" size-unit="char" translate="yes" xml:space="preserve">
           <source>The application scope is changed, please request a new access token for the store "%1".</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Der Anwendungsbereich wurde geändert. Fordern Sie bitte ein neues Zugriffstoken für den Shop "%1" an.</target>
           <note from="Developer" annotates="general" priority="2">%1 = Store</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - Method GetAccessToken - NamedType ChangedScopeErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3264013301 - Method 2298995258 - NamedType 3831279510" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer %1 is already exported as a company</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Debitor %1 wurde bereits als Unternehmen exportiert.</target>
           <note from="Developer" annotates="general" priority="2">%1 = Customer No.</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Company API - Method CreateCompanyLocation - NamedType CustomerAlreadyExportedCompanyLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 3264013301 - Method 2298995258 - NamedType 575784916" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer %1 is already exported as a location</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Debitor %1 wurde bereits als Standort exportiert.</target>
           <note from="Developer" annotates="general" priority="2">%1 = Customer No.</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Company API - Method CreateCompanyLocation - NamedType CustomerAlreadyExportedLocationLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 3264013301 - Method 2788675858 - NamedType 2108178444" size-unit="char" translate="yes" xml:space="preserve">
           <source>Wrong updated Customer Id</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Falsche aktualisierte Debitoren-ID</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Company API - Method UpdateCompany - NamedType UpdateCustIdErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1226522961 - NamedType 941975321" size-unit="char" translate="yes" xml:space="preserve">
           <source>A company with the same external ID %1 already exists in Shopify.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Ein Unternehmen mit derselben externen ID %1 ist bereits in Shopify vorhanden.</target>
           <note from="Developer" annotates="general" priority="2">%1 - External ID</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Company Export - NamedType CompanyWithExternalIdExistsLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1226522961 - NamedType 2793795909" size-unit="char" translate="yes" xml:space="preserve">
           <source>Company already exists with the same e-mail or phone.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Ein Unternehmen mit derselben E-Mail-Adresse oder Telefonnummer ist bereits vorhanden.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Company Export - NamedType CompanyWithPhoneNoOrEmailExistsLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1226522961 - NamedType 3794962629" size-unit="char" translate="yes" xml:space="preserve">
           <source>Can not export customer %1 %2. The length of the string is %3, but it must be less than or equal to %4 characters. Value: %5, field: %6</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Debitor %1 %2 kann nicht exportiert werden. Die Zeichenfolgenlänge beträgt %3, muss jedoch kleiner oder gleich %4 Zeichen sein. Wert: %5, Feld: %6</target>
           <note from="Developer" annotates="general" priority="2">%1 - Customer No., %2 - Customer Name, %3 - Length, %4 - Max Length, %5 - Value, %6 - Field Name</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Company Export - NamedType CountyCodeTooLongLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1226522961 - NamedType 947511911" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer (Company) has no e-mail address.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Dem Debitor (Unternehmen) fehlt eine E-Mail-Adresse.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Company Export - NamedType EmptyEmailAddressLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 3406775960 - NamedType 4227065835" size-unit="char" translate="yes" xml:space="preserve">
           <source>No location was found for Shopify company id: %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Für die Shopify-Unternehmens-ID %1 wurde kein Standort gefunden.</target>
           <note from="Developer" annotates="general" priority="2">Shopify should not be translated. %1 = Shopify company id</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Create Customer - NamedType NoLocationErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 405707476 - Method 1200565697 - NamedType 1441689503" size-unit="char" translate="yes" xml:space="preserve">
           <source>The product has more than one option. Items cannot be added as variants to a product with multiple options.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Das Produkt hat mehr als eine Option. Artikeln können Produkten mit mehreren Optionen nicht als Varianten hinzugefügt werden.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Create Item As Variant - Method CheckProductAndShopSettings - NamedType MultipleOptionsErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 405707476 - Method 1200565697 - NamedType 4035870686" size-unit="char" translate="yes" xml:space="preserve">
           <source>Items cannot be added as variants to a product with the "%1" setting enabled for this store.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Artikeln können Produkten nicht als Varianten hinzugefügt werden, wenn für diesen Shop die Einstellung "%1" aktiviert ist.</target>
           <note from="Developer" annotates="general" priority="2">%1 - UoM as Variant field caption</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Create Item As Variant - Method CheckProductAndShopSettings - NamedType UOMAsVariantEnabledErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 405707476 - Method 3157630453 - NamedType 1033474708" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item cannot be added as variant because the Shopify product option "%1" does not have a corresponding Item Attribute marked as "As Option" assigned to the parent Item.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Der Artikel kann nicht als Variante hinzugefügt werden, da der Shopify-Produktoption "%1" kein entsprechendes Artikelattribut mit der Zuweisung „Als Option“ für den übergeordneten Artikel zugeordnet ist.</target>
           <note from="Developer" annotates="general" priority="2">%1 - Shopify Option Name</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Create Item As Variant - Method VerifyProductOptionsMatchesItemAttributes - NamedType MissingItemAttributeErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1620596317 - NamedType 901227454" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item variant is blocked or sales blocked.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Artikelvariante ist gesperrt oder für Verkauf gesperrt.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Create Product - NamedType ItemVariantIsBlockedLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 2349140940 - Method 3548814004 - NamedType 3332535275" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cash rounding</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Barzahlungsrundung</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Create Sales Doc. Refund - Method CreateRoundingLine - NamedType CashRoundingLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 2349140940 - Method 2704382843 - NamedType 185678121" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify Order No.: %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Shopify-Auftragsnr.: %1</target>
           <note from="Developer" annotates="general" priority="2">%1 = Order No.</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Create Sales Doc. Refund - Method CreateSalesLines - NamedType ShopifyOrderNoLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1627249452 - Method 1907671471 - NamedType 2108178444" size-unit="char" translate="yes" xml:space="preserve">
           <source>Wrong updated Customer Id</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Falsche aktualisierte Debitoren-ID</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Customer API - Method UpdateCustomer - NamedType UpdateCustIdErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1627249452 - Method 1907671471 - NamedType 3133181926" size-unit="char" translate="yes" xml:space="preserve">
           <source>Wrong updated Address Id</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Falsche aktualisierte Adress-ID</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Customer API - Method UpdateCustomer - NamedType UpdateAddrIdErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 819387808 - NamedType 3794962629" size-unit="char" translate="yes" xml:space="preserve">
           <source>Can not export customer %1 %2. The length of the string is %3, but it must be less than or equal to %4 characters. Value: %5, field: %6</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Debitor %1 %2 kann nicht exportiert werden. Die Zeichenfolgenlänge beträgt %3, muss jedoch kleiner oder gleich %4 Zeichen sein. Wert: %5, Feld: %6</target>
           <note from="Developer" annotates="general" priority="2">%1 - Customer No., %2 - Customer Name, %3 - Length, %4 - Max Length, %5 - Value, %6 - Field Name</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Customer Export - NamedType CountyCodeTooLongLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 819387808 - NamedType 1844324340" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer already exists with the same e-mail or phone.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Ein Debitor mit derselben E-Mail-Adresse oder Telefonnummer ist bereits vorhanden.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Customer Export - NamedType CustomerWithPhoneNoOrEmailExistsLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 819387808 - NamedType 947511911" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer has no e-mail address.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Dem Debitor fehlt eine E-Mail-Adresse.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Customer Export - NamedType EmptyEmailAddressLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1182597485 - NamedType 1234659205" size-unit="char" translate="yes" xml:space="preserve">
           <source>No corresponding fulfillment lines found.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Es wurden keine entsprechenden Fulfillmentzeilen gefunden.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Export Shipments - NamedType NoCorrespondingFulfillmentLinesLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1182597485 - NamedType 2511263624" size-unit="char" translate="yes" xml:space="preserve">
           <source>Fulfillment was not created in Shopify.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Fulfillment wurde in Shopify nicht erstellt.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Export Shipments - NamedType NoFulfillmentCreatedInShopifyLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 1826365182" size-unit="char" translate="yes" xml:space="preserve">
           <source>Business Central includes an integration to Shopify that will make your online trade a breeze. See this video to learn how.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Business Central bietet eine Integration mit Shopify, die Ihren Onlinehandel ganz einfach macht. In diesem Video erfahren Sie, wie das funktioniert.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType BusinessCentralLovesShopifyDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 1957669498" size-unit="char" translate="yes" xml:space="preserve">
           <source>Business Central loves Shopify</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Business Central liebt Shopify</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType BusinessCentralLovesShopifyShortTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 254904384" size-unit="char" translate="yes" xml:space="preserve">
           <source>Grow your business with Business Central</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Wachsen Sie mit Business Central</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType BusinessCentralLovesShopifyTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 1210680421" size-unit="char" translate="yes" xml:space="preserve">
           <source>Check that we got your company name and other basic information right.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Überprüfen Sie, ob Ihr Unternehmensname und weitere grundlegende Informationen korrekt sind.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType CompanyDetailsDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 4248572601" size-unit="char" translate="yes" xml:space="preserve">
@@ -8306,163 +8247,140 @@
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 3996511911" size-unit="char" translate="yes" xml:space="preserve">
           <source>Check your company details</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Überprüfen Sie Ihre Unternehmensdetails</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType CompanyDetailsTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 288678031" size-unit="char" translate="yes" xml:space="preserve">
           <source>Easily set basic connection and synchronization settings. You can control how data flows to and from your shop on Shopify.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Richten Sie ganz einfach grundlegende Verbindungs- und Synchronisierungseinstellungen ein. Sie können steuern, wie Daten zu Ihrem Shopify-Shop und von dort übertragen werden.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ConnectYourShopDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 1699432365" size-unit="char" translate="yes" xml:space="preserve">
           <source>Check out how easy it is to set up the connection to Shopify. Here we connect and import your shop data. Your live shop will be untouched. Try it out!</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Sehen Sie, wie einfach die Verbindung mit Shopify eingerichtet wird. Hier verbinden wir Ihren Shop und importieren die Shopdaten. Ihr Live-Shop bleibt davon unberührt. Probieren Sie es aus!</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ConnectYourShopEvalDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 689624097" size-unit="char" translate="yes" xml:space="preserve">
           <source>Connect your shop</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Shop verbinden</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ConnectYourShopEvalShortTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 3767689775" size-unit="char" translate="yes" xml:space="preserve">
           <source>Connect to Shopify and import data</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Mit Shopify verbinden und Daten importieren</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ConnectYourShopEvalTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 1655242555" size-unit="char" translate="yes" xml:space="preserve">
           <source>Connect your shop</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Shop verbinden</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ConnectYourShopShortTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 780632541" size-unit="char" translate="yes" xml:space="preserve">
           <source>Get started with Shopify</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Erste Schritte mit Shopify</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ConnectYourShopTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 3784804491" size-unit="char" translate="yes" xml:space="preserve">
           <source>Products you import from Shopify are called items in Business Central. You can find them on the Items page. When you're using a demo company, you can import up to 25 items.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Produkte, die Sie aus Shopify importieren, werden in Business Central als Artikel bezeichnet. Sie finden sie auf der Seite „Artikel“. In einem Demomandanten können Sie bis zu 25 Artikel importieren.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ItemListDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 546057423" size-unit="char" translate="yes" xml:space="preserve">
           <source>View imported products</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Importierte Produkte anzeigen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ItemListShortTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 3975467153" size-unit="char" translate="yes" xml:space="preserve">
           <source>View imported data from your store</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Importierte Daten aus Ihrem Shop anzeigen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ItemListTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 1302139209" size-unit="char" translate="yes" xml:space="preserve">
           <source>We have gathered a lot of great resources for you to start learning Business Central. Start your learning journey here.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Wir haben viele hilfreiche Ressourcen zusammengestellt, mit denen Sie Business Central kennenlernen können. Beginnen Sie Ihre Lernreise hier.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType LearnBusinessCentralDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 3384087653" size-unit="char" translate="yes" xml:space="preserve">
           <source>Learn Business Central</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Business Central kennenlernen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType LearnBusinessCentralShortTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 1316971859" size-unit="char" translate="yes" xml:space="preserve">
           <source>Learn Business Central on your own</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Business Central selbstständig kennenlernen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType LearnBusinessCentralTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 2748531768" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Signup Context and shopify url don't match.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Der Signup-Kontext und die Shopify-URL stimmen nicht überein.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType ShopifyShopUrlMismatchErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 3664766187" size-unit="char" translate="yes" xml:space="preserve">
           <source>If you are ready to buy, you can find a Business Central reseller here. If you have already licensed a subscription you can also find help for more setup here.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Wenn Sie zum Kauf bereit sind, finden Sie hier einen Business Central-Reseller. Wenn Sie bereits ein Abonnement lizenziert haben, finden Sie hier auch weitere Hilfe zur Einrichtung.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType TakeTheNextStepDescriptionTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 2881635631" size-unit="char" translate="yes" xml:space="preserve">
           <source>Take the next step</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Machen Sie den nächsten Schritt</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType TakeTheNextStepShortTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2066436824 - NamedType 197616241" size-unit="char" translate="yes" xml:space="preserve">
           <source>Ready to buy or need help?</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Möchten Sie kaufen oder benötigen Sie Hilfe?</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Guided Experience - NamedType TakeTheNextStepTitleTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 1942462425 - NamedType 2668539883" size-unit="char" translate="yes" xml:space="preserve">
           <source>The order has already been processed in Business Central, but an edition was received from Shopify. Changes were not propagated to the processed order in Business Central. Update the processed documents to match the received data from Shopify.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Der Auftrag wurde bereits in Business Central verarbeitet, aber Shopify hat eine Ergänzung empfangen. Änderungen wurden nicht an den verarbeiteten Auftrag in Business Central weitergegeben. Aktualisieren Sie die verarbeiteten Belege, damit sie den empfangenen Daten aus Shopify entsprechen.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Import Order - NamedType ProcessedConflictErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2037603842 - Method 2608129873 - NamedType 4032607691" size-unit="char" translate="yes" xml:space="preserve">
           <source>Inventory update skipped after retry due to %1 error</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Lagerbestandsaktualisierung nach erneutem Versuch aufgrund des Fehlers %1 übersprungen</target>
           <note from="Developer" annotates="general" priority="2">%1 = Error code</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Inventory API - Method LogSkippedInventoryUpdate - NamedType SkippedMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 1710206422 - Method 2331973957 - NamedType 2851628066" size-unit="char" translate="yes" xml:space="preserve">
           <source>No implementation for fieldtype: "%1".</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Keine Implementierung für Feldtyp: "%1".</target>
           <note from="Developer" annotates="general" priority="2">%1 = Field type</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Json Helper - Method GetValueIntoField - NamedType NotImplementedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1710206422 - Method 3754832518 - NamedType 2851628066" size-unit="char" translate="yes" xml:space="preserve">
           <source>No implementation for fieldtype: "%1".</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>Keine Implementierung für Feldtyp: "%1".</target>
           <note from="Developer" annotates="general" priority="2">%1 = TokenPath</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Json Helper - Method GetValueIntoFieldWithValidation - NamedType NotImplementedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3706164926 - NamedType 3543735268" size-unit="char" translate="yes" xml:space="preserve">
           <source>API Version: %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>API-Version: %1</target>
           <note from="Developer" annotates="general" priority="2">%1 = API version</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Log Entries - NamedType ApiVersionLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 3706164926 - NamedType 4030770184" size-unit="char" translate="yes" xml:space="preserve">
           <source>App: Dynamics 365 Business Central</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>App: Dynamics 365 Business Central</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Log Entries - NamedType AppNameLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 3706164926 - NamedType 3352100652" size-unit="char" translate="yes" xml:space="preserve">
@@ -8606,16 +8524,14 @@
         </trans-unit>
         <trans-unit id="Codeunit 878519486 - NamedType 2164942842" size-unit="char" translate="yes" xml:space="preserve">
           <source>Not Supported</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Nicht unterstützt</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy OpenBCDoc NotSupported - NamedType NotSupportedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2581260085 - Method 4268418197 - NamedType 2164942842" size-unit="char" translate="yes" xml:space="preserve">
           <source>Not Supported</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Nicht unterstützt</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy OpenDoc NotSupported - Method OpenDocument - NamedType NotSupportedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2362723404 - NamedType 2237844165" size-unit="char" translate="yes" xml:space="preserve">
@@ -8676,16 +8592,14 @@
         </trans-unit>
         <trans-unit id="Codeunit 1665663851 - Method 1547406933 - NamedType 185678121" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify Order No.: %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Shopify-Auftragsnr.: %1</target>
           <note from="Developer" annotates="general" priority="2">%1 = Order No.</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Process Order - Method CreateLinesFromShopifyOrder - NamedType ShopifyOrderNoLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1665663851 - Method 3548814004 - NamedType 3332535275" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cash rounding</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Barzahlungsrundung</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Process Order - Method CreateRoundingLine - NamedType CashRoundingLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1665663851 - Method 1665861916 - NamedType 1491857643" size-unit="char" translate="yes" xml:space="preserve">
@@ -8725,9 +8639,8 @@
         </trans-unit>
         <trans-unit id="Codeunit 3165007389 - NamedType 901227454" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item variant is blocked or sales blocked.</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Artikelvariante ist gesperrt oder für Verkauf gesperrt.</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Product Export - NamedType ItemVariantIsBlockedLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 3165007389 - NamedType 3323460540" size-unit="char" translate="yes" xml:space="preserve">
@@ -9082,9 +8995,8 @@
         </trans-unit>
         <trans-unit id="Codeunit 2031869027 - NamedType 4227065835" size-unit="char" translate="yes" xml:space="preserve">
           <source>No location was found for Shopify company id: %1</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Für die Shopify-Unternehmens-ID %1 wurde kein Standort gefunden.</target>
           <note from="Developer" annotates="general" priority="2">Shopify should not be translated. %1 = Shopify company id</note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Update Customer - NamedType NoLocationErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 699354088 - NamedType 1172983856" size-unit="char" translate="yes" xml:space="preserve">
@@ -15796,9 +15708,8 @@
         </trans-unit>
         <trans-unit id="Page 2806160088 - Action 478485645 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Product Images</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Produktbilder</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Products - Action SyncImages - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2806160088 - Action 3292197631 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
@@ -17281,9 +17192,8 @@
         </trans-unit>
         <trans-unit id="Page 1970429680 - Action 4244033199 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Payouts</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Auszahlungen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shop Card - Action Payouts - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1970429680 - Action 1898004002 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
@@ -19358,9 +19268,8 @@
         </trans-unit>
         <trans-unit id="PageExtension 3268681084 - Action 1698994651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
           <source>Payouts</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Auszahlungen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Business Manager RC - Action ShpfyPayouts - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 3268681084 - Action 4115686464 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
@@ -19584,9 +19493,8 @@
         </trans-unit>
         <trans-unit id="PageExtension 3736549167 - Action 135109997 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
           <source>Payouts</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Auszahlungen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Order Processor RC - Action ShpfyShopify Payouts - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 3736549167 - Action 984924354 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
@@ -19810,9 +19718,8 @@
         </trans-unit>
         <trans-unit id="PageExtension 3125280196 - Action 1698994651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1843660047">
           <source>Payouts</source>
-          <target>[NAB: NOT TRANSLATED]</target>
+          <target>[NAB: SUGGESTION]Auszahlungen</target>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales &amp; Rel. Mgr. RC - Action ShpfyPayouts - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 3125280196 - Action 4115686464 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1843660047">
