@@ -16,7 +16,7 @@ pageextension 98016 "Shpfy Sales Order List" extends "Sales Order List"
     {
         addafter("No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;
@@ -42,7 +42,7 @@ pageextension 98016 "Shpfy Sales Order List" extends "Sales Order List"
             view(FromShopify)
             {
                 Caption = 'From Shopify';
-                Filters = where("Shpfy Order Id" = filter(<> 0));
+                Filters = where("EE Shopify Order Id" = filter(<> 0));
             }
         }
     }

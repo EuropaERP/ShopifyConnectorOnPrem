@@ -129,8 +129,8 @@ codeunit 98066 "Shpfy Process Order"
                 Enum::"Shpfy Currency Handling"::"Presentment Currency":
                     SalesHeader.Validate("Currency Code", ShopifyOrderHeader."Presentment Currency Code");
             end;
-            SalesHeader."Shpfy Order Id" := ShopifyOrderHeader."Shopify Order Id";
-            SalesHeader."Shpfy Order No." := ShopifyOrderHeader."Shopify Order No.";
+            SalesHeader."EE Shopify Order Id" := ShopifyOrderHeader."Shopify Order Id";
+            SalesHeader."EE Shopify Order No." :=  ShopifyOrderHeader."Shopify Order No.";
             SalesHeader.Validate("Document Date", ShopifyOrderHeader."Document Date");
             SalesHeader.Validate("External Document No.", ShopifyOrderHeader."PO Number");
             if ShopifyOrderHeader."Due Date" <> 0D then
@@ -285,8 +285,8 @@ codeunit 98066 "Shpfy Process Order"
                                 SalesLine.Validate("Line Discount Amount", ShopifyOrderLine."Presentment Discount Amount");
                             end;
                     end;
-                    SalesLine."Shpfy Order Line Id" := ShopifyOrderLine."Line Id";
-                    SalesLine."Shpfy Order No." := ShopifyOrderHeader."Shopify Order No.";
+                    SalesLine."EE Shopify Order Line Id" := ShopifyOrderLine."Line Id";
+                                        SalesLine."EE Shopify Order No." :=  ShopifyOrderHeader."Shopify Order No.";
                     SalesLine.Modify(true);
                     if (SalesLine."Document Type" = SalesLine."Document Type"::Order) and (SalesLine.Type = SalesLine.Type::Item) and (SalesLine.Reserve = SalesLine.Reserve::Always) then
                         SalesLine.AutoReserve(false);
@@ -343,7 +343,7 @@ codeunit 98066 "Shpfy Process Order"
                                 SalesLine.Validate("Line Discount Amount", OrderShippingCharges."Presentment Discount Amount");
                             end;
                     end;
-                    SalesLine."Shpfy Order No." := ShopifyOrderHeader."Shopify Order No.";
+                    SalesLine."EE Shopify Order No." := ShopifyOrderHeader."Shopify Order No.";
                     SalesLine.Modify(true);
 
                     if SalesLine.Type = SalesLine.Type::"Charge (Item)" then
@@ -503,7 +503,7 @@ codeunit 98066 "Shpfy Process Order"
             SalesLine.Validate(Quantity, 1);
             SalesLine.Validate("Unit Price", PaymentRoundingAmount);
             SalesLine.Validate(Description, CashRoundingLbl);
-            SalesLine."Shpfy Order No." := ShopifyOrderHeader."Shopify Order No.";
+            SalesLine."EE Shopify Order No." := ShopifyOrderHeader."Shopify Order No.";
             SalesLine.Modify(false);
         end;
     end;
@@ -527,19 +527,19 @@ codeunit 98066 "Shpfy Process Order"
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Sales-Post", 'OnInsertShipmentHeaderOnAfterTransferfieldsToSalesShptHeader', '', false, false)]
     local procedure TransferShopifyValuesToShipmentHeader(SalesHeader: Record "Sales Header"; var SalesShptHeader: Record "Sales Shipment Header")
     begin
-        SalesShptHeader."Shpfy Order No." := SalesHeader."Shpfy Order No.";
+        SalesShptHeader."EE Shopify Order No." := SalesHeader."EE Shopify Order No.";
         // Refund and fulfillment IDs share field 98003 across the source and posted headers.
-        if (SalesHeader."Shpfy Refund Id" <> 0) and (SalesShptHeader."Shpfy Fulfillment Id" = SalesHeader."Shpfy Refund Id") then
-            Clear(SalesShptHeader."Shpfy Fulfillment Id");
+        if (SalesHeader."EE Shopify Refund Id" <> 0) and (SalesShptHeader."EE Shopify Fulfillment Id" = SalesHeader."EE Shopify Refund Id") then
+            Clear(SalesShptHeader."EE Shopify Fulfillment Id");
     end;
 
     [EventSubscriber(ObjectType::Table, Database::"Sales Header", 'OnBeforeSalesLineInsert', '', false, false)]
     local procedure TransferShopifyValuesOnBeforeSalesLineInsert(var SalesLine: Record "Sales Line"; var TempSalesLine: Record "Sales Line" temporary; SalesHeader: Record "Sales Header")
     begin
-        SalesLine."Shpfy Order No." := TempSalesLine."Shpfy Order No.";
-        SalesLine."Shpfy Order Line Id" := TempSalesLine."Shpfy Order Line Id";
-        SalesLine."Shpfy Refund Id" := TempSalesLine."Shpfy Refund Id";
-        SalesLine."Shpfy Refund Line Id" := TempSalesLine."Shpfy Refund Line Id";
+        SalesLine."EE Shopify Order No." := TempSalesLine."EE Shopify Order No.";
+        SalesLine."EE Shopify Order Line Id" := TempSalesLine."EE Shopify Order Line Id";
+        SalesLine."EE Shopify Refund Id" := TempSalesLine."EE Shopify Refund Id";
+        SalesLine."EE Shopify Refund Line Id" := TempSalesLine."EE Shopify Refund Line Id";
     end;
 }
 

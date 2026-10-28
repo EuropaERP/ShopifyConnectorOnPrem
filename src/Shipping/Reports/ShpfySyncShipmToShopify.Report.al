@@ -27,8 +27,8 @@ report 98009 "Shpfy Sync Shipm. to Shopify"
 
             trigger OnPreDataItem();
             begin
-                SetFilter("Shpfy Order Id", '<>%1', 0);
-                SetRange("Shpfy Fulfillment Id", 0);
+                SetFilter("EE Shopify Order Id", '<>%1', 0);
+                SetRange("EE Shopify Fulfillment Id", 0);
             end;
 
             trigger OnAfterGetRecord();
@@ -42,11 +42,11 @@ report 98009 "Shpfy Sync Shipm. to Shopify"
                 ShipmentLine.SetRange(Type, ShipmentLine.Type::"Item");
                 ShipmentLine.SetFilter(Quantity, '>0');
                 if ShipmentLine.IsEmpty() then begin
-                    SkippedRecord.LogSkippedRecord("Sales Shipment Header"."Shpfy Order Id", "Sales Shipment Header".RecordId, NoLinesApplicableLbl, Shop);
-                    "Shpfy Fulfillment Id" := -2;
+                    SkippedRecord.                    LogSkippedRecord("Sales Shipment Header"."EE Shopify Order Id", "Sales Shipment Header".RecordId, NoLinesApplicableLbl, Shop);
+                                        "EE Shopify Fulfillment Id" := -2;
                     Modify();
                 end else
-                    if ShopifyOrderHeader.Get("Sales Shipment Header"."Shpfy Order Id") then begin
+                    if ShopifyOrderHeader.Get("Sales Shipment Header"."EE Shopify Order Id") then begin
                         Shop.Get(ShopifyOrderHeader."Shop Code");
 
                         // Get assigned fulfillment orders if not already retrieved for this shop
@@ -55,10 +55,10 @@ report 98009 "Shpfy Sync Shipm. to Shopify"
                             QueriedShopCodes.Add(Shop.Code);
                         end;
 
-                        FulfillmentOrdersAPI.GetShopifyFulfillmentOrdersFromShopifyOrder(Shop, "Sales Shipment Header"."Shpfy Order Id");
+                        FulfillmentOrdersAPI.GetShopifyFulfillmentOrdersFromShopifyOrder(Shop, "Sales Shipment Header"."EE Shopify Order Id");
                         ExportShipments.CreateShopifyFulfillment("Sales Shipment Header", AssignedFulfillmentOrderIds);
                     end else
-                        SkippedRecord.LogSkippedRecord("Sales Shipment Header"."Shpfy Order Id", "Sales Shipment Header".RecordId, StrSubstNo(ShopifyOrderNotExistsLbl, "Sales Shipment Header"."Shpfy Order Id"), Shop);
+                        SkippedRecord.LogSkippedRecord("Sales Shipment Header"."EE Shopify Order Id", "Sales Shipment Header".RecordId, StrSubstNo(ShopifyOrderNotExistsLbl, "Sales Shipment Header"."EE Shopify Order Id"), Shop);
             end;
         }
     }

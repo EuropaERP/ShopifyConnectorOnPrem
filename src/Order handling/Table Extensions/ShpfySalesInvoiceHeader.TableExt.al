@@ -14,14 +14,14 @@ tableextension 98002 "Shpfy Sales Invoice Header" extends "Sales Invoice Header"
 {
     fields
     {
-        field(98000; "Shpfy Order Id"; BigInteger)
+        field(98000; "EE Shopify Order Id"; BigInteger)
         {
             Caption = 'Shopify Order Id';
             DataClassification = CustomerContent;
             Editable = false;
         }
 
-        field(98001; "Shpfy Order No."; Code[50])
+        field(98001; "EE Shopify Order No."; Code[50])
         {
             Caption = 'Shopify Order No.';
             DataClassification = CustomerContent;
@@ -31,7 +31,7 @@ tableextension 98002 "Shpfy Sales Invoice Header" extends "Sales Invoice Header"
 
     keys
     {
-        key(ShpfyKey; "Shpfy Order Id")
+        key(ShpfyKey; "EE Shopify Order Id")
         {
         }
     }

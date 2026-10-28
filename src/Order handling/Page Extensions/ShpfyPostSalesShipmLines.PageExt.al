@@ -16,7 +16,7 @@ pageextension 98009 "Shpfy Post. Sales Shipm. Lines" extends "Posted Sales Shipm
     {
         addafter("Document No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;

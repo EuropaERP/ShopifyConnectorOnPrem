@@ -16,7 +16,7 @@ pageextension 98007 "Shpfy Posted Sales Invoices" extends "Posted Sales Invoices
     {
         addafter("Order No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;
@@ -42,7 +42,7 @@ pageextension 98007 "Shpfy Posted Sales Invoices" extends "Posted Sales Invoices
             view(FromShopify)
             {
                 Caption = 'From Shopify';
-                Filters = where("Shpfy Order Id" = filter(<> 0));
+                Filters = where("EE Shopify Order Id" = filter(<> 0));
             }
         }
     }

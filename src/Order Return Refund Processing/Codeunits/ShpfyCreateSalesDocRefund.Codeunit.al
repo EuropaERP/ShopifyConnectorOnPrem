@@ -131,10 +131,10 @@ codeunit 98146 "Shpfy Create Sales Doc. Refund"
                     end;
                 MapPaymentMethodCode(SalesHeader);
             end;
-            SalesHeader."Shpfy Refund Id" := RefundHeader."Refund Id";
+            SalesHeader."EE Shopify Refund Id" := RefundHeader."Refund Id";
             if RefundHasExchangeItemLines(RefundHeader."Refund Id") then begin
-                SalesHeader."Shpfy Order Id" := OrderHeader."Shopify Order Id";
-                SalesHeader."Shpfy Order No." := OrderHeader."Shopify Order No.";
+                SalesHeader."EE Shopify Order Id" := OrderHeader."Shopify Order Id";
+                SalesHeader."EE Shopify Order No." :=  OrderHeader."Shopify Order No.";
             end;
             SalesHeader.Modify(true);
             Clear(DocLinkToBCDoc);
@@ -282,11 +282,11 @@ codeunit 98146 "Shpfy Create Sales Doc. Refund"
                                     end;
                             end;
                         end;
-                        SalesLine."Shpfy Refund Id" := RefundHeader."Refund Id";
-                        SalesLine."Shpfy Refund Line Id" := RefundLine."Refund Line Id";
+                        SalesLine."EE Shopify Refund Id" := RefundHeader."Refund Id";
+                        SalesLine."EE Shopify Refund Line Id" := RefundLine."Refund Line Id";
                         if RefundLine."Is Exchange Item" then begin
-                            SalesLine."Shpfy Order Line Id" := RefundLine."Order Line Id";
-                            SalesLine."Shpfy Order No." := ShopifyOrderNo;
+                            SalesLine."EE Shopify Order Line Id" := RefundLine."Order Line Id";
+                            SalesLine."EE Shopify Order No." := ShopifyOrderNo;
                         end;
                         SalesLine.Modify();
                         if RefundLine."Gift Card" then begin
@@ -328,8 +328,8 @@ codeunit 98146 "Shpfy Create Sales Doc. Refund"
                             "Shpfy Currency Handling"::"Presentment Currency":
                                 SalesLine.Validate("Unit Price", RefundLine."Presentment Subtotal Amount");
                         end;
-                        SalesLine."Shpfy Refund Id" := RefundHeader."Refund Id";
-                        SalesLine."Shpfy Refund Line Id" := RefundLine."Refund Line Id";
+                        SalesLine."EE Shopify Refund Id" := RefundHeader."Refund Id";
+                        SalesLine."EE Shopify Refund Line Id" := RefundLine."Refund Line Id";
                         SalesLine.Modify();
                     end;
             end;
@@ -376,7 +376,7 @@ codeunit 98146 "Shpfy Create Sales Doc. Refund"
                         SalesLine.Validate("Unit Price", ReturnLine."Presentment Disc. Total Amt." / ReturnLine.Quantity);
                 end;
             end;
-            SalesLine."Shpfy Refund Id" := RefundHeader."Refund Id";
+            SalesLine."EE Shopify Refund Id" := RefundHeader."Refund Id";
             SalesLine.Modify(false);
             RefundProcessEvents.OnAfterCreateItemSalesLineFromReturnLine(RefundHeader, ReturnLine, SalesHeader, SalesLine);
         until ReturnLine.Next() = 0;
@@ -417,8 +417,8 @@ codeunit 98146 "Shpfy Create Sales Doc. Refund"
                         else
                             SalesLine.Validate("Unit Price", RefundShippingLine."Presentment Subtotal Amount");
                 end;
-                SalesLine."Shpfy Refund Id" := RefundHeader."Refund Id";
-                SalesLine."Shpfy Refund Shipping Line Id" := RefundShippingLine."Refund Shipping Line Id";
+                SalesLine."EE Shopify Refund Id" := RefundHeader."Refund Id";
+                SalesLine."EE Shopify Refund Shp Line Id" :=  RefundShippingLine."Refund Shipping Line Id";
                 SalesLine.Modify(false);
             until RefundShippingLine.Next() = 0;
     end;
@@ -436,7 +436,7 @@ codeunit 98146 "Shpfy Create Sales Doc. Refund"
         SalesLine.Validate(Type, "Sales Line Type"::"G/L Account");
         SalesLine.Validate("No.", Shop."Refund Account");
         SalesLine.Validate(Quantity, 1);
-        SalesLine."Shpfy Refund Id" := RefundHeader."Refund Id";
+        SalesLine."EE Shopify Refund Id" := RefundHeader."Refund Id";
     end;
 
     local procedure CreateSalesLinesFromRemainingAmount(RefundHeader: Record "Shpfy Refund Header"; var SalesHeader: Record "Sales Header"; var LineNo: Integer)

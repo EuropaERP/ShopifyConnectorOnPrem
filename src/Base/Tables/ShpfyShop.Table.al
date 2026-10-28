@@ -1242,7 +1242,7 @@ table 98002 "Shpfy Shop"
         ItemAttribute: Record "Item Attribute";
         UoMVariantUnavailableErr: Label 'You cannot enable this setting because one or more Item Attributes are configured with "Incl. in Product Sync" set to "As Option".';
     begin
-        ItemAttribute.SetRange("Shpfy Incl. in Product Sync", "Shpfy Incl. in Product Sync"::"As Option");
+        ItemAttribute.SetRange("EE Shopify Incl. Product Sync", "Shpfy Incl. in Product Sync"::"As Option");
         if not ItemAttribute.IsEmpty() then
             Error(UoMVariantUnavailableErr);
     end;

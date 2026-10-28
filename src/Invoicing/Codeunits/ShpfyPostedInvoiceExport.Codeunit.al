@@ -197,8 +197,8 @@ codeunit 98262 "Shpfy Posted Invoice Export"
 
     local procedure SetSalesInvoiceShopifyOrderInformation(var SalesInvoiceHeader: Record "Sales Invoice Header"; OrderId: BigInteger; OrderNo: Code[50])
     begin
-        SalesInvoiceHeader.Validate("Shpfy Order Id", OrderId);
-        SalesInvoiceHeader.Validate("Shpfy Order No.", OrderNo);
+        SalesInvoiceHeader.Validate("EE Shopify Order Id", OrderId);
+        SalesInvoiceHeader.Validate("EE Shopify Order No.", OrderNo);
         SalesInvoiceHeader.Modify(true);
     end;
 
@@ -367,7 +367,7 @@ codeunit 98262 "Shpfy Posted Invoice Export"
     begin
         DocLinkToBCDoc.Init();
         DocLinkToBCDoc."Shopify Document Type" := "Shpfy Shop Document Type"::"Shopify Shop Order";
-        DocLinkToBCDoc."Shopify Document Id" := SalesInvoiceHeader."Shpfy Order Id";
+        DocLinkToBCDoc."Shopify Document Id" := SalesInvoiceHeader."EE Shopify Order Id";
         DocLinkToBCDoc."Document Type" := BCDocumentTypeConvert.Convert(SalesInvoiceHeader);
         DocLinkToBCDoc."Document No." := SalesInvoiceHeader."No.";
         DocLinkToBCDoc.Insert(true);

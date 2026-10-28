@@ -13,7 +13,7 @@ pageextension 98021 "Shpfy Sales Credit Memos" extends "Sales Credit Memos"
     {
         addafter("No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;
@@ -39,7 +39,7 @@ pageextension 98021 "Shpfy Sales Credit Memos" extends "Sales Credit Memos"
             view(FromShopify)
             {
                 Caption = 'From Shopify';
-                Filters = where("Shpfy Refund Id" = filter(<> 0));
+                Filters = where("EE Shopify Refund Id" = filter(<> 0));
             }
         }
     }

@@ -100,7 +100,7 @@ table 98024 "Shpfy Payment Transaction"
         field(102; "Invoice No."; Code[20])
         {
             CalcFormula = lookup("Sales Invoice Header"."No."
-                          where("Shpfy Order Id" = field("Source Order Id"), "Shpfy Order Id" = filter('<>0')));
+                          where("EE Shopify Order Id" = field("Source Order Id"), "EE Shopify Order Id" = filter('<>0')));
             Caption = 'Invoice No.';
             FieldClass = FlowField;
         }

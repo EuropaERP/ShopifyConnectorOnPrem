@@ -18,20 +18,20 @@ codeunit 98264 "Shpfy Update Sales Invoice"
     begin
         if IsChanged then
             exit;
-        IsChanged := SalesInvoiceHeader."Shpfy Order Id" <> xSalesInvoiceHeader."Shpfy Order Id";
+        IsChanged := SalesInvoiceHeader."EE Shopify Order Id" <> xSalesInvoiceHeader."EE Shopify Order Id";
     end;
 
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Sales Inv. Header - Edit", 'OnOnRunOnBeforeTestFieldNo', '', false, false)]
     local procedure SetShopifyOrderIdOnBeforeSalesShptHeaderModify(var SalesInvoiceHeader: Record "Sales Invoice Header"; SalesInvoiceHeaderRec: Record "Sales Invoice Header")
     begin
-        SalesInvoiceHeader."Shpfy Order Id" := SalesInvoiceHeaderRec."Shpfy Order Id";
+        SalesInvoiceHeader."EE Shopify Order Id" := SalesInvoiceHeaderRec."EE Shopify Order Id";
     end;
 
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Copy Document Mgt.", 'OnCopySalesDocOnAfterTransferPostedInvoiceFields', '', false, false)]
     local procedure OnCopySalesDocOnAfterCopySalesDocUpdateHeader(var ToSalesHeader: Record "Sales Header")
     begin
-        Clear(ToSalesHeader."Shpfy Order Id");
-        Clear(ToSalesHeader."Shpfy Order No.");
-        Clear(ToSalesHeader."Shpfy Refund Id");
+        Clear(ToSalesHeader."EE Shopify Order Id");
+                Clear(ToSalesHeader."EE Shopify Order No.");
+                Clear(ToSalesHeader."EE Shopify Refund Id");
     end;
 }

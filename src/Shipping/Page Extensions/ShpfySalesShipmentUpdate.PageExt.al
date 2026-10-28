@@ -16,16 +16,16 @@ pageextension 98023 "Shpfy Sales Shipment Update" extends "Posted Sales Shipment
             group(Shopify)
             {
                 Visible = ShopifyTabVisible;
-                field("Shpfy Fulfillment Id"; Rec."Shpfy Fulfillment Id")
+                field("EE Shopify Fulfillment Id"; Rec."EE Shopify Fulfillment Id")
                 {
                     ApplicationArea = Basic, Suite;
                     Caption = 'Shopify Fulfillment Id';
-                    Editable = (Rec."Shpfy Fulfillment Id" = 0) or (Rec."Shpfy Fulfillment Id" = -1) or (Rec."Shpfy Fulfillment Id" = -2);
+                                    Editable = (Rec."EE Shopify Fulfillment Id" = 0) or (Rec."EE Shopify Fulfillment Id" = -1) or (Rec."EE Shopify Fulfillment Id" = -2);
                     ToolTip = 'Specifies the Shopify Fulfillment ID. Helps track the status of shipments within Shopify, with 0 indicating readiness to synchronize, -1 indicating an error, and -2 indicating that the shipment is skipped.';
 
                     trigger OnValidate()
                     begin
-                        if not (Rec."Shpfy Fulfillment Id" in [0, -1, -2]) then
+                        if not (Rec."EE Shopify Fulfillment Id" in [0, -1, -2]) then
                             Error(ValueNotAllowedErr);
                     end;
                 }
@@ -35,7 +35,7 @@ pageextension 98023 "Shpfy Sales Shipment Update" extends "Posted Sales Shipment
 
     trigger OnAfterGetRecord()
     begin
-        ShopifyTabVisible := Rec."Shpfy Order Id" <> 0;
+        ShopifyTabVisible := Rec."EE Shopify Order Id" <> 0;
     end;
 
     var

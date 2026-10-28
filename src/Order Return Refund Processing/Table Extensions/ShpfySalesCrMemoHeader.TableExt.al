@@ -11,7 +11,7 @@ tableextension 98008 "Shpfy Sales Cr.Memo Header" extends "Sales Cr.Memo Header"
 {
     fields
     {
-        field(98003; "Shpfy Refund Id"; BigInteger)
+        field(98003; "EE Shopify Refund Id"; BigInteger)
         {
             Caption = 'Shopify Refund Id';
             DataClassification = SystemMetadata;

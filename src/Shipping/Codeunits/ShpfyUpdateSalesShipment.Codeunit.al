@@ -14,12 +14,12 @@ codeunit 98179 "Shpfy Update Sales Shipment"
     begin
         if IsChanged then
             exit;
-        IsChanged := SalesShipmentHeader."Shpfy Fulfillment Id" <> xSalesShipmentHeader."Shpfy Fulfillment Id";
+        IsChanged := SalesShipmentHeader."EE Shopify Fulfillment Id" <> xSalesShipmentHeader."EE Shopify Fulfillment Id";
     end;
 
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Shipment Header - Edit", 'OnBeforeSalesShptHeaderModify', '', false, false)]
     local procedure OnBeforeSalesShptHeaderModify(var SalesShptHeader: Record "Sales Shipment Header"; FromSalesShptHeader: Record "Sales Shipment Header")
     begin
-        SalesShptHeader."Shpfy Fulfillment Id" := FromSalesShptHeader."Shpfy Fulfillment Id";
+        SalesShptHeader."EE Shopify Fulfillment Id" := FromSalesShptHeader."EE Shopify Fulfillment Id";
     end;
 }

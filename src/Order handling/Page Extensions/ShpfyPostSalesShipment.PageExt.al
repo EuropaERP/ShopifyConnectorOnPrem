@@ -16,7 +16,7 @@ pageextension 98008 "Shpfy Post. Sales Shipment" extends "Posted Sales Shipment"
     {
         addafter("External Document No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;

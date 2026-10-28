@@ -21,16 +21,16 @@ pageextension 98025 "Shpfy Sales Invoice Update" extends "Posted Sales Inv. - Up
                 Caption = 'Shopify';
                 Visible = ShopifyTabVisible;
 
-                field("Shpfy Order Id"; Rec."Shpfy Order Id")
+                field("EE Shopify Order Id"; Rec."EE Shopify Order Id")
                 {
                     ApplicationArea = Basic, Suite;
                     Caption = 'Shopify Order Id';
-                    Editable = (Rec."Shpfy Order Id" = 0) or (Rec."Shpfy Order Id" = -1) or (Rec."Shpfy Order Id" = -2);
+                                    Editable = (Rec."EE Shopify Order Id" = 0) or (Rec."EE Shopify Order Id" = -1) or (Rec."EE Shopify Order Id" = -2);
                     ToolTip = 'Specifies the Shopify Order ID. Helps track the status of invoices within Shopify, with 0 indicating readiness to synchronize, -1 indicating an error, and -2 indicating that the shipment is skipped.';
 
                     trigger OnValidate()
                     begin
-                        if not (Rec."Shpfy Order Id" in [0, -1, -2]) then
+                        if not (Rec."EE Shopify Order Id" in [0, -1, -2]) then
                             Error(ValueNotAllowedErr);
                     end;
                 }
@@ -40,7 +40,7 @@ pageextension 98025 "Shpfy Sales Invoice Update" extends "Posted Sales Inv. - Up
 
     trigger OnAfterGetRecord()
     begin
-        ShopifyTabVisible := Rec."Shpfy Order Id" <> 0;
+        ShopifyTabVisible := Rec."EE Shopify Order Id" <> 0;
     end;
 
     var

@@ -58,13 +58,13 @@ codeunit 98324 "Shpfy Auto Post Eligibility"
         if OrderTransaction.Type = OrderTransaction.Type::Refund then begin
             if OrderTransaction."Refund Id" = 0 then
                 exit(true);
-            SalesHeader.SetRange("Shpfy Refund Id", OrderTransaction."Refund Id");
+            SalesHeader.SetRange("EE Shopify Refund Id", OrderTransaction."Refund Id");
             exit(not SalesHeader.IsEmpty());
         end;
 
         if OrderTransaction."Shopify Order Id" = 0 then
             exit(true);
-        SalesHeader.SetRange("Shpfy Order Id", OrderTransaction."Shopify Order Id");
+        SalesHeader.SetRange("EE Shopify Order Id", OrderTransaction."Shopify Order Id");
         exit(not SalesHeader.IsEmpty());
     end;
 
@@ -74,11 +74,11 @@ codeunit 98324 "Shpfy Auto Post Eligibility"
         SalesInvoiceHeader: Record "Sales Invoice Header";
     begin
         if OrderTransaction.Type = OrderTransaction.Type::Refund then begin
-            SalesCrMemoHeader.SetRange("Shpfy Refund Id", OrderTransaction."Refund Id");
+            SalesCrMemoHeader.SetRange("EE Shopify Refund Id", OrderTransaction."Refund Id");
             exit(not SalesCrMemoHeader.IsEmpty());
         end;
 
-        SalesInvoiceHeader.SetRange("Shpfy Order Id", OrderTransaction."Shopify Order Id");
+        SalesInvoiceHeader.SetRange("EE Shopify Order Id", OrderTransaction."Shopify Order Id");
         exit(not SalesInvoiceHeader.IsEmpty());
     end;
 }

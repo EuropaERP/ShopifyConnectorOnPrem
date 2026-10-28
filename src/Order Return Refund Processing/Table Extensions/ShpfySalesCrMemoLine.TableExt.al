@@ -11,7 +11,7 @@ tableextension 98009 "Shpfy Sales Cr.Memo Line" extends "Sales Cr.Memo Line"
 {
     fields
     {
-        field(98003; "Shpfy Refund Id"; BigInteger)
+        field(98003; "EE Shopify Refund Id"; BigInteger)
         {
             Caption = 'Shopify Refund Id';
             DataClassification = SystemMetadata;
@@ -19,7 +19,7 @@ tableextension 98009 "Shpfy Sales Cr.Memo Line" extends "Sales Cr.Memo Line"
             TableRelation = "Shpfy Refund Header"."Refund Id";
         }
 
-        field(98004; "Shpfy Refund Line Id"; BigInteger)
+        field(98004; "EE Shopify Refund Line Id"; BigInteger)
         {
             Caption = 'Shopify Refund Line Id';
             DataClassification = CustomerContent;

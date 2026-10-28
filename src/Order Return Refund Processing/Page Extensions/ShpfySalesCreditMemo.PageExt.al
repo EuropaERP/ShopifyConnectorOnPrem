@@ -13,7 +13,7 @@ pageextension 98022 "Shpfy Sales Credit Memo" extends "Sales Credit Memo"
     {
         addafter("External Document No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;

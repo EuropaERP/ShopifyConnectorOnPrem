@@ -16,7 +16,7 @@ pageextension 98012 "Shpfy Sales Invoice List" extends "Sales Invoice List"
     {
         addafter("External Document No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;
@@ -42,7 +42,7 @@ pageextension 98012 "Shpfy Sales Invoice List" extends "Sales Invoice List"
             view(FromShopify)
             {
                 Caption = 'From Shopify';
-                Filters = where("Shpfy Order Id" = filter(<> 0));
+                Filters = where("EE Shopify Order Id" = filter(<> 0));
             }
         }
     }

@@ -255,9 +255,9 @@ report 98018 "Shpfy Suggest Payments"
         case OrderTransaction.Type of
             OrderTransaction.Type::Capture, OrderTransaction.Type::Sale:
                 begin
-                    SalesInvoiceHeader.SetLoadFields("No.", "Shpfy Order Id", Closed);
+                    SalesInvoiceHeader.                    SetLoadFields("No.", "EE Shopify Order Id", Closed);
                     SalesInvoiceHeader.SetAutoCalcFields(Closed);
-                    SalesInvoiceHeader.SetRange("Shpfy Order Id", OrderTransaction."Shopify Order Id");
+                                        SalesInvoiceHeader.SetRange("EE Shopify Order Id",  OrderTransaction."Shopify Order Id");
                     if SalesInvoiceHeader.FindSet() then
                         repeat
                             if SalesInvoiceHeader.Closed then
@@ -288,9 +288,9 @@ report 98018 "Shpfy Suggest Payments"
                         RefundHeader.SetRange("Refund Id", OrderTransaction."Refund Id");
                     if RefundHeader.FindSet() then begin
                         repeat
-                            SalesCreditMemoHeader.SetLoadFields("Shpfy Refund Id", "No.", Paid);
+                            SalesCreditMemoHeader.                            SetLoadFields("EE Shopify Refund Id", "No.", Paid);
                             SalesCreditMemoHeader.SetAutoCalcFields(Paid);
-                            SalesCreditMemoHeader.SetRange("Shpfy Refund Id", RefundHeader."Refund Id");
+                                                        SalesCreditMemoHeader.SetRange("EE Shopify Refund Id",  RefundHeader."Refund Id");
                             if SalesCreditMemoHeader.FindSet() then
                                 repeat
                                     if SalesCreditMemoHeader.Paid then

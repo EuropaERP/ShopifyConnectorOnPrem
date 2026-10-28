@@ -470,9 +470,9 @@ page 98036 "Shpfy Connector Guide"
 
         IsDemoCompany := CompanyInformationMgt.IsDemoCompany();
         if SignupContextValues.Get() then
-            IsShopifyContext := SignupContextValues."Signup Context" = "Signup Context"::Shopify;
+            IsShopifyContext := SignupContextValues."Signup Context" = "Signup Context"::"EE Shopify";
         if IsShopifyContext then
-            ShopUrl := SignupContextValues."Shpfy Signup Shop Url";
+            ShopUrl := SignupContextValues."EE Shopify Signup Shop Url";
         if ShopUrl <> '' then
             if not ShopUrl.StartsWith('https://') then
                 ShopUrl := CopyStr('https://' + ShopUrl, 1, 250);

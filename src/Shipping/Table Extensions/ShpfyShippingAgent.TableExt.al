@@ -14,7 +14,7 @@ tableextension 98005 "Shpfy Shipping Agent" extends "Shipping Agent"
 {
     fields
     {
-        field(98000; "Shpfy Tracking Company"; Enum "Shpfy Tracking Companies")
+        field(98000; "EE Shopify Tracking Company"; Enum "Shpfy Tracking Companies")
         {
             Caption = 'Shopify Tracking Company';
             DataClassification = CustomerContent;

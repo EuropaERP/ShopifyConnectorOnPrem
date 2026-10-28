@@ -13,7 +13,7 @@ pageextension 98027 "Shpfy Item Attributes" extends "Item Attributes"
     {
         addlast(Control1)
         {
-            field("Shpfy Incl. in Product Sync"; Rec."Shpfy Incl. in Product Sync")
+            field("EE Shopify Incl. Product Sync"; Rec."EE Shopify Incl. Product Sync")
             {
                 ApplicationArea = All;
                 Visible = ShopifyEnabled;

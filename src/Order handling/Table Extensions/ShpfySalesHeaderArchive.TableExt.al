@@ -14,14 +14,14 @@ tableextension 98103 "Shpfy Sales Header Archive" extends "Sales Header Archive"
 {
     fields
     {
-        field(98000; "Shpfy Order Id"; BigInteger)
+        field(98000; "EE Shopify Order Id"; BigInteger)
         {
             Caption = 'Shopify Order Id';
             DataClassification = CustomerContent;
             Editable = false;
         }
 
-        field(98001; "Shpfy Order No."; Code[50])
+        field(98001; "EE Shopify Order No."; Code[50])
         {
             Caption = 'Shopify Order No.';
             DataClassification = CustomerContent;

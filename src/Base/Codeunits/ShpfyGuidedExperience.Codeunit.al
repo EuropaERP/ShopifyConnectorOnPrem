@@ -75,7 +75,7 @@ codeunit 98101 "Shpfy Guided Experience"
         if not SignupContextValues.Get() then
             exit;
 
-        if not (SignupContextValues."Signup Context" = SignupContextValues."Signup Context"::Shopify) then
+        if not (SignupContextValues."Signup Context" = SignupContextValues."Signup Context"::"EE Shopify") then
             exit;
 
         Checklist.InitializeGuidedExperienceItems();
@@ -215,11 +215,11 @@ codeunit 98101 "Shpfy Guided Experience"
         if not SignupContextValues.IsEmpty() then
             exit;
 
-        SignupContextValues."Signup Context" := SignupContextValues."Signup Context"::Shopify;
+        SignupContextValues."Signup Context" := SignupContextValues."Signup Context"::"EE Shopify";
         if SignupContext.Get(ShopifyShopKeyNameTxt) then begin
-            ShopifyHostname := CopyStr(SignupContext.Value, 1, MaxStrLen(SignupContextValues."Shpfy Signup Shop Url"));
+            ShopifyHostname := CopyStr(SignupContext.Value, 1, MaxStrLen(SignupContextValues."EE Shopify Signup Shop Url"));
             if AuthenticationMgt.IsValidHostName(ShopifyHostname) then
-                SignupContextValues."Shpfy Signup Shop Url" := ShopifyHostname;
+                SignupContextValues."EE Shopify Signup Shop Url" := ShopifyHostname;
         end;
         SignupContextValues.Insert();
     end;
@@ -230,9 +230,9 @@ codeunit 98101 "Shpfy Guided Experience"
         SignupContext: Record "Signup Context";
         Telemetry: Codeunit Telemetry;
     begin
-        if Rec."Signup Context" = Rec."Signup Context"::Shopify then begin
+        if Rec."Signup Context" = Rec."Signup Context"::"EE Shopify" then begin
             if SignupContext.Get(ShopifyShopKeyNameTxt) then;
-            if Rec."Shpfy Signup Shop Url" <> CopyStr(SignupContext.Value, 1, MaxStrLen(Rec."Shpfy Signup Shop Url")) then begin
+            if Rec."EE Shopify Signup Shop Url" <> CopyStr(SignupContext.Value, 1, MaxStrLen(Rec."EE Shopify Signup Shop Url")) then begin
                 Telemetry.LogMessage('0000HOH', ShopifyShopUrlMismatchErr, Verbosity::Error, DataClassification::SystemMetadata);
                 Error(ShopifyShopUrlMismatchErr);
             end;

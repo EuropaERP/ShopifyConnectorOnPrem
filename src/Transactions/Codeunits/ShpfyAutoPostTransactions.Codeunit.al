@@ -37,10 +37,10 @@ codeunit 98136 "Shpfy Auto Post Transactions"
     begin
         if not SalesInvoiceHeader.Get(SalesInvoiceHeaderNo) then
             exit;
-        if SalesInvoiceHeader."Shpfy Order Id" = 0 then
+        if SalesInvoiceHeader."EE Shopify Order Id" = 0 then
             exit;
 
-        OrderTransaction.SetRange("Shopify Order Id", SalesInvoiceHeader."Shpfy Order Id");
+                OrderTransaction.SetRange("Shopify Order Id", SalesInvoiceHeader."EE Shopify Order Id");
         OrderTransaction.SetFilter(Type, '%1|%2', OrderTransaction.Type::Capture, OrderTransaction.Type::Sale);
         PostTransactions(OrderTransaction, SalesInvoiceHeader."Posting Date");
     end;
@@ -52,10 +52,10 @@ codeunit 98136 "Shpfy Auto Post Transactions"
     begin
         if not SalesCrMemoHeader.Get(SalesCrMemoHeaderNo) then
             exit;
-        if SalesCrMemoHeader."Shpfy Refund Id" = 0 then
+        if SalesCrMemoHeader."EE Shopify Refund Id" = 0 then
             exit;
 
-        OrderTransaction.SetRange("Refund Id", SalesCrMemoHeader."Shpfy Refund Id");
+                OrderTransaction.SetRange("Refund Id", SalesCrMemoHeader."EE Shopify Refund Id");
         OrderTransaction.SetRange(Type, OrderTransaction.Type::Refund);
         PostTransactions(OrderTransaction, SalesCrMemoHeader."Posting Date");
     end;

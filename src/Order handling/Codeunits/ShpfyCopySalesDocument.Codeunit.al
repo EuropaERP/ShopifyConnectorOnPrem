@@ -15,22 +15,22 @@ codeunit 98308 "Shpfy Copy Sales Document"
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Copy Document Mgt.", 'OnAfterCopySalesHeaderArchive', '', false, false)]
     local procedure OnAfterCopySalesHeaderArchive(var ToSalesHeader: Record "Sales Header")
     begin
-        if (ToSalesHeader."Shpfy Order Id" = 0) and (ToSalesHeader."Shpfy Order No." = '') then
+        if (ToSalesHeader."EE Shopify Order Id" = 0) and (ToSalesHeader."EE Shopify Order No." = '') then
             exit;
 
-        Clear(ToSalesHeader."Shpfy Order Id");
-        Clear(ToSalesHeader."Shpfy Order No.");
+        Clear(ToSalesHeader."EE Shopify Order Id");
+        Clear(ToSalesHeader."EE Shopify Order No.");
         ToSalesHeader.Modify();
     end;
 
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Copy Document Mgt.", 'OnAfterCopySalesDocSalesLineArchive', '', false, false)]
     local procedure OnAfterCopySalesDocSalesLineArchive(ToSalesLine: Record "Sales Line")
     begin
-        if (ToSalesLine."Shpfy Order Line Id" = 0) and (ToSalesLine."Shpfy Order No." = '') then
+        if (ToSalesLine."EE Shopify Order Line Id" = 0) and (ToSalesLine."EE Shopify Order No." = '') then
             exit;
 
-        Clear(ToSalesLine."Shpfy Order Line Id");
-        Clear(ToSalesLine."Shpfy Order No.");
+        Clear(ToSalesLine."EE Shopify Order Line Id");
+        Clear(ToSalesLine."EE Shopify Order No.");
         ToSalesLine.Modify();
     end;
 
@@ -42,9 +42,9 @@ codeunit 98308 "Shpfy Copy Sales Document"
     begin
         if not MoveNegLines then
             exit;
-        if (ToSalesHeader."Shpfy Order Id" = 0) or (ToSalesHeader."Shpfy Refund Id" = 0) then
+        if (ToSalesHeader."EE Shopify Order Id" = 0) or (ToSalesHeader."EE Shopify Refund Id" = 0) then
             exit;
 
-        DocumentLinkMgt.CreateNewDocumentLink("Shpfy Shop Document Type"::"Shopify Shop Order", ToSalesHeader."Shpfy Order Id", DocumentConvert.Convert(ToSalesHeader."Document Type"), ToSalesHeader."No.");
+        DocumentLinkMgt.CreateNewDocumentLink("Shpfy Shop Document Type"::"Shopify Shop Order", ToSalesHeader."EE Shopify Order Id", DocumentConvert.Convert(ToSalesHeader."Document Type"), ToSalesHeader."No.");
     end;
 }

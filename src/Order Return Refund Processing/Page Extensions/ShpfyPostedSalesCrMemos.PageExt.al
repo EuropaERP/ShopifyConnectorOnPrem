@@ -16,7 +16,7 @@ pageextension 98026 "Shpfy Posted Sales Cr. Memos" extends "Posted Sales Credit 
             view(FromShopify)
             {
                 Caption = 'From Shopify';
-                Filters = where("Shpfy Refund Id" = filter(<> 0));
+                Filters = where("EE Shopify Refund Id" = filter(<> 0));
             }
         }
     }

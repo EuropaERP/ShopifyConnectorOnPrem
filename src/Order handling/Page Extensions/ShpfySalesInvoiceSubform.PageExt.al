@@ -16,7 +16,7 @@ pageextension 98014 "Shpfy Sales Invoice Subform" extends "Sales Invoice Subform
     {
         addafter("Item Reference No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;

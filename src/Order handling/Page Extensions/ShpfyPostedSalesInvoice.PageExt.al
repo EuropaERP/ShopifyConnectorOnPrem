@@ -16,7 +16,7 @@ pageextension 98006 "Shpfy Posted Sales Invoice" extends "Posted Sales Invoice"
     {
         addafter("Order No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;

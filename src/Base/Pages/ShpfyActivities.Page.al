@@ -60,8 +60,8 @@ page 98000 "Shpfy Activities"
                     var
                         SalesShipmentHeader: Record "Sales Shipment Header";
                     begin
-                        SalesShipmentHeader.SetFilter("Shpfy Order Id", '<>0');
-                        SalesShipmentHeader.SetFilter("Shpfy Fulfillment Id", '0');
+                        SalesShipmentHeader.SetFilter("EE Shopify Order Id", '<>0');
+                        SalesShipmentHeader.SetFilter("EE Shopify Fulfillment Id", '0');
                         Page.Run(Page::"Posted Sales Shipments", SalesShipmentHeader);
                     end;
                 }
@@ -74,8 +74,8 @@ page 98000 "Shpfy Activities"
                     var
                         SalesShipmentHeader: Record "Sales Shipment Header";
                     begin
-                        SalesShipmentHeader.SetFilter("Shpfy Order Id", '<>0');
-                        SalesShipmentHeader.SetFilter("Shpfy Fulfillment Id", '-1');
+                        SalesShipmentHeader.SetFilter("EE Shopify Order Id", '<>0');
+                        SalesShipmentHeader.SetFilter("EE Shopify Fulfillment Id", '-1');
                         Page.Run(Page::"Posted Sales Shipments", SalesShipmentHeader);
                     end;
                 }

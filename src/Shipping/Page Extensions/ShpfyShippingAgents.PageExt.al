@@ -16,7 +16,7 @@ pageextension 98018 "Shpfy Shipping Agents" extends "Shipping Agents"
     {
         addlast(Control1)
         {
-            field("Shpfy Carrier"; Rec."Shpfy Tracking Company")
+            field("Shpfy Carrier"; Rec."EE Shopify Tracking Company")
             {
                 ApplicationArea = All;
                 ToolTip = 'Specifies the tracking company in Shopify where you can track your items.';

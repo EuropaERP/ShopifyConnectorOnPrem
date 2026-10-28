@@ -44,7 +44,7 @@ table 98000 "Shpfy Cue"
         }
         field(5; "Unprocessed Shipments"; Integer)
         {
-            CalcFormula = count("Sales Shipment Header" where("Shpfy Order Id" = filter(<> 0), "Shpfy Fulfillment Id" = filter(= 0)));
+            CalcFormula = count("Sales Shipment Header" where("EE Shopify Order Id" = filter(<> 0), "EE Shopify Fulfillment Id" = filter(= 0)));
             Caption = 'Unprocessed Shipments';
             FieldClass = FlowField;
         }
@@ -69,7 +69,7 @@ table 98000 "Shpfy Cue"
         }
         field(7; "Shipment Errors"; Integer)
         {
-            CalcFormula = count("Sales Shipment Header" where("Shpfy Order Id" = filter(<> 0), "Shpfy Fulfillment Id" = filter(= -1)));
+            CalcFormula = count("Sales Shipment Header" where("EE Shopify Order Id" = filter(<> 0), "EE Shopify Fulfillment Id" = filter(= -1)));
             Caption = 'Shipments Errors';
             FieldClass = FlowField;
         }

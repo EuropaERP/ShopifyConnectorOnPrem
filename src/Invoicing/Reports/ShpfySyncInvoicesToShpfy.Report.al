@@ -49,7 +49,7 @@ report 98019 "Shpfy Sync Invoices to Shpfy"
 
 
                 PostedInvoiceExport.SetShop(ShopCode);
-                SetRange("Shpfy Order Id", 0);
+                SetRange("EE Shopify Order Id", 0);
 
                 if GuiAllowed then begin
                     CurrSalesInvoiceHeaderNo := SalesInvoiceHeader."No.";

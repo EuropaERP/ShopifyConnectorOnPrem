@@ -11,7 +11,7 @@ tableextension 98100 "Shpfy Feature Data Update" extends "Feature Data Update St
 {
     fields
     {
-        field(98100; "Shpfy Templates Migrate"; Boolean)
+        field(98100; "EE Shopify Templates Migrate"; Boolean)
         {
             DataClassification = SystemMetadata;
             Caption = 'Migrate Shopify templates';

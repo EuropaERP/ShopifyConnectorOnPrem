@@ -43,10 +43,10 @@ codeunit 98090 "Shpfy Export Shipments"
         FulfillmentId: BigInteger;
         FulfillmentOrderRequests: List of [Text];
     begin
-        if (SalesShipmentHeader."Shpfy Order Id" = 0) or (SalesShipmentHeader."Shpfy Fulfillment Id" <> 0) then
+        if (SalesShipmentHeader."EE Shopify Order Id" = 0) or (SalesShipmentHeader."EE Shopify Fulfillment Id" <> 0) then
             exit;
 
-        if not ShopifyOrderHeader.Get(SalesShipmentHeader."Shpfy Order Id") then
+        if not ShopifyOrderHeader.Get(SalesShipmentHeader."EE Shopify Order Id") then
             exit;
 
         ShopifyCommunicationMgt.SetShop(ShopifyOrderHeader."Shop Code");
@@ -57,17 +57,17 @@ codeunit 98090 "Shpfy Export Shipments"
                 JResponse := ShopifyCommunicationMgt.ExecuteGraphQL(FulfillmentOrderRequest);
                 JFulfillment := JsonHelper.GetJsonToken(JResponse, 'data.fulfillmentCreate.fulfillment');
                 if (JFulfillment.IsObject) then begin
-                    FulfillmentId := OrderFulfillments.ImportFulfillment(SalesShipmentHeader."Shpfy Order Id", JFulfillment);
-                    if SalesShipmentHeader."Shpfy Fulfillment Id" <> -1 then // partial fulfillment errors
-                        SalesShipmentHeader."Shpfy Fulfillment Id" := FulfillmentId;
+                    FulfillmentId := OrderFulfillments.                    ImportFulfillment(SalesShipmentHeader."EE Shopify Order Id", JFulfillment);
+                                        if SalesShipmentHeader."EE Shopify Fulfillment Id" <> -1 then // partial fulfillment errors
+                                            SalesShipmentHeader."EE Shopify Fulfillment Id" := FulfillmentId;
                 end else begin
-                    SkippedRecord.LogSkippedRecord(SalesShipmentHeader."Shpfy Order Id", SalesShipmentHeader.RecordId, NoFulfillmentCreatedInShopifyLbl, Shop);
-                    SalesShipmentHeader."Shpfy Fulfillment Id" := -1;
+                                        SkippedRecord.LogSkippedRecord(SalesShipmentHeader."EE Shopify Order Id", SalesShipmentHeader.RecordId, NoFulfillmentCreatedInShopifyLbl, Shop);
+                                        SalesShipmentHeader."EE Shopify Fulfillment Id" := -1;
                 end;
             end
         else begin
-            SkippedRecord.LogSkippedRecord(SalesShipmentHeader."Shpfy Order Id", SalesShipmentHeader.RecordId, NoCorrespondingFulfillmentLinesLbl, Shop);
-            SalesShipmentHeader."Shpfy Fulfillment Id" := -1;
+                                SkippedRecord.LogSkippedRecord(SalesShipmentHeader."EE Shopify Order Id", SalesShipmentHeader.RecordId, NoCorrespondingFulfillmentLinesLbl, Shop);
+                                SalesShipmentHeader."EE Shopify Fulfillment Id" := -1;
         end;
         SalesShipmentHeader.Modify(true);
     end;
@@ -92,7 +92,7 @@ codeunit 98090 "Shpfy Export Shipments"
         SalesShipmentLine.Reset();
         SalesShipmentLine.SetRange("Document No.", SalesShipmentHeader."No.");
         SalesShipmentLine.SetRange(Type, SalesShipmentLine.Type::Item);
-        SalesShipmentLine.SetFilter("Shpfy Order Line Id", '<>%1', 0);
+        SalesShipmentLine.SetFilter("EE Shopify Order Line Id", '<>%1', 0);
         SalesShipmentLine.SetFilter(Quantity, '>%1', 0);
         if SalesShipmentLine.FindSet() then begin
             repeat
@@ -185,13 +185,13 @@ codeunit 98090 "Shpfy Export Shipments"
             if SalesShipmentHeader."Shipping Agent Code" <> '' then begin
                 GraphQuery.Append('company: \"');
                 if ShippingAgent.Get(SalesShipmentHeader."Shipping Agent Code") then
-                    if ShippingAgent."Shpfy Tracking Company" = ShippingAgent."Shpfy Tracking Company"::" " then begin
+                    if ShippingAgent."EE Shopify Tracking Company" = ShippingAgent."EE Shopify Tracking Company"::" " then begin
                         if ShippingAgent.Name = '' then
                             GraphQuery.Append(ShippingAgent.Code)
                         else
                             GraphQuery.Append(ShippingAgent.Name)
                     end else
-                        GraphQuery.Append(TrackingCompany.Names.Get(TrackingCompany.Ordinals.IndexOf(ShippingAgent."Shpfy Tracking Company".AsInteger())));
+                        GraphQuery.Append(TrackingCompany.Names.Get(TrackingCompany.Ordinals.IndexOf(ShippingAgent."EE Shopify Tracking Company".AsInteger())));
                 GraphQuery.Append('\",');
             end;
 
@@ -227,8 +227,8 @@ codeunit 98090 "Shpfy Export Shipments"
         QtyToFulfillOnLine: Decimal;
     begin
         FulfillmentOrderLine.Reset();
-        FulfillmentOrderLine.SetRange("Shopify Order Id", SalesShipmentHeader."Shpfy Order Id");
-        FulfillmentOrderLine.SetRange("Line Item Id", SalesShipmentLine."Shpfy Order Line Id");
+        FulfillmentOrderLine.SetRange("Shopify Order Id",         SalesShipmentHeader."EE Shopify Order Id");
+                FulfillmentOrderLine.SetRange("Line Item Id", SalesShipmentLine."EE Shopify Order Line Id");
         FulfillmentOrderLine.SetFilter("Fulfillment Status", '<>%1', 'CLOSED');
         FulfillmentOrderLine.SetFilter("Remaining Quantity", '>%1', 0);
         if not FulfillmentOrderLine.FindSet() then

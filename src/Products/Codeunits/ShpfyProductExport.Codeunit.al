@@ -1045,7 +1045,7 @@ codeunit 98078 "Shpfy Product Export"
         if ItemAttributeValueMapping.FindSet() then
             repeat
                 if ItemAttribute.Get(ItemAttributeValueMapping."Item Attribute ID") then
-                    if (not ItemAttribute.Blocked) and (ItemAttribute."Shpfy Incl. in Product Sync" = ItemAttribute."Shpfy Incl. in Product Sync"::"As Option") then
+                    if (not ItemAttribute.Blocked) and (ItemAttribute."EE Shopify Incl. Product Sync" = ItemAttribute."EE Shopify Incl. Product Sync"::"As Option") then
                         if not ItemAttributeIds.Contains(ItemAttribute.ID) then
                             ItemAttributeIds.Add(ItemAttribute.ID);
             until ItemAttributeValueMapping.Next() = 0;

@@ -16,7 +16,7 @@ pageextension 98013 "Shpfy Sales Invoice" extends "Sales Invoice"
     {
         addafter("Your Reference")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;

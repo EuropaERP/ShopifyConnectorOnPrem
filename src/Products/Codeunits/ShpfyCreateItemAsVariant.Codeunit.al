@@ -130,7 +130,7 @@ codeunit 98243 "Shpfy Create Item As Variant"
         foreach ShopifyOptionName in Options.Values do begin
             ItemAttribute.SetRange(Name, ShopifyOptionName);
             ItemAttribute.SetRange(Blocked, false);
-            ItemAttribute.SetRange("Shpfy Incl. in Product Sync", ItemAttribute."Shpfy Incl. in Product Sync"::"As Option");
+            ItemAttribute.SetRange("EE Shopify Incl. Product Sync", ItemAttribute."EE Shopify Incl. Product Sync"::"As Option");
             if ItemAttribute.FindFirst() then begin
                 ItemAttributeValueMapping.SetRange("Table ID", Database::Item);
                 ItemAttributeValueMapping.SetRange("No.", Item."No.");

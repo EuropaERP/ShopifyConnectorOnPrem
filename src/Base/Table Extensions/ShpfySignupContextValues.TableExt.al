@@ -14,7 +14,7 @@ tableextension 98099 "Shpfy Signup Context Values" extends "Signup Context Value
 {
     fields
     {
-        field(98000; "Shpfy Signup Shop Url"; Text[250])
+        field(98000; "EE Shopify Signup Shop Url"; Text[250])
         {
             DataClassification = SystemMetadata;
             Caption = 'Signup Shop Url';

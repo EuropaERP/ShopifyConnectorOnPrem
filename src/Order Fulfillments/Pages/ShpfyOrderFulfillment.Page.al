@@ -103,7 +103,7 @@ page 98053 "Shpfy Order Fulfillment"
                 PromotedIsBig = true;
                 PromotedOnly = true;
                 RunObject = Page "Posted Sales Shipment";
-                RunPageLink = "Shpfy Fulfillment Id" = field("Shopify Fulfillment Id");
+                RunPageLink = "EE Shopify Fulfillment Id" = field("Shopify Fulfillment Id");
                 RunPageMode = View;
                 ToolTip = 'View related posted sales shipments.';
             }

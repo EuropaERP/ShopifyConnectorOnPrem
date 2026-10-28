@@ -16,7 +16,7 @@ pageextension 98015 "Shpfy Sales Order" extends "Sales Order"
     {
         addafter("Your Reference")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;

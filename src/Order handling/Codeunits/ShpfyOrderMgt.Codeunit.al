@@ -144,7 +144,7 @@ codeunit 98064 "Shpfy Order Mgt."
             else
                 exit;
 
-        FieldNumber := FieldNo(RecordRef, SalesHeader.FieldName(SalesHeader."Shpfy Order No."));
+        FieldNumber := FieldNo(RecordRef, SalesHeader.FieldName(SalesHeader."EE Shopify Order No."));
         if FieldNumber <> 0 then begin
             FieldRef := RecordRef.Field(FieldNumber);
             OrderNo := FieldRef.Value();

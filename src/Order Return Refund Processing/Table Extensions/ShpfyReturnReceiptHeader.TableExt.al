@@ -11,7 +11,7 @@ tableextension 98010 "Shpfy Return Receipt Header" extends "Return Receipt Heade
 {
     fields
     {
-        field(98003; "Shpfy Refund Id"; BigInteger)
+        field(98003; "EE Shopify Refund Id"; BigInteger)
         {
             Caption = 'Shopify Refund Id';
             DataClassification = SystemMetadata;

@@ -16,7 +16,7 @@ pageextension 98010 "Shpfy Post. Sales Shipments" extends "Posted Sales Shipment
     {
         addafter("Package Tracking No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;
@@ -41,12 +41,12 @@ pageextension 98010 "Shpfy Post. Sales Shipments" extends "Posted Sales Shipment
             view(UnprocessedShipments)
             {
                 Caption = 'Unprocessed Shipments to Shopify';
-                Filters = where("Shpfy Order Id" = filter(<> 0), "Shpfy Fulfillment Id" = filter(= 0));
+                Filters = where("EE Shopify Order Id" = filter(<> 0), "EE Shopify Fulfillment Id" = filter(= 0));
             }
             view(SkippedShipments)
             {
                 Caption = 'Skipped Shipments to Shopify';
-                Filters = where("Shpfy Order Id" = filter(<> 0), "Shpfy Fulfillment Id" = filter(= -1 | -2));
+                Filters = where("EE Shopify Order Id" = filter(<> 0), "EE Shopify Fulfillment Id" = filter(= -1 | -2));
             }
         }
     }

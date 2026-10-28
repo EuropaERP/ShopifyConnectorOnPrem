@@ -14693,15 +14693,15 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Invoice Update - Control Shopify - Property Caption</note>
         </trans-unit>
-        <trans-unit id="PageExtension 3320324632 - Control 3473767785 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1821313830">
+        <trans-unit id="PageExtension 3320324632 - Control 3984265675 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1821313830">
           <source>Specifies the Shopify Order ID. Helps track the status of invoices within Shopify, with 0 indicating readiness to synchronize, -1 indicating an error, and -2 indicating that the shipment is skipped.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Invoice Update - Control Shpfy Order Id - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Invoice Update - Control EE Shopify Order Id - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 3320324632 - Control 3473767785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1821313830">
+        <trans-unit id="PageExtension 3320324632 - Control 3984265675 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1821313830">
           <source>Shopify Order Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Invoice Update - Control Shpfy Order Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Invoice Update - Control EE Shopify Order Id - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 1235092726 - Control 3700847453 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1673401186">
           <source>Specifies the order number from Shopify</source>
@@ -14728,15 +14728,15 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Shipment Update - NamedType ValueNotAllowedErr</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1394997847 - Control 842844957 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 950053399">
+        <trans-unit id="PageExtension 1394997847 - Control 749777655 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 950053399">
           <source>Specifies the Shopify Fulfillment ID. Helps track the status of shipments within Shopify, with 0 indicating readiness to synchronize, -1 indicating an error, and -2 indicating that the shipment is skipped.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Shipment Update - Control Shpfy Fulfillment Id - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Shipment Update - Control EE Shopify Fulfillment Id - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1394997847 - Control 842844957 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 950053399">
+        <trans-unit id="PageExtension 1394997847 - Control 749777655 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 950053399">
           <source>Shopify Fulfillment Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Shipment Update - Control Shpfy Fulfillment Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shpfy Sales Shipment Update - Control EE Shopify Fulfillment Id - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 211340624 - Control 4183766676 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4073709604">
           <source>Specifies the tracking company in Shopify where you can track your items.</source>
@@ -14753,160 +14753,160 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Gen. Journal Line - Field EE Shopify Transaction Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2330785775 - Field 3230039299 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2789509059">
+        <trans-unit id="TableExtension 2330785775 - Field 1703350132 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2789509059">
           <source>Specifies whether to include this item attribute in product synchronization to Shopify. Select "As Option" to export the attribute as a Shopify Product Option.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Item Attribute - Field Shpfy Incl. in Product Sync - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Item Attribute - Field EE Shopify Incl. Product Sync - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2330785775 - Field 3230039299 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2789509059">
+        <trans-unit id="TableExtension 2330785775 - Field 1703350132 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2789509059">
           <source>Include in Product Sync</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Item Attribute - Field Shpfy Incl. in Product Sync - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Item Attribute - Field EE Shopify Incl. Product Sync - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 1691673223 - Field 1054538553 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2925931323">
+        <trans-unit id="TableExtension 1691673223 - Field 396792203 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2925931323">
           <source>Shopify Refund Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Return Receipt Header - Field Shpfy Refund Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Return Receipt Header - Field EE Shopify Refund Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2262279200 - Field 1054538553 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1173465396">
+        <trans-unit id="TableExtension 2262279200 - Field 396792203 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1173465396">
           <source>Shopify Refund Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Return Receipt Line - Field Shpfy Refund Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Return Receipt Line - Field EE Shopify Refund Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2262279200 - Field 2503419739 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1173465396">
+        <trans-unit id="TableExtension 2262279200 - Field 2225607065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1173465396">
           <source>Shopify Refund Line Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Return Receipt Line - Field Shpfy Refund Line Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Return Receipt Line - Field EE Shopify Refund Line Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 1820289082 - Field 1054538553 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 552782286">
+        <trans-unit id="TableExtension 1820289082 - Field 396792203 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 552782286">
           <source>Shopify Refund Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Cr.Memo Header - Field Shpfy Refund Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Cr.Memo Header - Field EE Shopify Refund Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 3158763169 - Field 1054538553 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3059602325">
+        <trans-unit id="TableExtension 3158763169 - Field 396792203 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3059602325">
           <source>Shopify Refund Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Cr.Memo Line - Field Shpfy Refund Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Cr.Memo Line - Field EE Shopify Refund Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 3158763169 - Field 2503419739 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3059602325">
+        <trans-unit id="TableExtension 3158763169 - Field 2225607065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3059602325">
           <source>Shopify Refund Line Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Cr.Memo Line - Field Shpfy Refund Line Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Cr.Memo Line - Field EE Shopify Refund Line Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 481810013 - Field 3473767785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+        <trans-unit id="TableExtension 481810013 - Field 3984265675 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
           <source>Shopify Order Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header - Field Shpfy Order Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header - Field EE Shopify Order Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 481810013 - Field 579856415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+        <trans-unit id="TableExtension 481810013 - Field 3263011541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
           <source>Shopify Order No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header - Field Shpfy Order No. - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header - Field EE Shopify Order No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 481810013 - Field 1054538553 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+        <trans-unit id="TableExtension 481810013 - Field 396792203 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
           <source>Shopify Refund Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header - Field Shpfy Refund Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header - Field EE Shopify Refund Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 1144327051 - Field 3473767785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1948788855">
+        <trans-unit id="TableExtension 1144327051 - Field 3984265675 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1948788855">
           <source>Shopify Order Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header Archive - Field Shpfy Order Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header Archive - Field EE Shopify Order Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 1144327051 - Field 579856415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1948788855">
+        <trans-unit id="TableExtension 1144327051 - Field 3263011541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1948788855">
           <source>Shopify Order No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header Archive - Field Shpfy Order No. - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Header Archive - Field EE Shopify Order No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2160489694 - Field 3473767785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 809936682">
+        <trans-unit id="TableExtension 2160489694 - Field 3984265675 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 809936682">
           <source>Shopify Order Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Invoice Header - Field Shpfy Order Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Invoice Header - Field EE Shopify Order Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2160489694 - Field 579856415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 809936682">
+        <trans-unit id="TableExtension 2160489694 - Field 3263011541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 809936682">
           <source>Shopify Order No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Invoice Header - Field Shpfy Order No. - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Invoice Header - Field EE Shopify Order No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2790667653 - Field 2517695627 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2079186865">
+        <trans-unit id="TableExtension 2790667653 - Field 3497868505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2079186865">
           <source>Shopify Order Line Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Invoice Line - Field Shpfy Order Line Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Invoice Line - Field EE Shopify Order Line Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2790667653 - Field 579856415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2079186865">
+        <trans-unit id="TableExtension 2790667653 - Field 3263011541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2079186865">
           <source>Shopify Order No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Invoice Line - Field Shpfy Order No. - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Invoice Line - Field EE Shopify Order No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 958712886 - Field 2517695627 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
+        <trans-unit id="TableExtension 958712886 - Field 3497868505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
           <source>Shopify Order Line Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field Shpfy Order Line Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field EE Shopify Order Line Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 958712886 - Field 579856415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
+        <trans-unit id="TableExtension 958712886 - Field 3263011541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
           <source>Shopify Order No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field Shpfy Order No. - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field EE Shopify Order No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 958712886 - Field 1054538553 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
+        <trans-unit id="TableExtension 958712886 - Field 396792203 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
           <source>Shopify Refund Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field Shpfy Refund Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field EE Shopify Refund Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 958712886 - Field 2503419739 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
+        <trans-unit id="TableExtension 958712886 - Field 2225607065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
           <source>Shopify Refund Line Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field Shpfy Refund Line Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field EE Shopify Refund Line Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 958712886 - Field 130416149 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
+        <trans-unit id="TableExtension 958712886 - Field 4244805624 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
           <source>Shopify Refund Shipping Line Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field Shpfy Refund Shipping Line Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line - Field EE Shopify Refund Shp Line Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2168043412 - Field 2517695627 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2903552224">
+        <trans-unit id="TableExtension 2168043412 - Field 3497868505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2903552224">
           <source>Shopify Order Line Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line Archive - Field Shpfy Order Line Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line Archive - Field EE Shopify Order Line Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2168043412 - Field 579856415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2903552224">
+        <trans-unit id="TableExtension 2168043412 - Field 3263011541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2903552224">
           <source>Shopify Order No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line Archive - Field Shpfy Order No. - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Line Archive - Field EE Shopify Order No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 1570893165 - Field 842844957 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+        <trans-unit id="TableExtension 1570893165 - Field 749777655 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
           <source>Shopify Fulfillment Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Header - Field Shpfy Fulfillment Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Header - Field EE Shopify Fulfillment Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 1570893165 - Field 3473767785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+        <trans-unit id="TableExtension 1570893165 - Field 3984265675 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
           <source>Shopify Order Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Header - Field Shpfy Order Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Header - Field EE Shopify Order Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 1570893165 - Field 579856415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+        <trans-unit id="TableExtension 1570893165 - Field 3263011541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
           <source>Shopify Order No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Header - Field Shpfy Order No. - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Header - Field EE Shopify Order No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 3943091494 - Field 2517695627 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1114148978">
+        <trans-unit id="TableExtension 3943091494 - Field 3497868505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1114148978">
           <source>Shopify Order Line Id</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Line - Field Shpfy Order Line Id - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Line - Field EE Shopify Order Line Id - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 3943091494 - Field 579856415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1114148978">
+        <trans-unit id="TableExtension 3943091494 - Field 3263011541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1114148978">
           <source>Shopify Order No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Line - Field Shpfy Order No. - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Sales Shipment Line - Field EE Shopify Order No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 4246359769 - Field 205106048 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2271291437">
+        <trans-unit id="TableExtension 4246359769 - Field 2699462694 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2271291437">
           <source>Shopify Tracking Company</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Shipping Agent - Field Shpfy Tracking Company - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Shipping Agent - Field EE Shopify Tracking Company - Property Caption</note>
         </trans-unit>
-        <trans-unit id="TableExtension 2451614463 - Field 98859487 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1137163859">
+        <trans-unit id="TableExtension 2451614463 - Field 3650449589 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1137163859">
           <source>Signup Shop Url</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Signup Context Values - Field Shpfy Signup Shop Url - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Shpfy Signup Context Values - Field EE Shopify Signup Shop Url - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3510068437 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify Allocation Method</source>
@@ -18838,10 +18838,10 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Shpfy Weight Unit - EnumValue Pounds - Property Caption</note>
         </trans-unit>
-        <trans-unit id="EnumExtension 1393996773 - EnumValue 3702298894 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Enum 3068241891">
+        <trans-unit id="EnumExtension 1393996773 - EnumValue 3108099870 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Enum 3068241891">
           <source>Shopify</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">EnumExtension ShopifySignupContext - EnumValue Shopify - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">EnumExtension ShopifySignupContext - EnumValue EE Shopify - Property Caption</note>
         </trans-unit>
         <trans-unit id="PermissionSet 3340356434 - Property 2879900210" maxwidth="30" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shopify - Admin</source>

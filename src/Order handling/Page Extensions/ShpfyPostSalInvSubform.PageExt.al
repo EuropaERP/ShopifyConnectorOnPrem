@@ -16,7 +16,7 @@ pageextension 98011 "Shpfy Post. Sal. Inv. Subform" extends "Posted Sales Invoic
     {
         addafter("Item Reference No.")
         {
-            field(ShpfyOrderNo; Rec."Shpfy Order No.")
+            field(ShpfyOrderNo; Rec."EE Shopify Order No.")
             {
                 ApplicationArea = All;
                 DrillDown = true;

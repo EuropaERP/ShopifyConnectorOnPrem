@@ -14,20 +14,20 @@ tableextension 98006 "Shpfy Sales Shipment Header" extends "Sales Shipment Heade
 {
     fields
     {
-        field(98000; "Shpfy Order Id"; BigInteger)
+        field(98000; "EE Shopify Order Id"; BigInteger)
         {
             Caption = 'Shopify Order Id';
             DataClassification = CustomerContent;
             Editable = false;
         }
 
-        field(98002; "Shpfy Order No."; Code[50])
+        field(98002; "EE Shopify Order No."; Code[50])
         {
             Caption = 'Shopify Order No.';
             DataClassification = CustomerContent;
             Editable = false;
         }
-        field(98003; "Shpfy Fulfillment Id"; BigInteger)
+        field(98003; "EE Shopify Fulfillment Id"; BigInteger)
         {
             Caption = 'Shopify Fulfillment Id';
             DataClassification = CustomerContent;

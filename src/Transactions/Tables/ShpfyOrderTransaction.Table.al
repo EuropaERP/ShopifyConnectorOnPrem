@@ -224,14 +224,14 @@ table 98033 "Shpfy Order Transaction"
         {
             Caption = 'Sales Document No.';
             FieldClass = FlowField;
-            CalcFormula = lookup("Sales Header"."No." where("Shpfy Order Id" = field("Shopify Order Id")));
+            CalcFormula = lookup("Sales Header"."No." where("EE Shopify Order Id" = field("Shopify Order Id")));
         }
 
         field(102; "Posted Invoice No."; Code[20])
         {
             Caption = 'Posted Invoice No.';
             FieldClass = FlowField;
-            CalcFormula = lookup("Sales Invoice Header"."No." where("Shpfy Order Id" = field("Shopify Order Id")));
+            CalcFormula = lookup("Sales Invoice Header"."No." where("EE Shopify Order Id" = field("Shopify Order Id")));
         }
 #if not CLEANSCHEMA31
         field(103; "Shop Code"; Code[20])

@@ -11,7 +11,7 @@ tableextension 98012 "Shpfy Item Attribute" extends "Item Attribute"
 {
     fields
     {
-        field(98000; "Shpfy Incl. in Product Sync"; Enum "Shpfy Incl. in Product Sync")
+        field(98000; "EE Shopify Incl. Product Sync"; Enum "Shpfy Incl. in Product Sync")
         {
             Caption = 'Include in Product Sync';
             DataClassification = CustomerContent;

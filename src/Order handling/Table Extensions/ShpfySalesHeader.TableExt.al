@@ -14,14 +14,14 @@ tableextension 98001 "Shpfy Sales Header" extends "Sales Header"
 {
     fields
     {
-        field(98000; "Shpfy Order Id"; BigInteger)
+        field(98000; "EE Shopify Order Id"; BigInteger)
         {
             Caption = 'Shopify Order Id';
             DataClassification = CustomerContent;
             Editable = false;
         }
 
-        field(98001; "Shpfy Order No."; Code[50])
+        field(98001; "EE Shopify Order No."; Code[50])
         {
             Caption = 'Shopify Order No.';
             DataClassification = CustomerContent;
@@ -29,17 +29,17 @@ tableextension 98001 "Shpfy Sales Header" extends "Sales Header"
         }
 
 #if not CLEANSCHEMA28
-        field(98002; "Shpfy Risk Level"; Enum "Shpfy Risk Level")
+        field(98002; "EE Shopify Risk Level"; Enum "Shpfy Risk Level")
         {
             Caption = 'Risk Level';
             FieldClass = FlowField;
-            CalcFormula = lookup("Shpfy Order Header"."Risk Level" where("Shopify Order Id" = field("Shpfy Order Id")));
+            CalcFormula = lookup("Shpfy Order Header"."Risk Level" where("Shopify Order Id" = field("EE Shopify Order Id")));
             ObsoleteReason = 'This field is not imported.';
                             ObsoleteState = Removed;
                             ObsoleteTag = '28.0';
         }
 #endif
-        field(98003; "Shpfy Refund Id"; BigInteger)
+        field(98003; "EE Shopify Refund Id"; BigInteger)
         {
             Caption = 'Shopify Refund Id';
             DataClassification = CustomerContent;

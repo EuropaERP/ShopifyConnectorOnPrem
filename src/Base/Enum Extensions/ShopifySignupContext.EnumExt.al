@@ -15,7 +15,7 @@ enumextension 98000 ShopifySignupContext extends "Signup Context"
     /// <summary>
     /// Value for the Shopify context. This value is defined in the signup URL and stored by Platform
     /// </summary>
-    value(98000; Shopify)
+    value(98000; "EE Shopify")
     {
         Caption = 'Shopify';
     }

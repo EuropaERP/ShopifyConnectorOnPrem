@@ -14,14 +14,14 @@ tableextension 98003 "Shpfy Sales Invoice Line" extends "Sales Invoice Line"
 {
     fields
     {
-        field(98000; "Shpfy Order Line Id"; BigInteger)
+        field(98000; "EE Shopify Order Line Id"; BigInteger)
         {
             Caption = 'Shopify Order Line Id';
             DataClassification = CustomerContent;
             Editable = false;
         }
 
-        field(98001; "Shpfy Order No."; Code[50])
+        field(98001; "EE Shopify Order No."; Code[50])
         {
             Caption = 'Shopify Order No.';
             DataClassification = CustomerContent;
