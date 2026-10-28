@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 using Microsoft.Sales.History;
 using Microsoft.Sales.Posting;
 using Microsoft.Warehouse.Activity;
 
-codeunit 30262 "Shpfy Document Link Mgt."
+codeunit 98162 "Shpfy Document Link Mgt."
 {
     Permissions = TableData "Shpfy Doc. Link To Doc." = imd;
 

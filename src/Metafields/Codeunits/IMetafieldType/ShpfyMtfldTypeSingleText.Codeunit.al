@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30323 "Shpfy Mtfld Type Single Text" implements "Shpfy IMetafield Type"
+codeunit 98223 "Shpfy Mtfld Type Single Text" implements "Shpfy IMetafield Type"
 {
     procedure HasAssistEdit(): Boolean
     begin

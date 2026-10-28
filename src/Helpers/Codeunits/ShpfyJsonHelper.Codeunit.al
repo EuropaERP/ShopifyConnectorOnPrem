@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Foundation.Address;
 using Microsoft.Foundation.Company;
@@ -12,9 +12,9 @@ using System.Text;
 using System.Utilities;
 
 /// <summary>
-/// Codeunit Shpfy Json Helper (ID 30157).
+/// Codeunit Shpfy Json Helper (ID 98057).
 /// </summary>
-codeunit 30157 "Shpfy Json Helper"
+codeunit 98057 "Shpfy Json Helper"
 {
     Access = Internal;
     SingleInstance = true;

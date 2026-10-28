@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Environment;
 
 /// <summary>
-/// Codeunit Shpfy Variant API (ID 30189).
+/// Codeunit Shpfy Variant API (ID 98089).
 /// </summary>
-codeunit 30189 "Shpfy Variant API"
+codeunit 98089 "Shpfy Variant API"
 {
     Access = Internal;
 

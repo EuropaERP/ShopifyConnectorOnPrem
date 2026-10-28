@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30280 "Shpfy Bulk UpdateProductImage" implements "Shpfy IBulk Operation"
+codeunit 98180 "Shpfy Bulk UpdateProductImage" implements "Shpfy IBulk Operation"
 {
     Access = Internal;
 

@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Utilities;
 using System.Reflection;
 
 /// <summary>
-/// Table Shpfy Skipped Record (ID 30159).
+/// Table Shpfy Skipped Record (ID 98059).
 /// </summary>
-table 30159 "Shpfy Skipped Record"
+table 98059 "Shpfy Skipped Record"
 {
     Caption = 'Shopify Skipped Record';
     DataClassification = CustomerContent;

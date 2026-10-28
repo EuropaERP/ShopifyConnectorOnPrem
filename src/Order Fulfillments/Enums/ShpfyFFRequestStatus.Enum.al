@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy FF Request Status (ID 30178).
+/// Enum Shpfy FF Request Status (ID 98078).
 /// </summary>
-enum 30178 "Shpfy FF Request Status"
+enum 98078 "Shpfy FF Request Status"
 {
     Access = Public;
     Caption = 'Shopify Fulfillment Request Status';

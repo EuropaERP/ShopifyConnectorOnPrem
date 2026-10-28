@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Report Shpfy Add Company to Shopify (ID 30113).
+/// Report Shpfy Add Company to Shopify (ID 98013).
 /// </summary>
-report 30113 "Shpfy Add Company to Shopify"
+report 98013 "Shpfy Add Company to Shopify"
 {
     ApplicationArea = All;
     Caption = 'Add Company to Shopify';

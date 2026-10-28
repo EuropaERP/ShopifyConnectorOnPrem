@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.GeneralLedger.Setup;
 using Microsoft.Sales.Document;
 using Microsoft.Sales.History;
 using Microsoft.Utilities;
 
-page 30172 "Shpfy Order Totals FactBox"
+page 98072 "Shpfy Order Totals FactBox"
 {
     ApplicationArea = All;
     Caption = 'Order Totals';

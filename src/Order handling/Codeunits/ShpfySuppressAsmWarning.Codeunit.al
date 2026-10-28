@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Assembly.Document;
 
 /// <summary>
-/// Codeunit Shpfy Suppress ASM Warning (ID 30210).
+/// Codeunit Shpfy Suppress ASM Warning (ID 98110).
 /// </summary>
-codeunit 30220 "Shpfy Suppress Asm Warning"
+codeunit 98120 "Shpfy Suppress Asm Warning"
 {
     Access = Internal;
     //Set the event subscribers to manual binding;

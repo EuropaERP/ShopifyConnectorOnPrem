@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Contact State (ID 30107).
+/// Enum Shpfy Contact State (ID 98007).
 /// </summary>
-enum 30148 "Shpfy Default Cont. Permission"
+enum 98048 "Shpfy Default Cont. Permission"
 {
     Caption = 'Shopify Default Contact Permission';
     Extensible = false;

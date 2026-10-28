@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.GeneralLedger.Account;
 using Microsoft.Foundation.Company;
@@ -14,7 +14,7 @@ using System.Environment.Configuration;
 using System.Telemetry;
 using System.Utilities;
 
-page 30136 "Shpfy Connector Guide"
+page 98036 "Shpfy Connector Guide"
 {
     Caption = 'Shopify Connector Setup';
     PageType = NavigatePage;
@@ -542,7 +542,7 @@ page 30136 "Shpfy Connector Guide"
         CustomerTemplateNotFoundErr: Label 'No customer template was found, please visit Configuration Templates page to create a customer template.';
         ItemTemplateNotFoundErr: Label 'No item template was found, please visit Configuration Templates page to create an item template.';
         InitialImportWaitMsg: Label 'We''re still importing data from your shop.';
-        InitialImportTakingLongerMsg: Label 'It looks like this may take a while. You can look around Business Central while we continue to import in the background. Please visit the Shopify Initial Import page to check the status.', Comment = 'Shopify Initial Import is page 30137 "Shpfy Initial Import"';
+        InitialImportTakingLongerMsg: Label 'It looks like this may take a while. You can look around Business Central while we continue to import in the background. Please visit the Shopify Initial Import page to check the status.', Comment = 'Shopify Initial Import is page 98037 "Shpfy Initial Import"';
 
     local procedure LoadTopBanners()
     begin

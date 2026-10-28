@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.SalesTax;
 using Microsoft.Finance.VAT.Setup;
 
 /// <summary>
-/// Table Shpfy Tax Area (ID 30109).
+/// Table Shpfy Tax Area (ID 98009).
 /// </summary>
-table 30109 "Shpfy Tax Area"
+table 98009 "Shpfy Tax Area"
 {
     Access = Internal;
     Caption = 'Shopify Tax Area';

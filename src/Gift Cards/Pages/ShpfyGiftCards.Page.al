@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Gift Cards (ID 30110).
+/// Page Shpfy Gift Cards (ID 98010).
 /// </summary>
-page 30110 "Shpfy Gift Cards"
+page 98010 "Shpfy Gift Cards"
 {
 
     ApplicationArea = All;

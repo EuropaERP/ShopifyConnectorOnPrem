@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30144 "Shpfy Shop Document Type" implements "Shpfy IOpenShopifyDocument"
+enum 98044 "Shpfy Shop Document Type" implements "Shpfy IOpenShopifyDocument"
 {
     Extensible = true;
     DefaultImplementation = "Shpfy IOpenShopifyDocument" = "Shpfy OpenDoc NotSupported";

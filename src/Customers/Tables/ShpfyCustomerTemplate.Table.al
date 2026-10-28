@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 using System.IO;
 
 /// <summary>
-/// Table Shpfy Customer Template (ID 30107).
+/// Table Shpfy Customer Template (ID 98007).
 /// </summary>
-table 30107 "Shpfy Customer Template"
+table 98007 "Shpfy Customer Template"
 {
     Access = Internal;
     DataClassification = CustomerContent;

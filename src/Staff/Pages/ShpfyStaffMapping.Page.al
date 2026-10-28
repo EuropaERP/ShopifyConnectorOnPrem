@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Staff Mapping (ID 30171).
+/// Page Shpfy Staff Mapping (ID 98071).
 /// </summary>
-page 30171 "Shpfy Staff Mapping"
+page 98071 "Shpfy Staff Mapping"
 {
     ApplicationArea = All;
     Caption = 'Shopify Staff Member Mapping';

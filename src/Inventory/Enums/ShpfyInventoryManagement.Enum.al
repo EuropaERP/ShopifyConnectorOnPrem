@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Inventory Management (ID 30124).
+/// Enum Shpfy Inventory Management (ID 98024).
 /// </summary>
-enum 30124 "Shpfy Inventory Management"
+enum 98024 "Shpfy Inventory Management"
 {
     Access = Internal;
     Caption = 'Shopify Inventory Management';

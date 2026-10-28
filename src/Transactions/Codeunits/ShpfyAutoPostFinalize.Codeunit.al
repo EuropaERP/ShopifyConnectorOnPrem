@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.GeneralLedger.Journal;
 
 /// <summary>
-/// Codeunit Shpfy Auto Post Finalize (ID 30423).
+/// Codeunit Shpfy Auto Post Finalize (ID 98323).
 /// Runs cleanup and skipped-record persistence in isolated, trappable transactions.
 /// </summary>
-codeunit 30423 "Shpfy Auto Post Finalize"
+codeunit 98323 "Shpfy Auto Post Finalize"
 {
     Access = Internal;
     TableNo = "Shpfy Order Transaction";

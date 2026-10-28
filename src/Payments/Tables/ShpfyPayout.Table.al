@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shopify Payout (ID 30125).
+/// Table Shopify Payout (ID 98025).
 /// </summary>
-table 30125 "Shpfy Payout"
+table 98025 "Shpfy Payout"
 {
     Caption = 'Shopify Payout';
     DataClassification = CustomerContent;

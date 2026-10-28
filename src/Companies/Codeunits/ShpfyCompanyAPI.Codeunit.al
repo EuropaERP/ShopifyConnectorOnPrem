@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Codeunit Shpfy Company API (ID 30286).
+/// Codeunit Shpfy Company API (ID 98186).
 /// </summary>
-codeunit 30286 "Shpfy Company API"
+codeunit 98186 "Shpfy Company API"
 {
     Access = Internal;
     Permissions = tabledata Customer = rim;

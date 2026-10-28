@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.Currency;
 using Microsoft.Finance.GeneralLedger.Account;
@@ -26,9 +26,9 @@ using System.Telemetry;
 using System.Threading;
 
 /// <summary>
-/// Table Shpfy Shop (ID 30102).
+/// Table Shpfy Shop (ID 98002).
 /// </summary>
-table 30102 "Shpfy Shop"
+table 98002 "Shpfy Shop"
 {
     Caption = 'Shopify Shop';
     DataClassification = SystemMetadata;

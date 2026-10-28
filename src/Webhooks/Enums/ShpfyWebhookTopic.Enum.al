@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Webhook Topic (ID 30167).
+/// Enum Shpfy Webhook Topic (ID 98067).
 /// </summary>
-enum 30167 "Shpfy Webhook Topic"
+enum 98067 "Shpfy Webhook Topic"
 {
     Caption = 'Shopify Webhook Topic';
     Extensible = false;

@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-page 30141 "Shpfy Fulfillment Orders"
+page 98041 "Shpfy Fulfillment Orders"
 {
     ApplicationArea = All;
     Caption = 'Fulfillment Orders';

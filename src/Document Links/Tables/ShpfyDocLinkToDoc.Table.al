@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-table 30146 "Shpfy Doc. Link To Doc."
+table 98046 "Shpfy Doc. Link To Doc."
 {
     Caption = 'Doc. Link To BC Doc.';
     DataClassification = SystemMetadata;

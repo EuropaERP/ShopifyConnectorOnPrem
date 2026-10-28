@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-page 30137 "Shpfy Initial Import"
+page 98037 "Shpfy Initial Import"
 {
     Caption = 'Shopify Initial Import';
     PageType = Worksheet;

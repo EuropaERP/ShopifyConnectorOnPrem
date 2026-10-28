@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Order Purchasing Entity (ID 30150).
+/// Enum Shpfy Order Purchasing Entity (ID 98050).
 /// </summary>
-enum 30150 "Shpfy Order Purchasing Entity"
+enum 98050 "Shpfy Order Purchasing Entity"
 {
     Access = Internal;
     Caption = 'Shopify Order Purchasing Entity';

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Processing Method (ID 30118).
+/// Enum Shpfy Processing Method (ID 98018).
 /// </summary>
-enum 30118 "Shpfy Processing Method"
+enum 98018 "Shpfy Processing Method"
 {
     Caption = 'Shopify Processing Method';
     Extensible = false;

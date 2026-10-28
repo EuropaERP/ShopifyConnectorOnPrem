@@ -3,16 +3,16 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 using System.Environment;
 using System.Utilities;
 
 /// <summary>
-/// Codeunit Shpfy Hash (ID 30156).
+/// Codeunit Shpfy Hash (ID 98056).
 /// </summary>
-codeunit 30156 "Shpfy Hash"
+codeunit 98056 "Shpfy Hash"
 {
     Access = Internal;
 

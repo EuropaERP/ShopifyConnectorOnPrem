@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Codeunit Shpfy Sync Shop Locations (ID 30198).
+/// Codeunit Shpfy Sync Shop Locations (ID 98098).
 /// </summary>
-codeunit 30198 "Shpfy Sync Shop Locations"
+codeunit 98098 "Shpfy Sync Shop Locations"
 {
     Access = Internal;
     TableNo = "Shpfy Shop";

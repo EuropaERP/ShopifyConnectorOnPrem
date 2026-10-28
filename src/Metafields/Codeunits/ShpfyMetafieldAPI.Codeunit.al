@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30316 "Shpfy Metafield API"
+codeunit 98216 "Shpfy Metafield API"
 {
     Access = Internal;
 

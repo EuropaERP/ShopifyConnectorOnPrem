@@ -3,25 +3,25 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
 /// <summary>
-/// TableExtension Shpfy Sales Invoice Header (ID 30102) extends Record Sales Invoice Header.
+/// TableExtension Shpfy Sales Invoice Header (ID 98002) extends Record Sales Invoice Header.
 /// </summary>
-tableextension 30102 "Shpfy Sales Invoice Header" extends "Sales Invoice Header"
+tableextension 98002 "Shpfy Sales Invoice Header" extends "Sales Invoice Header"
 {
     fields
     {
-        field(30100; "Shpfy Order Id"; BigInteger)
+        field(98000; "Shpfy Order Id"; BigInteger)
         {
             Caption = 'Shopify Order Id';
             DataClassification = CustomerContent;
             Editable = false;
         }
 
-        field(30101; "Shpfy Order No."; Code[50])
+        field(98001; "Shpfy Order No."; Code[50])
         {
             Caption = 'Shopify Order No.';
             DataClassification = CustomerContent;

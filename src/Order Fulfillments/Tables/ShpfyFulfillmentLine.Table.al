@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-table 30139 "Shpfy Fulfillment Line"
+table 98039 "Shpfy Fulfillment Line"
 {
     Caption = 'Fulfillment Line';
     DataClassification = SystemMetadata;

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Metafields (ID 30163).
+/// Page Shpfy Metafields (ID 98063).
 /// </summary>
-page 30163 "Shpfy Metafields"
+page 98063 "Shpfy Metafields"
 {
     Caption = 'Shopify Metafields';
     Extensible = false;

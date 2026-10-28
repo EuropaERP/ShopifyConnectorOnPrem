@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Codeunit Shpfy GraphQL Queries (ID 30154).
+/// Codeunit Shpfy GraphQL Queries (ID 98054).
 /// </summary>
-codeunit 30154 "Shpfy GraphQL Queries"
+codeunit 98054 "Shpfy GraphQL Queries"
 {
     Access = Internal;
     SingleInstance = true;

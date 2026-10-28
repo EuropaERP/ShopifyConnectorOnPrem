@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Product Status (ID 30130).
+/// Enum Shpfy Product Status (ID 98030).
 /// </summary>
-enum 30130 "Shpfy Product Status"
+enum 98030 "Shpfy Product Status"
 {
     Caption = 'Shopify Product Status';
     Extensible = false;

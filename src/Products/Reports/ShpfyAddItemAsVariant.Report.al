@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
 /// <summary>
 /// A report to add items as variants to a parent product.
 /// </summary>
-report 30117 "Shpfy Add Item As Variant"
+report 98017 "Shpfy Add Item As Variant"
 {
     ApplicationArea = All;
     Caption = 'Add Item as Shopify Variant';

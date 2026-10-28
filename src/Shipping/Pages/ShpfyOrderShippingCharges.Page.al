@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Order Shipping Charges (ID 30128).
+/// Page Shpfy Order Shipping Charges (ID 98028).
 /// </summary>
-page 30128 "Shpfy Order Shipping Charges"
+page 98028 "Shpfy Order Shipping Charges"
 {
     Caption = 'Shopify Order Shipping Charges';
     DeleteAllowed = false;

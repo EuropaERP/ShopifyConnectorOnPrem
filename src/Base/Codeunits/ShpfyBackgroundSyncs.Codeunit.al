@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Environment.Configuration;
 using System.Threading;
 
 /// <summary>
-/// Codeunit Shpfy Background Syncs (ID 30101).
+/// Codeunit Shpfy Background Syncs (ID 98001).
 /// </summary>
-codeunit 30101 "Shpfy Background Syncs"
+codeunit 98001 "Shpfy Background Syncs"
 {
     Access = Internal;
 
@@ -33,7 +33,7 @@ codeunit 30101 "Shpfy Background Syncs"
     internal procedure CountrySync(var Shop: Record "Shpfy Shop")
     var
         Parameters: Text;
-        CountryParamtersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Countries" id="30110"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        CountryParamtersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Countries" id="98010"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
         SyncTypeLbl: Label 'Countries';
     begin
         Shop.SetRange("Allow Background Syncs", true);
@@ -77,7 +77,7 @@ codeunit 30101 "Shpfy Background Syncs"
         Shop: Record "Shpfy Shop";
         Parameters: Text;
         SyncTypeLbl: Label 'Customers';
-        CustomerParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Customers" id="30100"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        CustomerParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Customers" id="98000"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
         JobQueueId: Guid;
     begin
         if Shop.Get(ShopCode) then begin
@@ -100,7 +100,7 @@ codeunit 30101 "Shpfy Background Syncs"
     var
         Parameters: Text;
         SyncTypeLbl: Label 'Customers';
-        CustomerParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Customers" id="30100"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        CustomerParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Customers" id="98000"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
     begin
         Shop.SetRange("Allow Background Syncs", true);
         if not Shop.IsEmpty then begin
@@ -139,7 +139,7 @@ codeunit 30101 "Shpfy Background Syncs"
     var
         Parameters: Text;
         SyncTypeLbl: Label 'Companies';
-        CompanyParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Companies" id="30114"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        CompanyParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Companies" id="98014"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
     begin
         Shop.SetRange("Allow Background Syncs", true);
         if not Shop.IsEmpty() then begin
@@ -227,7 +227,7 @@ codeunit 30101 "Shpfy Background Syncs"
     var
         ShopifyShopInventory: Record "Shpfy Shop Inventory";
         Parameters: Text;
-        InventoryParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Stock To Shopify" id="30102"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        InventoryParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Stock To Shopify" id="98002"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
     begin
         Shop.SetRange("Allow Background Syncs", true);
         if not Shop.IsEmpty then begin
@@ -253,7 +253,7 @@ codeunit 30101 "Shpfy Background Syncs"
         Parameters: Text;
         FilterStrings: Dictionary of [Code[20], Text];
         SyncDescriptionMsg: Label 'Shopify order sync of orders: %1', Comment = '%1 = Shop Code filter';
-        ImportOrderParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Sync Orders from Shopify" id="30104"><DataItems><DataItem name="Shop">%1</DataItem><DataItem name="OrdersToImport">%2</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View, %2 = OrderToImport Record View', Locked = true;
+        ImportOrderParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Sync Orders from Shopify" id="98004"><DataItems><DataItem name="Shop">%1</DataItem><DataItem name="OrdersToImport">%2</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View, %2 = OrderToImport Record View', Locked = true;
     begin
         if OrdersToImport.FindSet(false) then
             repeat
@@ -281,7 +281,7 @@ codeunit 30101 "Shpfy Background Syncs"
     internal procedure OrderSync(var Shop: Record "Shpfy Shop")
     var
         Parameters: Text;
-        OrderParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Sync Orders from Shopify" id="30104"><DataItems><DataItem name="Shop">%1</DataItem><DataItem name="OrdersToImport">VERSION(1) SORTING(Field1)</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        OrderParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Sync Orders from Shopify" id="98004"><DataItems><DataItem name="Shop">%1</DataItem><DataItem name="OrdersToImport">VERSION(1) SORTING(Field1)</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
         StartDataItemShopTxt: Label '<DataItem name="Shop">', Locked = true;
         EndDataItemShopTxt: Label '</DataItem><DataItem name="OrdersToImport">', Locked = true;
         NameShopTxt: Label 'name="Shop">', Locked = true;
@@ -306,7 +306,7 @@ codeunit 30101 "Shpfy Background Syncs"
     internal procedure SyncAllOrders(var Shop: Record "Shpfy Shop")
     var
         Parameters: Text;
-        OrderParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Sync Orders from Shopify" id="30104"><DataItems><DataItem name="Shop">%1</DataItem><DataItem name="OrdersToImport">VERSION(1) SORTING(Field1)</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        OrderParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Sync Orders from Shopify" id="98004"><DataItems><DataItem name="Shop">%1</DataItem><DataItem name="OrdersToImport">VERSION(1) SORTING(Field1)</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
     begin
         Parameters := StrSubstNo(OrderParametersTxt, Shop.GetView());
         EnqueueJobEntry(Report::"Shpfy Sync Orders from Shopify", StrSubstNo(Parameters, Shop.GetView(false)), StrSubstNo(SyncDescriptionTxt, OrderSyncTypeTxt, Shop.GetFilter(Code)), true, false, true);
@@ -329,7 +329,7 @@ codeunit 30101 "Shpfy Background Syncs"
     internal procedure PayoutsSync(var Shop: Record "Shpfy Shop")
     var
         Parameters: text;
-        PaymentParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Payments" id="30105"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        PaymentParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Payments" id="98005"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
     begin
         Shop.SetRange("Allow Background Syncs", true);
         if not Shop.IsEmpty then begin
@@ -360,7 +360,7 @@ codeunit 30101 "Shpfy Background Syncs"
     internal procedure DisputesSync(var Shop: Record "Shpfy Shop")
     var
         Parameters: text;
-        PaymentParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Disputes" id="30120"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        PaymentParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Disputes" id="98020"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
     begin
         Shop.SetRange("Allow Background Syncs", true);
         if not Shop.IsEmpty then begin
@@ -397,7 +397,7 @@ codeunit 30101 "Shpfy Background Syncs"
     var
         Shop: Record "Shpfy Shop";
         Parameters: Text;
-        ImageParamatersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Images" id="30107"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
+        ImageParamatersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Images" id="98007"><DataItems><DataItem name="Shop">%1</DataItem></DataItems></ReportParameters>', Comment = '%1 = Shop Record View', Locked = true;
         JobQueueId: Guid;
     begin
         if Shop.Get(ShopCode) then begin
@@ -421,7 +421,7 @@ codeunit 30101 "Shpfy Background Syncs"
     var
         SyncProductImages: Codeunit "Shpfy Sync Product Image";
         Parameters: text;
-        ImageParamatersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Images" id="30107"><Options><Field name="ProductFilterTxt">%1</Field></Options><DataItems><DataItem name="Shop">%2</DataItem></DataItems></ReportParameters>', Comment = '%1 = Item filter, %2 = Shop Record View', Locked = true;
+        ImageParamatersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Images" id="98007"><Options><Field name="ProductFilterTxt">%1</Field></Options><DataItems><DataItem name="Shop">%2</DataItem></DataItems></ReportParameters>', Comment = '%1 = Item filter, %2 = Shop Record View', Locked = true;
     begin
         Shop.SetRange("Allow Background Syncs", true);
         if not Shop.IsEmpty then begin
@@ -478,7 +478,7 @@ codeunit 30101 "Shpfy Background Syncs"
     var
         Parameters: Text;
         SyncTypeLbl: Label 'Catalog Prices';
-        CatalogPricesParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Catalog Prices" id="30116"><Options><Field name="CompanyId">%1</Field><Field name="CatalogType">%2</Field></Options><DataItems><DataItem name="Shop">%3</DataItem></DataItems></ReportParameters>', Comment = '%1 = Company Id, %2 = Catalog Type, %3 = Shop Record View', Locked = true;
+        CatalogPricesParametersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Catalog Prices" id="98016"><Options><Field name="CompanyId">%1</Field><Field name="CatalogType">%2</Field></Options><DataItems><DataItem name="Shop">%3</DataItem></DataItems></ReportParameters>', Comment = '%1 = Company Id, %2 = Catalog Type, %3 = Shop Record View', Locked = true;
     begin
         Shop.SetRange("Allow Background Syncs", true);
         if not Shop.IsEmpty then begin
@@ -523,7 +523,7 @@ codeunit 30101 "Shpfy Background Syncs"
     var
         Shop: Record "Shpfy Shop";
         Parameters: Text;
-        ProductParmatersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Products" id="30108"><Options><Field name="OnlySyncPrices">%1</Field><Field name="NumberOfRecords">%3</Field></Options><DataItems><DataItem name="Shop">%2</DataItem></DataItems></ReportParameters>', Comment = '%1 = PricesOnly, %2 = Shop Record View, %3 = Test', Locked = true;
+        ProductParmatersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Products" id="98008"><Options><Field name="OnlySyncPrices">%1</Field><Field name="NumberOfRecords">%3</Field></Options><DataItems><DataItem name="Shop">%2</DataItem></DataItems></ReportParameters>', Comment = '%1 = PricesOnly, %2 = Shop Record View, %3 = Test', Locked = true;
         JobQueueId: Guid;
     begin
         if Shop.Get(ShopCode) then begin
@@ -550,7 +550,7 @@ codeunit 30101 "Shpfy Background Syncs"
     local procedure ProductsSync(var Shop: Record "Shpfy Shop"; PricesOnly: Boolean)
     var
         Parameters: Text;
-        ProductParmatersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Products" id="30108"><Options><Field name="OnlySyncPrices">%1</Field></Options><DataItems><DataItem name="Shop">%2</DataItem></DataItems></ReportParameters>', Comment = '%1 = PricesOnly, %2 = Shop Record View', Locked = true;
+        ProductParmatersTxt: Label '<?xml version="1.0" standalone="yes"?><ReportParameters name="Shpfy Sync Products" id="98008"><Options><Field name="OnlySyncPrices">%1</Field></Options><DataItems><DataItem name="Shop">%2</DataItem></DataItems></ReportParameters>', Comment = '%1 = PricesOnly, %2 = Shop Record View', Locked = true;
     begin
         Shop.SetRange("Allow Background Syncs", true);
         if not Shop.IsEmpty then begin

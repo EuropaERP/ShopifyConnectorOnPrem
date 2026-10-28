@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Bank.BankAccount;
 using Microsoft.Finance.Dimension;
@@ -12,7 +12,7 @@ using Microsoft.Foundation.NoSeries;
 using Microsoft.Sales.History;
 using Microsoft.Sales.Receivables;
 
-report 30118 "Shpfy Suggest Payments"
+report 98018 "Shpfy Suggest Payments"
 {
     Caption = 'Suggest Shopify Payments';
     ProcessingOnly = true;

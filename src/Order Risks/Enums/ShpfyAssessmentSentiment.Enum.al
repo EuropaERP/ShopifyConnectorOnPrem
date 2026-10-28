@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Assessment Sentiment (ID 30164).
+/// Enum Shpfy Assessment Sentiment (ID 98064).
 /// </summary>
-enum 30164 "Shpfy Assessment Sentiment"
+enum 98064 "Shpfy Assessment Sentiment"
 {
     Caption = 'Shopify Assessment Sentiment';
     Extensible = false;

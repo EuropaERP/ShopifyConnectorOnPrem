@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Tags (ID 30104).
+/// Page Shpfy Tags (ID 98004).
 /// </summary>
-page 30104 "Shpfy Tags"
+page 98004 "Shpfy Tags"
 {
     Caption = 'Shopify Tags';
     PageType = List;

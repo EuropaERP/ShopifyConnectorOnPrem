@@ -1,4 +1,4 @@
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.RoleCenters;
 using System.Environment;
@@ -16,7 +16,7 @@ using System.Telemetry;
 /// <summary>
 /// A codeunit for setting up Shopify guided experience.
 /// </summary>
-codeunit 30201 "Shpfy Guided Experience"
+codeunit 98101 "Shpfy Guided Experience"
 {
     Access = Internal;
 

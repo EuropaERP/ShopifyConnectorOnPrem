@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 #if not CLEANSCHEMA31
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.SalesTax;
 using Microsoft.Finance.VAT.Setup;
@@ -11,9 +11,9 @@ using Microsoft.Inventory.Item;
 using System.IO;
 
 /// <summary>
-/// Table Shpfy Shop Collection Map (ID 30128).
+/// Table Shpfy Shop Collection Map (ID 98028).
 /// </summary>
-table 30128 "Shpfy Shop Collection Map"
+table 98028 "Shpfy Shop Collection Map"
 {
     Access = Internal;
     Caption = 'Shopify Shop Collection';

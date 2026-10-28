@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30161 "Shpfy Resource Type" implements "Shpfy ICreate Translation"
+enum 98061 "Shpfy Resource Type" implements "Shpfy ICreate Translation"
 {
     Access = Internal;
     Caption = 'Shopify  Resource Type';

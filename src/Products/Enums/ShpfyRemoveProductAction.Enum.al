@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Remove Product Action (ID 30131) implements Interface Shpfy IRemoveProductAction.
+/// Enum Shpfy Remove Product Action (ID 98031) implements Interface Shpfy IRemoveProductAction.
 /// </summary>
-enum 30131 "Shpfy Remove Product Action" implements "Shpfy IRemoveProductAction"
+enum 98031 "Shpfy Remove Product Action" implements "Shpfy IRemoveProductAction"
 {
     Caption = 'Shopify Remove Product Action';
     Extensible = false;

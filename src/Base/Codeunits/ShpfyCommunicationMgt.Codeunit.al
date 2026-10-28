@@ -3,16 +3,16 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Azure.KeyVault;
 using System.Environment;
 using System.Telemetry;
 
 /// <summary>
-/// Codeunit Shpfy Communication Mgt. (ID 30103).
+/// Codeunit Shpfy Communication Mgt. (ID 98003).
 /// </summary>
-codeunit 30103 "Shpfy Communication Mgt."
+codeunit 98003 "Shpfy Communication Mgt."
 {
     Access = Internal;
     SingleInstance = true;

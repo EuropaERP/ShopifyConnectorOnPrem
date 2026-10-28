@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Payment Methods Mapping(ID 30132).
+/// Page Shpfy Payment Methods Mapping(ID 98032).
 /// </summary>
-page 30132 "Shpfy Payment Methods Mapping"
+page 98032 "Shpfy Payment Methods Mapping"
 {
 
     Caption = 'Shopify Payment Methods Mapping';

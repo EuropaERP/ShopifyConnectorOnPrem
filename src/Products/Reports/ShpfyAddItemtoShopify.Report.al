@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
 /// <summary>
-/// Report Shpfy Add Item to Shopify (ID 30106).
+/// Report Shpfy Add Item to Shopify (ID 98006).
 /// </summary>
-report 30106 "Shpfy Add Item to Shopify"
+report 98006 "Shpfy Add Item to Shopify"
 {
     ApplicationArea = All;
     Caption = 'Add Item to Shopify';

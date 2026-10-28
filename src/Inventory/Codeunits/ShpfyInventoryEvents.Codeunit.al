@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
 /// <summary>
-/// Codeunit Shpfy Inventory Events (ID 30196).
+/// Codeunit Shpfy Inventory Events (ID 98096).
 /// </summary>
-codeunit 30196 "Shpfy Inventory Events"
+codeunit 98096 "Shpfy Inventory Events"
 {
     [IntegrationEvent(false, false)]
     /// <summary> 

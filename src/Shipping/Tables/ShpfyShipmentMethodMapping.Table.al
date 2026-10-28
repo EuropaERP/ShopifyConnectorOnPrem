@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.GeneralLedger.Account;
 using Microsoft.Foundation.Shipping;
@@ -11,9 +11,9 @@ using Microsoft.Inventory.Item;
 using Microsoft.Sales.Document;
 
 /// <summary>
-/// Table Shpfy Shipment Method Mapping (ID 30131).
+/// Table Shpfy Shipment Method Mapping (ID 98031).
 /// </summary>
-table 30131 "Shpfy Shipment Method Mapping"
+table 98031 "Shpfy Shipment Method Mapping"
 {
     Access = Internal;
     Caption = 'Shopify Shipment Method';

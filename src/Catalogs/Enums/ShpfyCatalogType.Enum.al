@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Catalog Type (ID 30169).
+/// Enum Shpfy Catalog Type (ID 98069).
 /// </summary>
-enum 30169 "Shpfy Catalog Type"
+enum 98069 "Shpfy Catalog Type"
 {
     Extensible = true;
 

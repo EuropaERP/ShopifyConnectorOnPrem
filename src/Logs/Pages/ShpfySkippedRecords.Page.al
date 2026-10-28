@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Skipped Records (ID 30166).
+/// Page Shpfy Skipped Records (ID 98066).
 /// </summary>
-page 30166 "Shpfy Skipped Records"
+page 98066 "Shpfy Skipped Records"
 {
     ApplicationArea = All;
     Caption = 'Shopify Skipped Records';

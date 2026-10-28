@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Customer Templates (ID 30108).
+/// Page Shpfy Customer Templates (ID 98008).
 /// </summary>
-page 30108 "Shpfy Customer Templates"
+page 98008 "Shpfy Customer Templates"
 {
     Caption = 'Shopify Customer Setup by Country/Region';
     PageType = List;

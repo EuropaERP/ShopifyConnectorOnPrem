@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Invoice Header (ID 30156).
+/// Table Shpfy Invoice Header (ID 98056).
 /// </summary>
-table 30161 "Shpfy Invoice Header"
+table 98061 "Shpfy Invoice Header"
 {
     Caption = 'Shopify Invoice Header';
     DataClassification = CustomerContent;

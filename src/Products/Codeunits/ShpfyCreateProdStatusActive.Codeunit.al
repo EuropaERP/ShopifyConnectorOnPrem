@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
 /// <summary>
-/// Codeunit Shpfy CreateProdStatusActive (ID 30172) implements Interface Shpfy.ICreateProductStatusValue.
+/// Codeunit Shpfy CreateProdStatusActive (ID 98072) implements Interface Shpfy.ICreateProductStatusValue.
 /// </summary>
-codeunit 30172 "Shpfy CreateProdStatusActive" implements "Shpfy ICreateProductStatusValue"
+codeunit 98072 "Shpfy CreateProdStatusActive" implements "Shpfy ICreateProductStatusValue"
 {
     Access = Internal;
 

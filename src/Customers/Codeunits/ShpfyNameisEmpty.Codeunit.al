@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Codeunit Shpfy Name is Empty (ID 30119) implements Interface Shpfy ICustomer Name.
+/// Codeunit Shpfy Name is Empty (ID 98019) implements Interface Shpfy ICustomer Name.
 /// </summary>
-codeunit 30119 "Shpfy Name is Empty" implements "Shpfy ICustomer Name"
+codeunit 98019 "Shpfy Name is Empty" implements "Shpfy ICustomer Name"
 {
     Access = Internal;
 

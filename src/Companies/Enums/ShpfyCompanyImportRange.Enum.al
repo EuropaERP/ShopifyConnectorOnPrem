@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Company Import Range (ID 30149).
+/// Enum Shpfy Company Import Range (ID 98049).
 /// </summary>
-enum 30149 "Shpfy Company Import Range"
+enum 98049 "Shpfy Company Import Range"
 {
     Caption = 'Shopify Company Import Range';
     Extensible = false;

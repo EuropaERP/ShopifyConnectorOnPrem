@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-page 30169 "Shpfy Refund Shipping Lines"
+page 98069 "Shpfy Refund Shipping Lines"
 {
     Caption = 'Refund Shipping Lines';
     PageType = List;

@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.Currency;
 using Microsoft.Foundation.Address;
@@ -13,9 +13,9 @@ using Microsoft.Sales.History;
 using Microsoft.Sales.Posting;
 
 /// <summary>
-/// Codeunit Shpfy Process Order (ID 30166).
+/// Codeunit Shpfy Process Order (ID 98066).
 /// </summary>
-codeunit 30166 "Shpfy Process Order"
+codeunit 98066 "Shpfy Process Order"
 {
     Access = Internal;
     Permissions =
@@ -528,7 +528,7 @@ codeunit 30166 "Shpfy Process Order"
     local procedure TransferShopifyValuesToShipmentHeader(SalesHeader: Record "Sales Header"; var SalesShptHeader: Record "Sales Shipment Header")
     begin
         SalesShptHeader."Shpfy Order No." := SalesHeader."Shpfy Order No.";
-        // Refund and fulfillment IDs share field 30103 across the source and posted headers.
+        // Refund and fulfillment IDs share field 98003 across the source and posted headers.
         if (SalesHeader."Shpfy Refund Id" <> 0) and (SalesShptHeader."Shpfy Fulfillment Id" = SalesHeader."Shpfy Refund Id") then
             Clear(SalesShptHeader."Shpfy Fulfillment Id");
     end;

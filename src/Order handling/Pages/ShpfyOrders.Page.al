@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 using Microsoft.Sales.Document;
 
 /// <summary>
-/// Page Shpfy Orders (ID 30115).
+/// Page Shpfy Orders (ID 98015).
 /// </summary>
-page 30115 "Shpfy Orders"
+page 98015 "Shpfy Orders"
 {
     ApplicationArea = All;
     Caption = 'Shopify Orders';
@@ -222,7 +222,7 @@ page 30115 "Shpfy Orders"
             part(OrderTags; "Shpfy Tag Factbox")
             {
                 ApplicationArea = All;
-                SubPageLink = "Parent Table No." = const(30118), "Parent Id" = field("Shopify Order Id");
+                SubPageLink = "Parent Table No." = const(98018), "Parent Id" = field("Shopify Order Id");
             }
             part(OrderAttributes; "Shpfy Order Attributes")
             {

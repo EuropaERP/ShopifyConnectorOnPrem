@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
 /// <summary>
-/// Codeunit Shpfy Shipping Events (ID 30192).
+/// Codeunit Shpfy Shipping Events (ID 98092).
 /// </summary>
-codeunit 30192 "Shpfy Shipping Events"
+codeunit 98092 "Shpfy Shipping Events"
 {
     [IntegrationEvent(false, false)]
     /// <summary> 

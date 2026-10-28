@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Customer Adresses (ID 30105).
+/// Page Shpfy Customer Adresses (ID 98005).
 /// </summary>
-page 30105 "Shpfy Customer Adresses"
+page 98005 "Shpfy Customer Adresses"
 {
     Caption = 'Addresses';
     Editable = false;

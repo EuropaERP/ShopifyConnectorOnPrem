@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 
-codeunit 30257 "Shpfy Open SalesCrMemo" implements "Shpfy IOpenBCDocument"
+codeunit 98157 "Shpfy Open SalesCrMemo" implements "Shpfy IOpenBCDocument"
 {
 
     procedure OpenDocument(DocumentNo: Code[20])

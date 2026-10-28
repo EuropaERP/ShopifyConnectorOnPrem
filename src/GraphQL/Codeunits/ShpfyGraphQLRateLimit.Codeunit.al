@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Utilities;
 
 /// <summary>
-/// Codeunit Shpfy GraphQL Rate Limit (ID 30153).
+/// Codeunit Shpfy GraphQL Rate Limit (ID 98053).
 /// </summary>
-codeunit 30153 "Shpfy GraphQL Rate Limit"
+codeunit 98053 "Shpfy GraphQL Rate Limit"
 {
     Access = Internal;
     SingleInstance = true;

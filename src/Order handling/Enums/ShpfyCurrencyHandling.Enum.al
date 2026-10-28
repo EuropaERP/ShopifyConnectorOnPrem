@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30171 "Shpfy Currency Handling"
+enum 98071 "Shpfy Currency Handling"
 {
     Extensible = false;
     Caption = 'Shopify Currency Handling';

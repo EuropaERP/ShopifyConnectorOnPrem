@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Integration;
 using System.Telemetry;
 
-codeunit 30363 "Shpfy Webhook Notification"
+codeunit 98263 "Shpfy Webhook Notification"
 {
     TableNo = "Webhook Notification";
 

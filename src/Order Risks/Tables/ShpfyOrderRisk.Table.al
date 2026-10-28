@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Order Risk (ID 30123).
+/// Table Shpfy Order Risk (ID 98023).
 /// </summary>
-table 30123 "Shpfy Order Risk"
+table 98023 "Shpfy Order Risk"
 {
     Access = Internal;
     Caption = 'Shopify Order Risk';

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Tax Areas (ID 30109).
+/// Page Shpfy Tax Areas (ID 98009).
 /// </summary>
-page 30109 "Shpfy Tax Areas"
+page 98009 "Shpfy Tax Areas"
 {
     Caption = 'Shopify Tax Areas';
     PageType = ListPart;

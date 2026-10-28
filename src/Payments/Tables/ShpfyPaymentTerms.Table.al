@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Foundation.PaymentTerms;
 
 /// <summary>
-/// Table Shpfy Payment Terms (ID 30157).
+/// Table Shpfy Payment Terms (ID 98057).
 /// </summary>
-table 30158 "Shpfy Payment Terms"
+table 98058 "Shpfy Payment Terms"
 {
     Caption = 'Payment Terms';
     DataClassification = CustomerContent;

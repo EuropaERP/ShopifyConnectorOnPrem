@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
 /// <summary>
-/// Table Shpfy Order Line (ID 30119).
+/// Table Shpfy Order Line (ID 98019).
 /// </summary>
-table 30119 "Shpfy Order Line"
+table 98019 "Shpfy Order Line"
 {
     Caption = 'Shopify Order Line';
     DataClassification = SystemMetadata;

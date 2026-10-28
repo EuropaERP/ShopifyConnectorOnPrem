@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.Currency;
 using Microsoft.Sales.Customer;
@@ -11,9 +11,9 @@ using Microsoft.Sales.History;
 using Microsoft.Sales.Receivables;
 
 /// <summary>
-/// Table Shpfy Suggest Payment (ID 30154).
+/// Table Shpfy Suggest Payment (ID 98054).
 /// </summary>
-table 30154 "Shpfy Suggest Payment"
+table 98054 "Shpfy Suggest Payment"
 {
     Access = Internal;
     Caption = 'Shopify Suggest Payment';

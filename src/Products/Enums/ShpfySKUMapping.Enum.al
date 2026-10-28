@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy SKU Mapping (ID 30132).
+/// Enum Shpfy SKU Mapping (ID 98032).
 /// </summary>
-enum 30132 "Shpfy SKU Mapping"
+enum 98032 "Shpfy SKU Mapping"
 {
     Caption = 'Shopify SKU Mapping';
     Extensible = false;

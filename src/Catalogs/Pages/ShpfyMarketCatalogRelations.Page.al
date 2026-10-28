@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Market Catalog Relations (ID 30173).
+/// Page Shpfy Market Catalog Relations (ID 98073).
 /// </summary>
-page 30173 "Shpfy Market Catalog Relations"
+page 98073 "Shpfy Market Catalog Relations"
 {
     ApplicationArea = All;
     Caption = 'Shopify Market Catalog Relations';

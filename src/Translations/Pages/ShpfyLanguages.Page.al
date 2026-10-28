@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-page 30138 "Shpfy Languages"
+page 98038 "Shpfy Languages"
 {
     ApplicationArea = All;
     Caption = 'Shopify Languages';

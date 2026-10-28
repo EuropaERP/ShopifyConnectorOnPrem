@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item.Attribute;
 
-tableextension 30112 "Shpfy Item Attribute" extends "Item Attribute"
+tableextension 98012 "Shpfy Item Attribute" extends "Item Attribute"
 {
     fields
     {
-        field(30100; "Shpfy Incl. in Product Sync"; Enum "Shpfy Incl. in Product Sync")
+        field(98000; "Shpfy Incl. in Product Sync"; Enum "Shpfy Incl. in Product Sync")
         {
             Caption = 'Include in Product Sync';
             DataClassification = CustomerContent;

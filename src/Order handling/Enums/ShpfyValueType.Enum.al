@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Value Type (ID 30123).
+/// Enum Shpfy Value Type (ID 98023).
 /// </summary>
-enum 30123 "Shpfy Value Type"
+enum 98023 "Shpfy Value Type"
 {
     Access = Internal;
     Caption = 'Shopify Value Type';

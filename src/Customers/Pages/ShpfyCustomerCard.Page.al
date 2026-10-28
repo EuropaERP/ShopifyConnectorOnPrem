@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Page Shpfy Customer Card (ID 30106).
+/// Page Shpfy Customer Card (ID 98006).
 /// </summary>
-page 30106 "Shpfy Customer Card"
+page 98006 "Shpfy Customer Card"
 {
     Caption = 'Shopify Customer Card';
     InsertAllowed = false;
@@ -149,7 +149,7 @@ page 30106 "Shpfy Customer Card"
             part(CustomerTags; "Shpfy Tag Factbox")
             {
                 ApplicationArea = All;
-                SubPageLink = "Parent Table No." = const(30105), "Parent Id" = field(Id);
+                SubPageLink = "Parent Table No." = const(98005), "Parent Id" = field(Id);
             }
         }
     }

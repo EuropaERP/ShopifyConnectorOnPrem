@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Shop Inventory (ID 30112).
+/// Table Shpfy Shop Inventory (ID 98012).
 /// </summary>
-table 30112 "Shpfy Shop Inventory"
+table 98012 "Shpfy Shop Inventory"
 {
     Access = Internal;
     Caption = 'Shopify Shop Inventory';

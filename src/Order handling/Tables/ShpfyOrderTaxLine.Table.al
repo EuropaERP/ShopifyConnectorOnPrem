@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Order Tax Line (ID 30122).
+/// Table Shpfy Order Tax Line (ID 98022).
 /// </summary>
-table 30122 "Shpfy Order Tax Line"
+table 98022 "Shpfy Order Tax Line"
 {
     Access = Internal;
     Caption = 'Shopify Order Tax Line';

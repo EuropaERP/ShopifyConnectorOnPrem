@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
-page 30153 "Shpfy Order Fulfillment"
+page 98053 "Shpfy Order Fulfillment"
 {
     Caption = 'Shopify Completed Fulfillment';
     DeleteAllowed = false;

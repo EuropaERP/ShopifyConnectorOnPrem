@@ -35,7 +35,7 @@ erDiagram
 
 *Updated: 2026-07-29 -- diagram now shows item mappings and origin/compare-at fields carried by variants*
 
-## Product (table 30127)
+## Product (table 98027)
 
 The central record linking a Shopify product to a BC Item. The link is through
 `Item SystemId`, a Guid pointing at the BC Item's SystemId. A FlowField `Item No.`
@@ -60,7 +60,7 @@ and removal flows.
 
 *Updated: 2026-07-29 -- Unlisted product status added and creation status choices clarified*
 
-## Variant (table 30129)
+## Variant (table 98029)
 
 Each Shopify variant belongs to a Product via `Product Id`. It maps to a BC Item
 via `Item SystemId` and optionally to an Item Variant via `Item Variant SystemId`.
@@ -89,7 +89,7 @@ Shopify's compare-at price with `null`.
 
 *Updated: 2026-07-29 -- variant origin fields and compare-at price behavior added*
 
-## InventoryItem (table 30126)
+## InventoryItem (table 98026)
 
 A Shopify inventory item, linked to a Variant by `Variant Id`. This is Shopify's
 physical-goods record -- it holds country of origin, shipping requirements, unit

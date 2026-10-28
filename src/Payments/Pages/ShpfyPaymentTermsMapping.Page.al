@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Payment Terms Mapping (ID 30162).
+/// Page Shpfy Payment Terms Mapping (ID 98062).
 /// </summary>
-page 30162 "Shpfy Payment Terms Mapping"
+page 98062 "Shpfy Payment Terms Mapping"
 {
     PageType = List;
     ApplicationArea = All;

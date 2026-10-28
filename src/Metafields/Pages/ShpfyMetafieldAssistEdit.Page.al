@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.Currency;
 
-page 30164 "Shpfy Metafield Assist Edit"
+page 98064 "Shpfy Metafield Assist Edit"
 {
     Caption = 'Metafield Assist Edit';
     PageType = StandardDialog;

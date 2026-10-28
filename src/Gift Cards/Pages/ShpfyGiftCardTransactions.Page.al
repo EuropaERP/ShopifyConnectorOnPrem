@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Gift Card Transactions (ID 30111).
+/// Page Shpfy Gift Card Transactions (ID 98011).
 /// </summary>
-page 30111 "Shpfy Gift Card Transactions"
+page 98011 "Shpfy Gift Card Transactions"
 {
     Caption = 'Shopify Gift Card Transactions';
     DeleteAllowed = false;

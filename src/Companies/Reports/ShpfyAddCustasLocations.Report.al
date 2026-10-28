@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
 /// <summary>
 /// A report to add customers as locations to a parent company.
 /// </summary>
-report 30121 "Shpfy Add Cust. As Locations"
+report 98021 "Shpfy Add Cust. As Locations"
 {
     ApplicationArea = All;
     Caption = 'Add Customer as Shopify Location';

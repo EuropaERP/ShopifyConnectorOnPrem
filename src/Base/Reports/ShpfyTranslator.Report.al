@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Globalization;
 
-report 30111 "Shpfy Translator"
+report 98011 "Shpfy Translator"
 {
     Caption = 'Shopify Translator';
     ProcessingOnly = true;

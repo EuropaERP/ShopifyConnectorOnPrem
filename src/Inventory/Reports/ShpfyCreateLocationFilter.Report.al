@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Location;
 
 /// <summary>
-/// Report Shpfy Create Location Filter (ID 30101).
+/// Report Shpfy Create Location Filter (ID 98001).
 /// </summary>
-report 30101 "Shpfy Create Location Filter"
+report 98001 "Shpfy Create Location Filter"
 {
     Caption = 'Shopify Create Location Filter';
     ProcessingOnly = true;

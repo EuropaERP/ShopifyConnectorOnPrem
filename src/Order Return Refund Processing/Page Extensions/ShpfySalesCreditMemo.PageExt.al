@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 
-pageextension 30122 "Shpfy Sales Credit Memo" extends "Sales Credit Memo"
+pageextension 98022 "Shpfy Sales Credit Memo" extends "Sales Credit Memo"
 {
     layout
     {

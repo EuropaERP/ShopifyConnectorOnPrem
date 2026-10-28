@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Payouts (ID 30125).
+/// Page Shpfy Payouts (ID 98025).
 /// </summary>
-page 30125 "Shpfy Payouts"
+page 98025 "Shpfy Payouts"
 {
 
     ApplicationArea = All;

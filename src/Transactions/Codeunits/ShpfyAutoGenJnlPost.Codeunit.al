@@ -3,20 +3,20 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.GeneralLedger.Journal;
 using Microsoft.Finance.GeneralLedger.Posting;
 
 /// <summary>
-/// Codeunit Shpfy Auto Gen. Jnl.-Post (ID 30422).
+/// Codeunit Shpfy Auto Gen. Jnl.-Post (ID 98322).
 /// Creates a dedicated, single-use journal batch (cloned from the configured one) and builds the general
 /// journal line(s) for a single Shopify order/refund payment transaction into it. It is invoked through
 /// Codeunit.Run so that any failure while creating the batch or building lines is trapped and rolled back
 /// without leaving a batch or line behind. While bound, it also pre-confirms the "posting after working
 /// date" prompt so the automatic posting stays non-interactive.
 /// </summary>
-codeunit 30422 "Shpfy Auto Gen. Jnl.-Post"
+codeunit 98322 "Shpfy Auto Gen. Jnl.-Post"
 {
     Access = Internal;
     EventSubscriberInstance = Manual;

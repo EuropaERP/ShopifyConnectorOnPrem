@@ -3,25 +3,25 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
 /// <summary>
-/// TableExtension "Shpfy Sales Shipment Line (ID 30107) extends Record Sales Shipment Line.
+/// TableExtension "Shpfy Sales Shipment Line (ID 98007) extends Record Sales Shipment Line.
 /// </summary>
-tableextension 30107 "Shpfy Sales Shipment Line" extends "Sales Shipment Line"
+tableextension 98007 "Shpfy Sales Shipment Line" extends "Sales Shipment Line"
 {
     fields
     {
-        field(30100; "Shpfy Order Line Id"; BigInteger)
+        field(98000; "Shpfy Order Line Id"; BigInteger)
         {
             Caption = 'Shopify Order Line Id';
             DataClassification = CustomerContent;
             Editable = false;
         }
 
-        field(30101; "Shpfy Order No."; Code[50])
+        field(98001; "Shpfy Order No."; Code[50])
         {
             Caption = 'Shopify Order No.';
             DataClassification = CustomerContent;

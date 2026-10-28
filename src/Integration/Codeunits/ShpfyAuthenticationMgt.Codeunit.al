@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Apps;
 using System.Azure.KeyVault;
@@ -12,9 +12,9 @@ using System.Security.Authentication;
 using System.Utilities;
 
 /// <summary>
-/// Codeunit Shpfy Authentication Mgt. (ID 30199).
+/// Codeunit Shpfy Authentication Mgt. (ID 98099).
 /// </summary>
-codeunit 30199 "Shpfy Authentication Mgt."
+codeunit 98099 "Shpfy Authentication Mgt."
 {
     Access = Internal;
 

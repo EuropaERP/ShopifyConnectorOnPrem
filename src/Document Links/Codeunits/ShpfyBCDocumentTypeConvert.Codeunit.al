@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 using Microsoft.Sales.History;
 
-codeunit 30259 "Shpfy BC Document Type Convert"
+codeunit 98159 "Shpfy BC Document Type Convert"
 {
     var
         NotSupportedErr: Label 'Not Supported';

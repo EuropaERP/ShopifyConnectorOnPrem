@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.CRM.BusinessRelation;
 using Microsoft.Finance.Dimension;
@@ -11,9 +11,9 @@ using Microsoft.Foundation.Address;
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Codeunit Shpfy Create Customer (ID 30110).
+/// Codeunit Shpfy Create Customer (ID 98010).
 /// </summary>
-codeunit 30110 "Shpfy Create Customer"
+codeunit 98010 "Shpfy Create Customer"
 {
     Access = Internal;
     Permissions =

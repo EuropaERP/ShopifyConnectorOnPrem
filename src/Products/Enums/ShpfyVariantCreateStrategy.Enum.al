@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Variant Create Strategy (ID 30165).
+/// Enum Shpfy Variant Create Strategy (ID 98065).
 /// </summary>
-enum 30165 "Shpfy Variant Create Strategy"
+enum 98065 "Shpfy Variant Create Strategy"
 {
     Access = Internal;
     Caption = 'Shopify Variant Create Strategy';

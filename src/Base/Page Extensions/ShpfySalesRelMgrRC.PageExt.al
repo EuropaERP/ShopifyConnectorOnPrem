@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.CRM.RoleCenters;
 
 /// <summary>
-/// PageExtension Shpfy Sales and Rel. Mgr. RC (ID 30104) extends Record Sales and Relationship Mgr. RC.
+/// PageExtension Shpfy Sales and Rel. Mgr. RC (ID 98004) extends Record Sales and Relationship Mgr. RC.
 /// </summary>
-pageextension 30104 "Shpfy Sales & Rel. Mgr. RC" extends "Sales & Relationship Mgr. RC"
+pageextension 98004 "Shpfy Sales & Rel. Mgr. RC" extends "Sales & Relationship Mgr. RC"
 {
     actions
     {

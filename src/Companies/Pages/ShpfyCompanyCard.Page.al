@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Page Shpfy Company Card (ID 30157).
+/// Page Shpfy Company Card (ID 98057).
 /// </summary>
-page 30157 "Shpfy Company Card"
+page 98057 "Shpfy Company Card"
 {
     Caption = 'Shopify Company Card';
     InsertAllowed = false;

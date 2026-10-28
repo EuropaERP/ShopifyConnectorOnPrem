@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-page 30144 "Shpfy Add Item Confirm"
+page 98044 "Shpfy Add Item Confirm"
 {
     Caption = 'Add to Shopify shop';
     InstructionalText = 'Add to Shopify shop';

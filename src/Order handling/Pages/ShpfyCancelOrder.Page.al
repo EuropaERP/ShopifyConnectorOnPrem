@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Cancel Order (ID 30160).
+/// Page Shpfy Cancel Order (ID 98060).
 /// </summary>
-page 30160 "Shpfy Cancel Order"
+page 98060 "Shpfy Cancel Order"
 {
     Caption = 'Shopify Cancel Order';
     Editable = true;

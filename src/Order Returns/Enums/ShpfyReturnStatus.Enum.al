@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30136 "Shpfy Return Status"
+enum 98036 "Shpfy Return Status"
 {
     value(0; Canceled)
     {

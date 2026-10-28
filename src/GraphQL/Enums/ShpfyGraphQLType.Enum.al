@@ -3,10 +3,10 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy GraphQL Type (ID 30111).
+/// Enum Shpfy GraphQL Type (ID 98011).
 /// Each value maps to a .graphql resource file in .resources/graphql/{Area}/{QueryName}.graphql.
 /// The value name must follow the convention: {Area}_{QueryName} (e.g., Customers_GetCustomer).
 ///
@@ -16,7 +16,7 @@ namespace Microsoft.Integration.Shopify;
 ///      Line 2+: the JSON query body (e.g., {"query":"{ ... }"})
 ///   2. Add a new enum value below with the name {Area}_{QueryName}.
 /// </summary>
-enum 30111 "Shpfy GraphQL Type"
+enum 98011 "Shpfy GraphQL Type"
 {
     Access = Internal;
     Caption = 'Shopify GraphQL Type';

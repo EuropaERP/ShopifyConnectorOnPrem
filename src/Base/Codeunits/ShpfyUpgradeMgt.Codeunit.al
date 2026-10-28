@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.Dimension;
 using Microsoft.Inventory.Item;
@@ -14,9 +14,9 @@ using System.Reflection;
 using System.Upgrade;
 
 /// <summary>
-/// Codeunit Shpfy Upgrade Mgt. (ID 30106).
+/// Codeunit Shpfy Upgrade Mgt. (ID 98006).
 /// </summary>
-codeunit 30106 "Shpfy Upgrade Mgt."
+codeunit 98006 "Shpfy Upgrade Mgt."
 {
     Access = Internal;
     Subtype = Upgrade;

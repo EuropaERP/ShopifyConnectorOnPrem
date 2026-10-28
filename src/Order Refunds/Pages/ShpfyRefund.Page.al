@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-page 30145 "Shpfy Refund"
+page 98045 "Shpfy Refund"
 {
     ApplicationArea = All;
     Caption = 'Shopify Refund';

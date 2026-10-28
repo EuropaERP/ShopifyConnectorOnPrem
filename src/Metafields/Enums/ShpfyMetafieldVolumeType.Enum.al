@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30158 "Shpfy Metafield Volume Type"
+enum 98058 "Shpfy Metafield Volume Type"
 {
     Access = Internal;
 

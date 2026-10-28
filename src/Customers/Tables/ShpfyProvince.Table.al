@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 #if not CLEANSCHEMA25
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Province (ID 30108).
+/// Table Shpfy Province (ID 98008).
 /// </summary>
-table 30108 "Shpfy Province"
+table 98008 "Shpfy Province"
 {
     Access = Internal;
     Caption = 'Shopify Province';

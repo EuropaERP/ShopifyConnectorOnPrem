@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.CRM.Team;
 
 /// <summary>
-/// Table Shpfy Staff Member (ID 30136).
+/// Table Shpfy Staff Member (ID 98036).
 /// </summary>
-table 30136 "Shpfy Staff Member"
+table 98036 "Shpfy Staff Member"
 {
     Caption = 'Shopify Staff Member';
     DataClassification = CustomerContent;

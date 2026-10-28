@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Utilities;
 
 /// <summary>
-/// Codeunit Shpfy Base64 (ID 30155).
+/// Codeunit Shpfy Base64 (ID 98055).
 /// </summary>
-codeunit 30155 "Shpfy Base64"
+codeunit 98055 "Shpfy Base64"
 {
     Access = Internal;
 

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Allocation Method (ID 30115).
+/// Enum Shpfy Allocation Method (ID 98015).
 /// </summary>
-enum 30115 "Shpfy Allocation Method"
+enum 98015 "Shpfy Allocation Method"
 {
     Access = Internal;
     Caption = 'Shopify Allocation Method';

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Codeunit Shpfy Sales Channel API (ID 30372).
+/// Codeunit Shpfy Sales Channel API (ID 98272).
 /// </summary>
-codeunit 30372 "Shpfy Sales Channel API"
+codeunit 98272 "Shpfy Sales Channel API"
 {
     Access = Internal;
 

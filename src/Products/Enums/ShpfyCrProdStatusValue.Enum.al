@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Create Product Status Value (ID 30129) implements Interface Shpfy ICreateProductStatusValue.
+/// Enum Shpfy Create Product Status Value (ID 98029) implements Interface Shpfy ICreateProductStatusValue.
 /// </summary>
-enum 30129 "Shpfy Cr. Prod. Status Value" implements "Shpfy ICreateProductStatusValue"
+enum 98029 "Shpfy Cr. Prod. Status Value" implements "Shpfy ICreateProductStatusValue"
 {
     Caption = 'Shopify Create Product Status Value';
     Extensible = false;

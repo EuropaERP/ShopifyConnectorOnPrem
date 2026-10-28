@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
 /// <summary>
-/// Page Shpfy Order Fulfillments (ID 30112).
+/// Page Shpfy Order Fulfillments (ID 98012).
 /// </summary>
-page 30112 "Shpfy Order Fulfillments"
+page 98012 "Shpfy Order Fulfillments"
 {
     Caption = 'Shopify Completed Fulfillments';
     CardPageID = "Shpfy Order Fulfillment";

@@ -18,7 +18,7 @@ The `Shpfy Source Document Type` enum is also `Extensible = true` and implements
 
 ## Events in ShpfyRefundProcessEvents
 
-Events are published by `ShpfyRefundProcessEvents` (codeunit 30247).
+Events are published by `ShpfyRefundProcessEvents` (codeunit 98147).
 
 - `OnBeforeCreateSalesHeader` / `OnAfterCreateSalesHeader` -- wrap credit memo header creation from a refund. The Before event supports the Handled pattern to replace the built-in header creation entirely.
 - `OnBeforeCreateItemSalesLine` / `OnAfterCreateItemSalesLine` -- wrap each refund line's conversion to a sales line. Handled pattern supported on Before.

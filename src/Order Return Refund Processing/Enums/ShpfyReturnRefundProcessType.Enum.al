@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30139 "Shpfy ReturnRefund ProcessType" implements "Shpfy IReturnRefund Process"
+enum 98039 "Shpfy ReturnRefund ProcessType" implements "Shpfy IReturnRefund Process"
 {
     Extensible = true;
     DefaultImplementation = "Shpfy IReturnRefund Process" = "Shpfy RetRefProc Default";

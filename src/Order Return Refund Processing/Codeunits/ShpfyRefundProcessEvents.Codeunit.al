@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 
-codeunit 30247 "Shpfy Refund Process Events"
+codeunit 98147 "Shpfy Refund Process Events"
 {
     [IntegrationEvent(false, false)]
     /// <summary>

@@ -3,13 +3,13 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Order Fulfillment Status (ID 30113).
+/// Enum Shpfy Order Fulfillment Status (ID 98013).
 /// /// Represented by shopify.dev/docs/api/admin-graphql/latest/enums/OrderDisplayFulfillmentStatus
 /// </summary>
-enum 30113 "Shpfy Order Fulfill. Status"
+enum 98013 "Shpfy Order Fulfill. Status"
 {
     Caption = 'Shopify Order Fulfill. Status';
     Extensible = false;

@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.GeneralLedger.Setup;
 
 /// <summary>
-/// Table Shpfy Metafield (ID 30101).
+/// Table Shpfy Metafield (ID 98001).
 /// </summary>
-table 30101 "Shpfy Metafield"
+table 98001 "Shpfy Metafield"
 {
     Caption = 'Shopify Metafield';
     DataClassification = CustomerContent;

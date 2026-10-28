@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30213 "Shpfy Translation API"
+codeunit 98113 "Shpfy Translation API"
 {
 
     #region Shop Locales

@@ -1,6 +1,6 @@
 # Customers extensibility
 
-Events are defined in `ShpfyCustomerEvents` (codeunit 30115). The four
+Events are defined in `ShpfyCustomerEvents` (codeunit 98015). The four
 interfaces handle mapping strategy, name formatting, and county resolution.
 
 ## Customizing customer creation

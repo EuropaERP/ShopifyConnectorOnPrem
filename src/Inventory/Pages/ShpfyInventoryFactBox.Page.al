@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Inventory FactBox (ID 30116).
+/// Page Shpfy Inventory FactBox (ID 98016).
 /// </summary>
-page 30116 "Shpfy Inventory FactBox"
+page 98016 "Shpfy Inventory FactBox"
 {
     Caption = 'Shopify Inventory Factbox';
     PageType = ListPart;

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Payment Transaction Source (ID 30114).
+/// Enum Shpfy Payment Transaction Source (ID 98014).
 /// </summary>
-enum 30114 "Shpfy Payment Trans. Source"
+enum 98014 "Shpfy Payment Trans. Source"
 {
     Access = Internal;
     Caption = 'Shopify Payment Trans. Source';

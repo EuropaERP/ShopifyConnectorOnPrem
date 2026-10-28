@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Metafield Type (ID 30159).
+/// Enum Shpfy Metafield Type (ID 98059).
 /// </summary>
-enum 30159 "Shpfy Metafield Type" implements "Shpfy IMetafield Type"
+enum 98059 "Shpfy Metafield Type" implements "Shpfy IMetafield Type"
 {
     Caption = 'Shopify  Metafield Type';
     Extensible = false;

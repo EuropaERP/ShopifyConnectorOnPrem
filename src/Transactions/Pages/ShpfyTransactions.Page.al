@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Receivables;
 
 /// <summary>
-/// Page Shpfy Transactions (ID 30134).
+/// Page Shpfy Transactions (ID 98034).
 /// </summary>
-page 30134 "Shpfy Transactions"
+page 98034 "Shpfy Transactions"
 {
     ApplicationArea = All;
     Caption = 'Shopify Transactions';

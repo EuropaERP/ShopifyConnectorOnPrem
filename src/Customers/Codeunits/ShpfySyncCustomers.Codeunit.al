@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Codeunit Shpfy Sync Customers (ID 30123).
+/// Codeunit Shpfy Sync Customers (ID 98023).
 /// </summary>
-codeunit 30123 "Shpfy Sync Customers"
+codeunit 98023 "Shpfy Sync Customers"
 {
     Access = Internal;
     TableNo = "Shpfy Shop";

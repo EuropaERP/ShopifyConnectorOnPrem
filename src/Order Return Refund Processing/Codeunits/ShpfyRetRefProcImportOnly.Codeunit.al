@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 
-codeunit 30245 "Shpfy RetRefProc ImportOnly" implements "Shpfy IReturnRefund Process"
+codeunit 98145 "Shpfy RetRefProc ImportOnly" implements "Shpfy IReturnRefund Process"
 {
 
     procedure IsImportNeededFor(SourceDocumentType: Enum "Shpfy Source Document Type"): Boolean

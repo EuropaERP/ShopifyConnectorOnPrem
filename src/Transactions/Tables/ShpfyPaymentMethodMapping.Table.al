@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Bank.BankAccount;
 using Microsoft.Finance.GeneralLedger.Journal;
 
 /// <summary>
-/// Table Shpfy Payment Method Mapping (ID 30134).
+/// Table Shpfy Payment Method Mapping (ID 98034).
 /// </summary>
-table 30134 "Shpfy Payment Method Mapping"
+table 98034 "Shpfy Payment Method Mapping"
 {
     Access = Internal;
     Caption = 'Shopify Payment Method';

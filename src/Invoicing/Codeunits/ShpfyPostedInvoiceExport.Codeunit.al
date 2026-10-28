@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.GeneralLedger.Setup;
 using Microsoft.Sales.History;
 
 /// <summary>
-/// Codeunit Shpfy Posted Invoice Export" (ID 30316).
+/// Codeunit Shpfy Posted Invoice Export" (ID 98216).
 /// </summary>
-codeunit 30362 "Shpfy Posted Invoice Export"
+codeunit 98262 "Shpfy Posted Invoice Export"
 {
     Access = Internal;
     TableNo = "Sales Invoice Header";

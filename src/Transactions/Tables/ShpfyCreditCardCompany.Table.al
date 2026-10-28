@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Credit Card Company (ID 30132).
+/// Table Shpfy Credit Card Company (ID 98032).
 /// </summary>
-table 30132 "Shpfy Credit Card Company"
+table 98032 "Shpfy Credit Card Company"
 {
     Access = Internal;
     Caption = 'Shopify Credit Card Company';

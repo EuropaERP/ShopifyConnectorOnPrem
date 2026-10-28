@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30147 "Shpfy Bulk Operation Status"
+enum 98047 "Shpfy Bulk Operation Status"
 {
     Access = Internal;
     Caption = 'Shopify Fulfillment Status';

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Sales Channel (ID 30159).
+/// Table Shpfy Sales Channel (ID 98059).
 /// </summary>
-table 30160 "Shpfy Sales Channel"
+table 98060 "Shpfy Sales Channel"
 {
     Caption = 'Shopify Sales Channel';
     DataClassification = CustomerContent;

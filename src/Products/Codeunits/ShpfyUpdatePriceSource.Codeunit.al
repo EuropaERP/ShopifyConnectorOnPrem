@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Pricing.Source;
 using Microsoft.Sales.Customer;
 
-codeunit 30272 "Shpfy Update Price Source"
+codeunit 98172 "Shpfy Update Price Source"
 {
     Access = Public;
     EventSubscriberInstance = Manual;

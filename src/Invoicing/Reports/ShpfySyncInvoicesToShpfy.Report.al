@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
 /// <summary>
-/// Report Shpfy Sync Invoices to Shpfy (ID 30117).
+/// Report Shpfy Sync Invoices to Shpfy (ID 98017).
 /// </summary>
-report 30119 "Shpfy Sync Invoices to Shpfy"
+report 98019 "Shpfy Sync Invoices to Shpfy"
 {
     ApplicationArea = All;
     Caption = 'Sync Invoices to Shopify';

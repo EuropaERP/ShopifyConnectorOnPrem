@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Company Mapping (ID 30151) implements Interface Shpfy ICompany Mapping.
+/// Enum Shpfy Company Mapping (ID 98051) implements Interface Shpfy ICompany Mapping.
 /// </summary>
-enum 30151 "Shpfy Company Mapping" implements "Shpfy ICompany Mapping"
+enum 98051 "Shpfy Company Mapping" implements "Shpfy ICompany Mapping"
 {
     Caption = 'Shopify Company Mapping';
     Extensible = true;

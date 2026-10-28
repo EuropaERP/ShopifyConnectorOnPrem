@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
-tableextension 30108 "Shpfy Sales Cr.Memo Header" extends "Sales Cr.Memo Header"
+tableextension 98008 "Shpfy Sales Cr.Memo Header" extends "Sales Cr.Memo Header"
 {
     fields
     {
-        field(30103; "Shpfy Refund Id"; BigInteger)
+        field(98003; "Shpfy Refund Id"; BigInteger)
         {
             Caption = 'Shopify Refund Id';
             DataClassification = SystemMetadata;

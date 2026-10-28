@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Reflection;
 
-table 30142 "Shpfy Refund Header"
+table 98042 "Shpfy Refund Header"
 {
     Caption = 'Refund Header';
     DataClassification = SystemMetadata;

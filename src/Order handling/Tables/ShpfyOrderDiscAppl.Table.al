@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Order Disc.Appl. (ID 30117).
+/// Table Shpfy Order Disc.Appl. (ID 98017).
 /// </summary>
-table 30117 "Shpfy Order Disc.Appl."
+table 98017 "Shpfy Order Disc.Appl."
 {
     Access = Internal;
     Caption = 'Shopify Order Discount Application';

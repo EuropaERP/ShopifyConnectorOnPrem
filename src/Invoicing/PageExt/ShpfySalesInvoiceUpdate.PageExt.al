@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
 /// <summary>
-/// PageExtension Shpfy Sales Invoice Update (ID 30125) extends Record Posted Sales Inv. - Update.
+/// PageExtension Shpfy Sales Invoice Update (ID 98025) extends Record Posted Sales Inv. - Update.
 /// </summary>
-pageextension 30125 "Shpfy Sales Invoice Update" extends "Posted Sales Inv. - Update"
+pageextension 98025 "Shpfy Sales Invoice Update" extends "Posted Sales Inv. - Update"
 {
     layout
     {

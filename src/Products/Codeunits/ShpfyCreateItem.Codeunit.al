@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.Currency;
 using Microsoft.Foundation.UOM;
@@ -14,9 +14,9 @@ using Microsoft.Purchases.Vendor;
 using System.Text;
 
 /// <summary>
-/// Codeunit Shpfy Create Item (ID 30171).
+/// Codeunit Shpfy Create Item (ID 98071).
 /// </summary>
-codeunit 30171 "Shpfy Create Item"
+codeunit 98071 "Shpfy Create Item"
 {
     Access = Internal;
     Permissions =

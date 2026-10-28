@@ -1,6 +1,6 @@
 # Extensibility
 
-All events are published by `ShpfyOrderEvents` (codeunit 30162). Events marked `[InternalEvent]` use the Handled pattern for complete override; events marked `[IntegrationEvent]` are observe-only (before/after pairs).
+All events are published by `ShpfyOrderEvents` (codeunit 98062). Events marked `[InternalEvent]` use the Handled pattern for complete override; events marked `[IntegrationEvent]` are observe-only (before/after pairs).
 
 ## Customer and company mapping
 

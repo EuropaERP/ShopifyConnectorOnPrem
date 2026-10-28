@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Gift Card (ID 30110).
+/// Table Shpfy Gift Card (ID 98010).
 /// </summary>
-table 30110 "Shpfy Gift Card"
+table 98010 "Shpfy Gift Card"
 {
     Access = Internal;
     Caption = 'Shopify Gift Card';

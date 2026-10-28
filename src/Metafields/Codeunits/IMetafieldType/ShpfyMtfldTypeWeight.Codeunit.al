@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30326 "Shpfy Mtfld Type Weight" implements "Shpfy IMetafield Type"
+codeunit 98226 "Shpfy Mtfld Type Weight" implements "Shpfy IMetafield Type"
 {
     var
         WeightJsonTemplateTxt: Label '{"value": %1,"unit":"%2"}', Locked = true;

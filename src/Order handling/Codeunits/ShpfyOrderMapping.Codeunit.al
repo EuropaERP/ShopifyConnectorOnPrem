@@ -3,16 +3,16 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.CRM.BusinessRelation;
 using Microsoft.CRM.Contact;
 using Microsoft.Inventory.Item;
 
 /// <summary>
-/// Codeunit Shpfy Order Mapping (ID 30163).
+/// Codeunit Shpfy Order Mapping (ID 98063).
 /// </summary>
-codeunit 30163 "Shpfy Order Mapping"
+codeunit 98063 "Shpfy Order Mapping"
 {
     Access = Internal;
     Permissions =

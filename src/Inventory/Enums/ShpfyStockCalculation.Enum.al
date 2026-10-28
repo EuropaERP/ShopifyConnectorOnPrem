@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Inventory Policy (ID 30135).
+/// Enum Shpfy Inventory Policy (ID 98035).
 /// </summary>
-enum 30135 "Shpfy Stock Calculation" implements "Shpfy Stock Calculation", "Shpfy IStock Available"
+enum 98035 "Shpfy Stock Calculation" implements "Shpfy Stock Calculation", "Shpfy IStock Available"
 {
     Caption = 'Shopify Stock Calculation"';
     Extensible = true;

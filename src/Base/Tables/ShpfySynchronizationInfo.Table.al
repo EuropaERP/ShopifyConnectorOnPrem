@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Synchronization Info (ID 30103).
+/// Table Shpfy Synchronization Info (ID 98003).
 /// </summary>
-table 30103 "Shpfy Synchronization Info"
+table 98003 "Shpfy Synchronization Info"
 {
     Access = Internal;
     Caption = 'Shopify Synchronization Info';

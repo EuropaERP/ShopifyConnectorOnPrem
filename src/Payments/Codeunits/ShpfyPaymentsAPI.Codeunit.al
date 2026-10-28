@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Codeunit Shpfy Payments API (ID 30385).
+/// Codeunit Shpfy Payments API (ID 98285).
 /// </summary>
-codeunit 30385 "Shpfy Payments API"
+codeunit 98285 "Shpfy Payments API"
 {
     Access = Internal;
 

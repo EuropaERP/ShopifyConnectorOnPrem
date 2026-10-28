@@ -3,16 +3,16 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 using Microsoft.Sales.History;
 using Microsoft.Sales.Receivables;
 
 /// <summary>
-/// Table Shpfy Order Transaction (ID 30133).
+/// Table Shpfy Order Transaction (ID 98033).
 /// </summary>
-table 30133 "Shpfy Order Transaction"
+table 98033 "Shpfy Order Transaction"
 {
     Caption = 'Shopify Order Transaction';
     DataClassification = SystemMetadata;

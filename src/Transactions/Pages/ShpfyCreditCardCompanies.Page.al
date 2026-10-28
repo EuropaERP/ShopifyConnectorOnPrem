@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Credit Card Companies (ID 30130).
+/// Page Shpfy Credit Card Companies (ID 98030).
 /// </summary>
-page 30130 "Shpfy Credit Card Companies"
+page 98030 "Shpfy Credit Card Companies"
 {
     Caption = 'Shopify Credit Card Companies';
     PageType = List;

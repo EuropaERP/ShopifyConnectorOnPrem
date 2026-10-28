@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Incl. in Product Sync (ID 30179).
+/// Enum Shpfy Incl. in Product Sync (ID 98079).
 /// </summary>
-enum 30179 "Shpfy Incl. in Product Sync"
+enum 98079 "Shpfy Incl. in Product Sync"
 {
     Caption = 'Include in Product Sync';
     Extensible = false;

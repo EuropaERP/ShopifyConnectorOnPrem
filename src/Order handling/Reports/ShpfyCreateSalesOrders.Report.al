@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Report Shpfy Create Sales Orders (ID 30103).
+/// Report Shpfy Create Sales Orders (ID 98003).
 /// </summary>
-report 30103 "Shpfy Create Sales Orders"
+report 98003 "Shpfy Create Sales Orders"
 {
     ApplicationArea = All;
     Caption = 'Shopify Create Sales Orders';

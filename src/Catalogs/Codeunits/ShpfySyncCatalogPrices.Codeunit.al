@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
 /// <summary>
-/// Codeunit Shpfy Sync Catalog Prices (ID 30295).
+/// Codeunit Shpfy Sync Catalog Prices (ID 98195).
 /// </summary>
-codeunit 30295 "Shpfy Sync Catalog Prices"
+codeunit 98195 "Shpfy Sync Catalog Prices"
 {
     Access = Internal;
 

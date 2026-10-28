@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Import Action (ID 30100).
+/// Enum Shpfy Import Action (ID 98000).
 /// </summary>
-enum 30100 "Shpfy Import Action"
+enum 98000 "Shpfy Import Action"
 {
     Access = Internal;
     Caption = 'Shopify Import Action';

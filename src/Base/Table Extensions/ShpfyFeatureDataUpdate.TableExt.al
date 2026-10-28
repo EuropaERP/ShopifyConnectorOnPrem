@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 #if not CLEANSCHEMA25
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Environment.Configuration;
 
-tableextension 30200 "Shpfy Feature Data Update" extends "Feature Data Update Status"
+tableextension 98100 "Shpfy Feature Data Update" extends "Feature Data Update Status"
 {
     fields
     {
-        field(30200; "Shpfy Templates Migrate"; Boolean)
+        field(98100; "Shpfy Templates Migrate"; Boolean)
         {
             DataClassification = SystemMetadata;
             Caption = 'Migrate Shopify templates';

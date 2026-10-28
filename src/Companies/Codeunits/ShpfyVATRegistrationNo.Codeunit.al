@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Codeunit Shpfy VAT Registration No. (ID 30368) implements Interface Shpfy Tax Registration Id Mapping.
+/// Codeunit Shpfy VAT Registration No. (ID 98268) implements Interface Shpfy Tax Registration Id Mapping.
 /// </summary>
-codeunit 30368 "Shpfy VAT Registration No." implements "Shpfy Tax Registration Id Mapping"
+codeunit 98268 "Shpfy VAT Registration No." implements "Shpfy Tax Registration Id Mapping"
 {
     Access = Internal;
 

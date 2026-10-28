@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30156 "Shpfy Metafield Owner Type" implements "Shpfy IMetafield Owner Type"
+enum 98056 "Shpfy Metafield Owner Type" implements "Shpfy IMetafield Owner Type"
 {
     value(0; Customer)
     {

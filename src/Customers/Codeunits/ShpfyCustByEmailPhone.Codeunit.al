@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Codeunit ShoShpfypify Cust. By Email/Phone (ID 30113) implements Interface Shpfy ICustomer Mapping.
+/// Codeunit ShoShpfypify Cust. By Email/Phone (ID 98013) implements Interface Shpfy ICustomer Mapping.
 /// </summary>
-codeunit 30113 "Shpfy Cust. By Email/Phone" implements "Shpfy ICustomer Mapping"
+codeunit 98013 "Shpfy Cust. By Email/Phone" implements "Shpfy ICustomer Mapping"
 {
     Access = Internal;
 

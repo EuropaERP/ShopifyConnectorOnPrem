@@ -16,8 +16,8 @@
   "platform": "29.0.0.0",
   "idRanges": [
     {
-      "from": 30100,
-      "to": 30460
+      "from": 98000,
+      "to": 98360
     }
   ],
   "internalsVisibleTo": [],

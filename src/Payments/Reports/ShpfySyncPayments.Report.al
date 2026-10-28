@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Report Shpfy Sync Payments (ID 30105).
+/// Report Shpfy Sync Payments (ID 98005).
 /// </summary>
-report 30105 "Shpfy Sync Payments"
+report 98005 "Shpfy Sync Payments"
 {
     ApplicationArea = All;
     Caption = 'Shopify Sync Payouts';

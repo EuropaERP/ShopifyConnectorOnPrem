@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30238 "Shpfy Fulfillment Orders API"
+codeunit 98138 "Shpfy Fulfillment Orders API"
 {
     var
         CommunicationMgt: Codeunit "Shpfy Communication Mgt.";

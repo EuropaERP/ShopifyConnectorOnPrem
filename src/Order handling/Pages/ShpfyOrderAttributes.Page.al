@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Order Attributes (ID 30114).
+/// Page Shpfy Order Attributes (ID 98014).
 /// </summary>
-page 30114 "Shpfy Order Attributes"
+page 98014 "Shpfy Order Attributes"
 {
 
     Caption = 'Shopify Order Attributes';

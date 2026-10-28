@@ -3,16 +3,16 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Reflection;
 using System.Security.AccessControl;
 using System.Security.User;
 
 /// <summary>
-/// Table Shpfy Log Entry (ID 30115).
+/// Table Shpfy Log Entry (ID 98015).
 /// </summary>
-table 30115 "Shpfy Log Entry"
+table 98015 "Shpfy Log Entry"
 {
     Access = Internal;
     Caption = 'Shopify Log Entry';

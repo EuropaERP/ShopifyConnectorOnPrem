@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 using Microsoft.Inventory.Item.Attribute;
 
-codeunit 30343 "Shpfy Create Item As Variant"
+codeunit 98243 "Shpfy Create Item As Variant"
 {
     TableNo = Item;
     Access = Internal;

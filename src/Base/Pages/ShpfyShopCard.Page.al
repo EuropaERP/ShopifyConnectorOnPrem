@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Foundation.Company;
 using Microsoft.Foundation.NoSeries;
@@ -13,9 +13,9 @@ using System.Environment;
 using System.Telemetry;
 
 /// <summary>
-/// Page Shpfy Shop Card (ID 30101).
+/// Page Shpfy Shop Card (ID 98001).
 /// </summary>
-page 30101 "Shpfy Shop Card"
+page 98001 "Shpfy Shop Card"
 {
     Caption = 'Shopify Shop Card';
     PageType = Card;

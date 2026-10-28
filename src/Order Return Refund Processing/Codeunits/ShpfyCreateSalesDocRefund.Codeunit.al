@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.Currency;
 using Microsoft.Sales.Document;
 
-codeunit 30246 "Shpfy Create Sales Doc. Refund"
+codeunit 98146 "Shpfy Create Sales Doc. Refund"
 {
 
     var

@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Utilities;
 
 /// <summary>
-/// Page Shpfy Data Capture List (ID 30118).
+/// Page Shpfy Data Capture List (ID 98018).
 /// </summary>
-page 30118 "Shpfy Data Capture List"
+page 98018 "Shpfy Data Capture List"
 {
 
     Caption = 'Shopify Data Capture List';

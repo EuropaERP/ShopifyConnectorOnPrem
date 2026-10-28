@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Order Transactions (ID 30131).
+/// Page Shpfy Order Transactions (ID 98031).
 /// </summary>
-page 30131 "Shpfy Order Transactions"
+page 98031 "Shpfy Order Transactions"
 {
     Caption = 'Shopify Order Transactions';
     PromotedActionCategories = 'New,Process,Report,Inspect';

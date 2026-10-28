@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-report 30120 "Shpfy Sync Disputes"
+report 98020 "Shpfy Sync Disputes"
 {
     ApplicationArea = All;
     Caption = 'Shopify Sync Disputes';

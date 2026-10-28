@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Name Source (ID 30108) implements Interface Shpfy ICustomer Name.
+/// Enum Shpfy Name Source (ID 98008) implements Interface Shpfy ICustomer Name.
 /// </summary>
-enum 30108 "Shpfy Name Source" implements "Shpfy ICustomer Name"
+enum 98008 "Shpfy Name Source" implements "Shpfy ICustomer Name"
 {
     Caption = 'Shopify Name Source';
     Extensible = false;

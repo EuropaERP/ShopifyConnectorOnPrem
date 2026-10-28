@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Order Payment Gateway (ID 30120).
+/// Table Shpfy Order Payment Gateway (ID 98020).
 /// </summary>
-table 30120 "Shpfy Order Payment Gateway"
+table 98020 "Shpfy Order Payment Gateway"
 {
     Access = Internal;
     Caption = 'Shopify Order Payment Gateway';

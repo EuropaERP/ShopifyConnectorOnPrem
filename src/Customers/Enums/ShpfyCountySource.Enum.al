@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy County Source (ID 30104) implements Interface Shpfy ICounty.
+/// Enum Shpfy County Source (ID 98004) implements Interface Shpfy ICounty.
 /// </summary>
-enum 30104 "Shpfy County Source" implements "Shpfy ICounty", "Shpfy ICounty From Json"
+enum 98004 "Shpfy County Source" implements "Shpfy ICounty", "Shpfy ICounty From Json"
 {
     Caption = 'Shopify County Source';
     Extensible = false;

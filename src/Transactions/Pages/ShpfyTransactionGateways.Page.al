@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Transaction Gateways (ID 30133).
+/// Page Shpfy Transaction Gateways (ID 98033).
 /// </summary>
-page 30133 "Shpfy Transaction Gateways"
+page 98033 "Shpfy Transaction Gateways"
 {
 
     Caption = 'Shopify Transaction Gateways';

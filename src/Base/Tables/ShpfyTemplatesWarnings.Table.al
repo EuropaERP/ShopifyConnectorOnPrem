@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 #if not CLEANSCHEMA25
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-table 30140 "Shpfy Templates Warnings"
+table 98040 "Shpfy Templates Warnings"
 {
     Access = Internal;
     TableType = Temporary;

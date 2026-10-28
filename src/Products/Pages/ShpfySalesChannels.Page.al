@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-page 30167 "Shpfy Sales Channels"
+page 98067 "Shpfy Sales Channels"
 {
     ApplicationArea = All;
     Caption = 'Shopify Sales Channels';

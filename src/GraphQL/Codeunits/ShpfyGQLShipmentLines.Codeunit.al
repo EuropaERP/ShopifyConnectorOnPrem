@@ -4,9 +4,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30216 "Shpfy GQL ShipmentLines"
+codeunit 98116 "Shpfy GQL ShipmentLines"
 {
     ObsoleteState = Pending;
     ObsoleteReason = 'Replaced by .graphql resource files. Use "Shpfy GraphQL Queries".GetQueryWithCost() instead.';

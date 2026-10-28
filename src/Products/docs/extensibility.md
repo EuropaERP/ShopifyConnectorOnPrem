@@ -1,6 +1,6 @@
 # Products extensibility
 
-All events are defined in `ShpfyProductEvents` (codeunit 30177). The two
+All events are defined in `ShpfyProductEvents` (codeunit 98077). The two
 interfaces live in the Interfaces/ subfolder.
 
 ## Customizing price calculation
@@ -15,7 +15,7 @@ These fire inside `ShpfyProductPriceCalc.CalcPrice` and are the right place
 to implement custom pricing tiers, catalog-specific markups, or currency
 overrides.
 
-`Shpfy Update Price Source` (codeunit 30272) is public and is manually bound by
+`Shpfy Update Price Source` (codeunit 98172) is public and is manually bound by
 `CalcPrice` while the temporary Sales Line is validated. It supplies Shopify
 shop pricing context to the price source pipeline when the temporary customer
 does not exist as a real BC Customer.
@@ -103,7 +103,7 @@ strategies but cannot add another creation-status value through enum extension.
 
 ## Public product facade
 
-`Shpfy Product` (codeunit 30234) is a public facade over the internal
+`Shpfy Product` (codeunit 98134) is a public facade over the internal
 add-to-Shopify flow. It exposes the same high-level operations used by the Item
 Card: confirming the target shop, adding an Item to Shopify, validating
 attribute-as-option compatibility, resolving product URLs, and opening the

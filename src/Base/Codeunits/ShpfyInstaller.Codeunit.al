@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Foundation.Company;
 using System.DataAdministration;
@@ -11,7 +11,7 @@ using System.Environment.Configuration;
 using System.Upgrade;
 using System.Visualization;
 
-codeunit 30273 "Shpfy Installer"
+codeunit 98173 "Shpfy Installer"
 {
     Subtype = Install;
     Access = Internal;

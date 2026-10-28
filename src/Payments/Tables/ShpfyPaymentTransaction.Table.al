@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
 /// <summary>
-/// Table Shpfy Payment Transaction (ID 30124).
+/// Table Shpfy Payment Transaction (ID 98024).
 /// </summary>
-table 30124 "Shpfy Payment Transaction"
+table 98024 "Shpfy Payment Transaction"
 {
     Caption = 'Shopify Payment Transaction';
     DataClassification = CustomerContent;

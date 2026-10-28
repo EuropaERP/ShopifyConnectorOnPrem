@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Foundation.Shipping;
 
 /// <summary>
-/// PageExtension Shpfy Shipping Agents (ID 30118) extends Record Shipping Agents.
+/// PageExtension Shpfy Shipping Agents (ID 98018) extends Record Shipping Agents.
 /// </summary>
-pageextension 30118 "Shpfy Shipping Agents" extends "Shipping Agents"
+pageextension 98018 "Shpfy Shipping Agents" extends "Shipping Agents"
 {
     layout
     {

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Financial Status (ID 30117).
+/// Enum Shpfy Financial Status (ID 98017).
 /// </summary>
-enum 30117 "Shpfy Financial Status"
+enum 98017 "Shpfy Financial Status"
 {
     Caption = 'Shopify Financial Status';
     Extensible = false;

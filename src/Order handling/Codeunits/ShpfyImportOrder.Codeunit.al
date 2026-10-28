@@ -3,16 +3,16 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.Currency;
 using Microsoft.Finance.GeneralLedger.Setup;
 using Microsoft.Sales.Document;
 
 /// <summary>
-/// Codeunit Shpfy Import Order (ID 30161).
+/// Codeunit Shpfy Import Order (ID 98061).
 /// </summary>
-codeunit 30161 "Shpfy Import Order"
+codeunit 98061 "Shpfy Import Order"
 {
     Access = Internal;
     Permissions = tabledata "Sales Line" = rim;

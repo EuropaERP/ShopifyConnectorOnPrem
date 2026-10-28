@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Apps;
 using System.Environment;
 using System.Environment.Configuration;
 using System.Feedback;
 
-codeunit 30211 "Shpfy Shop Mgt."
+codeunit 98111 "Shpfy Shop Mgt."
 {
     var
         BelgianCountryCodeTok: Label 'BE', Locked = true;

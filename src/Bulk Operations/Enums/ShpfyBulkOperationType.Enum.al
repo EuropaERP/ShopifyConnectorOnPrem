@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
 /// Enum Shpfy Bulk Operation Type.
 /// </summary>
-enum 30146 "Shpfy Bulk Operation Type" implements "Shpfy IBulk Operation"
+enum 98046 "Shpfy Bulk Operation Type" implements "Shpfy IBulk Operation"
 {
     Access = Internal;
     Caption = 'Shopify Bulk Mutation Type';

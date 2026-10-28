@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
 /// <summary>
-/// Table Shpfy Variant (ID 30129).
+/// Table Shpfy Variant (ID 98029).
 /// </summary>
-table 30129 "Shpfy Variant"
+table 98029 "Shpfy Variant"
 {
     Caption = 'Shopify Variant';
     DataClassification = CustomerContent;

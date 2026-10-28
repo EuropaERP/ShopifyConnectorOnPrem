@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Weight Unit (ID 30163).
+/// Enum Shpfy Weight Unit (ID 98063).
 /// </summary>
-enum 30163 "Shpfy Weight Unit"
+enum 98063 "Shpfy Weight Unit"
 {
     Caption = 'Shopify Weight Unit';
     Extensible = false;

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Shpfy - Edit Permissions (ID 30102).
+/// Shpfy - Edit Permissions (ID 98002).
 /// </summary>
-permissionset 30102 "Shpfy - Edit"
+permissionset 98002 "Shpfy - Edit"
 {
     Access = Internal;
     Assignable = false;

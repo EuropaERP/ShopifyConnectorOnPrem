@@ -3,13 +3,13 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Shpfy - Read Permissions (ID 30100).
+/// Shpfy - Read Permissions (ID 98000).
 /// </summary>
 #pragma warning disable AS0090, AS0049
-permissionset 30100 "Shpfy - Read"
+permissionset 98000 "Shpfy - Read"
 {
     Access = Internal;
     Assignable = false;

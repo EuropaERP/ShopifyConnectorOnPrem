@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 
 /// <summary>
-/// PageExtension Shpfy Post. Sales Shipment (ID 30108) extends Record Posted Sales Shipment.
+/// PageExtension Shpfy Post. Sales Shipment (ID 98008) extends Record Posted Sales Shipment.
 /// </summary>
-pageextension 30108 "Shpfy Post. Sales Shipment" extends "Posted Sales Shipment"
+pageextension 98008 "Shpfy Post. Sales Shipment" extends "Posted Sales Shipment"
 {
     layout
     {

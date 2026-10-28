@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 using System.Reflection;
 
 /// <summary>
-/// Table Shpfy Customer (ID 30105).
+/// Table Shpfy Customer (ID 98005).
 /// </summary>
-table 30105 "Shpfy Customer"
+table 98005 "Shpfy Customer"
 {
     Caption = 'Shopify Customer';
     DataClassification = CustomerContent;

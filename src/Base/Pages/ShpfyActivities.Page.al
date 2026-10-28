@@ -3,16 +3,16 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 using System.Threading;
 using System.Visualization;
 
 /// <summary>
-/// Page Shpfy Activities (ID 30100).
+/// Page Shpfy Activities (ID 98000).
 /// </summary>
-page 30100 "Shpfy Activities"
+page 98000 "Shpfy Activities"
 {
     Caption = 'Shopify Activities';
     PageType = CardPart;

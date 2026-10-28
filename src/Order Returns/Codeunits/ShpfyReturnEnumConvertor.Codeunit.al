@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30224 "Shpfy Return Enum Convertor"
+codeunit 98124 "Shpfy Return Enum Convertor"
 {
     SingleInstance = true;
     Access = Internal;

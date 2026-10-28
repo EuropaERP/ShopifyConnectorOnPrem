@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-page 30143 "Shpfy Products Overview"
+page 98043 "Shpfy Products Overview"
 {
     PageType = List;
     SourceTable = "Shpfy Product";

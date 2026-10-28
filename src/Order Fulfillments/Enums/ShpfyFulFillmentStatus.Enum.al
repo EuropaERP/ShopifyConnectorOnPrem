@@ -3,13 +3,13 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy FulFillment Status (ID 30112).
+/// Enum Shpfy FulFillment Status (ID 98012).
 /// Represented by shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentStatus
 /// </summary>
-enum 30112 "Shpfy Fulfillment Status"
+enum 98012 "Shpfy Fulfillment Status"
 {
     Access = Internal;
     Caption = 'Shopify Fulfillment Status';

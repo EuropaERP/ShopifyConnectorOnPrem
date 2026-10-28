@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Refund Shipping Line (ID 30162).
+/// Table Shpfy Refund Shipping Line (ID 98062).
 /// </summary>
-table 30162 "Shpfy Refund Shipping Line"
+table 98062 "Shpfy Refund Shipping Line"
 {
     Access = Internal;
     Caption = 'Refund Shipping Line';

@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Telemetry;
 
 /// <summary>
-/// Report Shpfy Sync Orders from Shopify (ID 30104).
+/// Report Shpfy Sync Orders from Shopify (ID 98004).
 /// </summary>
-report 30104 "Shpfy Sync Orders from Shopify"
+report 98004 "Shpfy Sync Orders from Shopify"
 {
     ApplicationArea = All;
     Caption = 'Sync Orders from Shopify';

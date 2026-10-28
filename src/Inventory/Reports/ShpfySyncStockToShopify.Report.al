@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Report Shpfy Sync Stock to Shopify (ID 30102).
+/// Report Shpfy Sync Stock to Shopify (ID 98002).
 /// </summary>
-report 30102 "Shpfy Sync Stock to Shopify"
+report 98002 "Shpfy Sync Stock to Shopify"
 {
     ApplicationArea = All;
     Caption = 'Sync Stock To Shopify';

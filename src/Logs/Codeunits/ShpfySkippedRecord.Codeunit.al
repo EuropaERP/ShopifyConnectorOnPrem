@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Codeunit Shpfy Skipped Record (ID 30313).
+/// Codeunit Shpfy Skipped Record (ID 98213).
 /// </summary>
-codeunit 30313 "Shpfy Skipped Record"
+codeunit 98213 "Shpfy Skipped Record"
 {
     Access = Internal;
     Permissions = tabledata "Shpfy Skipped Record" = rimd;

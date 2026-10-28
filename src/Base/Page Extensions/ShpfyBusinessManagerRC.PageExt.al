@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.RoleCenters;
 
 /// <summary>
-/// PageExtension Shpfy Business Manager RC (ID 30101) extends Record Business Manager Role Center.
+/// PageExtension Shpfy Business Manager RC (ID 98001) extends Record Business Manager Role Center.
 /// </summary>
-pageextension 30101 "Shpfy Business Manager RC" extends "Business Manager Role Center"
+pageextension 98001 "Shpfy Business Manager RC" extends "Business Manager Role Center"
 {
     layout
     {

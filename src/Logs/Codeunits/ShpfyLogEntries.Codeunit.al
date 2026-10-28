@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Utilities;
 
 /// <summary>
-/// Codeunit Shpfy Log Entries (ID 30430).
+/// Codeunit Shpfy Log Entries (ID 98330).
 /// </summary>
-codeunit 30430 "Shpfy Log Entries"
+codeunit 98330 "Shpfy Log Entries"
 {
     Access = Internal;
 

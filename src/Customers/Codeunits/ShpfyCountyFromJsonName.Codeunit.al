@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
-codeunit 30239 "Shpfy County From Json Name" implements "Shpfy ICounty From Json"
+codeunit 98139 "Shpfy County From Json Name" implements "Shpfy ICounty From Json"
 {
     Access = Internal;
 

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Payment Transcation Type (ID 30127).
+/// Enum Shpfy Payment Transcation Type (ID 98027).
 /// </summary>
-enum 30127 "Shpfy Payment Trans. Type"
+enum 98027 "Shpfy Payment Trans. Type"
 {
     Caption = 'Shopify Payment Transcation Type';
     Extensible = false;

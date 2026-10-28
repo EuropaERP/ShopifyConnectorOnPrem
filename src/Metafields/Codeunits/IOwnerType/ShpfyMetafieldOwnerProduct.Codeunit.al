@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30334 "Shpfy Metafield Owner Product" implements "Shpfy IMetafield Owner Type"
+codeunit 98234 "Shpfy Metafield Owner Product" implements "Shpfy IMetafield Owner Type"
 {
     procedure GetTableId(): Integer
     begin

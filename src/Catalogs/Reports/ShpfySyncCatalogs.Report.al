@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Report Shpfy Sync Catalogs (ID 30115).
+/// Report Shpfy Sync Catalogs (ID 98015).
 /// </summary>
-report 30115 "Shpfy Sync Catalogs"
+report 98015 "Shpfy Sync Catalogs"
 {
     ApplicationArea = All;
     Caption = 'Shopify Sync Catalogs';

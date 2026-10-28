@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.VAT.Setup;
 using Microsoft.Foundation.UOM;
@@ -12,9 +12,9 @@ using Microsoft.Sales.Customer;
 using Microsoft.Sales.Document;
 
 /// <summary>
-/// Codeunit Shpfy Product Price Calc. (ID 30182).
+/// Codeunit Shpfy Product Price Calc. (ID 98082).
 /// </summary>
-codeunit 30182 "Shpfy Product Price Calc."
+codeunit 98082 "Shpfy Product Price Calc."
 {
     Access = Internal;
     SingleInstance = true;

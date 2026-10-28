@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
 /// <summary>
-/// Codeunit Shpfy Variant Image Export (ID 30413).
+/// Codeunit Shpfy Variant Image Export (ID 98313).
 /// </summary>
-codeunit 30456 "Shpfy Variant Image Export"
+codeunit 98356 "Shpfy Variant Image Export"
 {
     Access = Internal;
     Permissions = tabledata Item = r;

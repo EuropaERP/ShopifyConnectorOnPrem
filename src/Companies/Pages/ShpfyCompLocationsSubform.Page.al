@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Comp. Locations Subform (ID 30170).
+/// Page Shpfy Comp. Locations Subform (ID 98070).
 /// </summary>
-page 30170 "Shpfy Comp. Locations Subform"
+page 98070 "Shpfy Comp. Locations Subform"
 {
     ApplicationArea = All;
     Caption = 'Locations';

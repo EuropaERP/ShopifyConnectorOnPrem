@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Codeunit Shpfy Name is Last. FirstName" (ID 30122) implements Interface Shpfy ICustomer Name.
+/// Codeunit Shpfy Name is Last. FirstName" (ID 98022) implements Interface Shpfy ICustomer Name.
 /// </summary>
-codeunit 30122 "Shpfy Name is Last. FirstName" implements "Shpfy ICustomer Name"
+codeunit 98022 "Shpfy Name is Last. FirstName" implements "Shpfy ICustomer Name"
 {
     Access = Internal;
 

@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Utilities;
 
-codeunit 30203 "Company Details Checklist Item"
+codeunit 98103 "Company Details Checklist Item"
 {
     Access = Internal;
 

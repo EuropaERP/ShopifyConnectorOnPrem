@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 using Microsoft.Utilities;
 
-codeunit 30408 "Shpfy Copy Sales Document"
+codeunit 98308 "Shpfy Copy Sales Document"
 {
     Access = Internal;
 

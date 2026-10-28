@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Cancel Reason (ID 30116).
+/// Enum Shpfy Cancel Reason (ID 98016).
 /// </summary>
-enum 30116 "Shpfy Cancel Reason"
+enum 98016 "Shpfy Cancel Reason"
 {
     Caption = 'Shopify Cancel Reason';
     Extensible = false;

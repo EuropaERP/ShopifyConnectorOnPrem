@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Integration;
 
-codeunit 30270 "Shpfy Bulk Operation Mgt."
+codeunit 98170 "Shpfy Bulk Operation Mgt."
 {
     var
         InvalidUserErr: Label 'You must sign in with a Business Central licensed user to enable the feature.';

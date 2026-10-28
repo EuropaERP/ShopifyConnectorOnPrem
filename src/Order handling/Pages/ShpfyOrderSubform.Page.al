@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
 /// <summary>
-/// Page Shpfy Order Subform (ID 30122).
+/// Page Shpfy Order Subform (ID 98022).
 /// </summary>
-page 30122 "Shpfy Order Subform"
+page 98022 "Shpfy Order Subform"
 {
     Caption = 'Shopify Order Lines';
     DeleteAllowed = false;

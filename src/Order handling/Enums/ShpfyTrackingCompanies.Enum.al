@@ -3,13 +3,13 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Tracking Companies (ID 30122).
+/// Enum Shpfy Tracking Companies (ID 98022).
 /// Represented by https://shopify.dev/docs/api/admin-graphql/latest/objects/Fulfillment#field-Fulfillment.fields.trackingInfo.company
 /// </summary>
-enum 30122 "Shpfy Tracking Companies"
+enum 98022 "Shpfy Tracking Companies"
 {
     Caption = 'Shopify Tracking Companies';
     Extensible = false;

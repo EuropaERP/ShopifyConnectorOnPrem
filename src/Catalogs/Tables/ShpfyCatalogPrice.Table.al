@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Catalog Price (ID 30153).
+/// Table Shpfy Catalog Price (ID 98053).
 /// </summary>
-table 30153 "Shpfy Catalog Price"
+table 98053 "Shpfy Catalog Price"
 {
     Caption = 'Shopify Catalog Price';
     DataClassification = CustomerContent;

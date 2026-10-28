@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Reflection;
 
-table 30114 "Shpfy Data Capture"
+table 98014 "Shpfy Data Capture"
 {
     Access = Internal;
     Caption = 'Shopify Data Capture';

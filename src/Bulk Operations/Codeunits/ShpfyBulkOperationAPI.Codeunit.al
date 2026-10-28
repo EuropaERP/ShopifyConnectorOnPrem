@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30278 "Shpfy Bulk Operation API"
+codeunit 98178 "Shpfy Bulk Operation API"
 {
     var
         Shop: Record "Shpfy Shop";

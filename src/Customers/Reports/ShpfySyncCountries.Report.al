@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Report Shpfy Sync Countries (ID 30110).
+/// Report Shpfy Sync Countries (ID 98010).
 /// </summary>
-report 30110 "Shpfy Sync Countries"
+report 98010 "Shpfy Sync Countries"
 {
     ApplicationArea = All;
     Caption = 'Shopify Sync Countries';

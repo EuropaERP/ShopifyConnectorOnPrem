@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Registered Store (ID 30136).
+/// Table Shpfy Registered Store (ID 98036).
 /// </summary>
-table 30138 "Shpfy Registered Store New"
+table 98038 "Shpfy Registered Store New"
 {
     Access = Internal;
     Caption = 'Shopify Registered Store';

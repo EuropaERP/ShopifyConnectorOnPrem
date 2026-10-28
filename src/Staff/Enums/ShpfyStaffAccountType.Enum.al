@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Staff Account Type (ID 30168).
+/// Enum Shpfy Staff Account Type (ID 98068).
 /// </summary>
-enum 30168 "Shpfy Staff Account Type"
+enum 98068 "Shpfy Staff Account Type"
 {
     Extensible = false;
 

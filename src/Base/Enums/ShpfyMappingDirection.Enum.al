@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Mapping Direction (ID 30101).
+/// Enum Shpfy Mapping Direction (ID 98001).
 /// </summary>
-enum 30101 "Shpfy Mapping Direction"
+enum 98001 "Shpfy Mapping Direction"
 {
     Caption = 'Shopify Mapping Direction';
     Extensible = false;

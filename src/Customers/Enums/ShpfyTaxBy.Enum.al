@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Tax By (ID 30109).
+/// Enum Shpfy Tax By (ID 98009).
 /// </summary>
-enum 30109 "Shpfy Tax By"
+enum 98009 "Shpfy Tax By"
 {
     Caption = 'Shopify Tax By';
     Extensible = false;

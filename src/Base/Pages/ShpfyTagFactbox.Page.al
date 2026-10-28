@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Tag Factbox (ID 30103).
+/// Page Shpfy Tag Factbox (ID 98003).
 /// </summary>
-page 30103 "Shpfy Tag Factbox"
+page 98003 "Shpfy Tag Factbox"
 {
     Caption = 'Shopify Tags';
     DeleteAllowed = false;

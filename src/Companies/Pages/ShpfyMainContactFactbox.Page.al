@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Main Contact Factbox (ID 30158).
+/// Page Shpfy Main Contact Factbox (ID 98058).
 /// </summary>
-page 30158 "Shpfy Main Contact Factbox"
+page 98058 "Shpfy Main Contact Factbox"
 {
     Caption = 'Shopify Main Contact';
     DeleteAllowed = false;

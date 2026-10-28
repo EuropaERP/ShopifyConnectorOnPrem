@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Report Shpfy Sync Catalog Prices (ID 30116).
+/// Report Shpfy Sync Catalog Prices (ID 98016).
 /// </summary>
-report 30116 "Shpfy Sync Catalog Prices"
+report 98016 "Shpfy Sync Catalog Prices"
 {
     Caption = 'Shopify Sync Catalog Prices';
     UsageCategory = Tasks;

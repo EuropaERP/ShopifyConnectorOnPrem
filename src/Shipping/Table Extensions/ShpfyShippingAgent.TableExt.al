@@ -3,18 +3,18 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Foundation.Shipping;
 
 /// <summary>
-/// TableExtension Shpfy Shipping Agent (ID 30105) extends Record Shipping Agent.
+/// TableExtension Shpfy Shipping Agent (ID 98005) extends Record Shipping Agent.
 /// </summary>
-tableextension 30105 "Shpfy Shipping Agent" extends "Shipping Agent"
+tableextension 98005 "Shpfy Shipping Agent" extends "Shipping Agent"
 {
     fields
     {
-        field(30100; "Shpfy Tracking Company"; Enum "Shpfy Tracking Companies")
+        field(98000; "Shpfy Tracking Company"; Enum "Shpfy Tracking Companies")
         {
             Caption = 'Shopify Tracking Company';
             DataClassification = CustomerContent;

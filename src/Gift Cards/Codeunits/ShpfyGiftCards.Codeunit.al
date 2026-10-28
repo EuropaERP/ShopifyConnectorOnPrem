@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Codeunit Shpfy Gift Cards (ID 30125).
+/// Codeunit Shpfy Gift Cards (ID 98025).
 /// </summary>
-codeunit 30125 "Shpfy Gift Cards"
+codeunit 98025 "Shpfy Gift Cards"
 {
     Access = Internal;
 

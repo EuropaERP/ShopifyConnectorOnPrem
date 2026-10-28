@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.History;
 using System.Threading;
 
 /// <summary>
-/// Table Shpfy Cue (ID 30100).
+/// Table Shpfy Cue (ID 98000).
 /// </summary>
-table 30100 "Shpfy Cue"
+table 98000 "Shpfy Cue"
 {
     Access = Internal;
     Caption = 'Shopify Cue';

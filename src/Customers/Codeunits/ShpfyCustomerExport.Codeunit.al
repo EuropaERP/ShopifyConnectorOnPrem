@@ -3,16 +3,16 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Foundation.Address;
 using Microsoft.Foundation.Company;
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Codeunit Shpfy Customer Export (ID 30116).
+/// Codeunit Shpfy Customer Export (ID 98016).
 /// </summary>
-codeunit 30116 "Shpfy Customer Export"
+codeunit 98016 "Shpfy Customer Export"
 {
     Access = Internal;
     TableNo = Customer;

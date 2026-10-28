@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Delivery Method Type (ID 30152).
+/// Enum Shpfy Delivery Method Type (ID 98052).
 /// </summary>
-enum 30152 "Shpfy Delivery Method Type"
+enum 98052 "Shpfy Delivery Method Type"
 {
     Caption = 'Shopify Delivery Method Type';
     Extensible = false;

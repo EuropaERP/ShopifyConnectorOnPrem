@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30155 "Shpfy Dispute Type"
+enum 98055 "Shpfy Dispute Type"
 {
     Caption = 'Shopify Dispute Type';
     Extensible = false;

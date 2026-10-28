@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Risk Level (ID 30126).
+/// Enum Shpfy Risk Level (ID 98026).
 /// </summary>
-enum 30126 "Shpfy Risk Level"
+enum 98026 "Shpfy Risk Level"
 {
     Caption = 'Shopify Risk Level';
     Extensible = false;

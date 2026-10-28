@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-enum 30162 "Shpfy Return Location Priority"
+enum 98062 "Shpfy Return Location Priority"
 {
     Access = Public;
     Extensible = false;

@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 
-codeunit 30314 "Shpfy Translation Mgt."
+codeunit 98214 "Shpfy Translation Mgt."
 {
 
     /// <summary>

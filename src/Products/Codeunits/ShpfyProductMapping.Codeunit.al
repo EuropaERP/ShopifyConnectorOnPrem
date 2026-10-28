@@ -3,16 +3,16 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 using Microsoft.Inventory.Item.Catalog;
 using Microsoft.Purchases.Vendor;
 
 /// <summary>
-/// Codeunit Shpfy Product Mapping (ID 30181).
+/// Codeunit Shpfy Product Mapping (ID 98081).
 /// </summary>
-codeunit 30181 "Shpfy Product Mapping"
+codeunit 98081 "Shpfy Product Mapping"
 {
     Access = Internal;
     Permissions =

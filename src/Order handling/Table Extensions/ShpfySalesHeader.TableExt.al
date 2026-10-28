@@ -3,25 +3,25 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 
 /// <summary>
-/// TableExtension Shpfy Sales Header (ID 30101) extends Record Sales Header.
+/// TableExtension Shpfy Sales Header (ID 98001) extends Record Sales Header.
 /// </summary>
-tableextension 30101 "Shpfy Sales Header" extends "Sales Header"
+tableextension 98001 "Shpfy Sales Header" extends "Sales Header"
 {
     fields
     {
-        field(30100; "Shpfy Order Id"; BigInteger)
+        field(98000; "Shpfy Order Id"; BigInteger)
         {
             Caption = 'Shopify Order Id';
             DataClassification = CustomerContent;
             Editable = false;
         }
 
-        field(30101; "Shpfy Order No."; Code[50])
+        field(98001; "Shpfy Order No."; Code[50])
         {
             Caption = 'Shopify Order No.';
             DataClassification = CustomerContent;
@@ -29,7 +29,7 @@ tableextension 30101 "Shpfy Sales Header" extends "Sales Header"
         }
 
 #if not CLEANSCHEMA28
-        field(30102; "Shpfy Risk Level"; Enum "Shpfy Risk Level")
+        field(98002; "Shpfy Risk Level"; Enum "Shpfy Risk Level")
         {
             Caption = 'Risk Level';
             FieldClass = FlowField;
@@ -39,7 +39,7 @@ tableextension 30101 "Shpfy Sales Header" extends "Sales Header"
                             ObsoleteTag = '28.0';
         }
 #endif
-        field(30103; "Shpfy Refund Id"; BigInteger)
+        field(98003; "Shpfy Refund Id"; BigInteger)
         {
             Caption = 'Shopify Refund Id';
             DataClassification = CustomerContent;

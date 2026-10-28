@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Shipment Methods Mapping (ID 30129).
+/// Page Shpfy Shipment Methods Mapping (ID 98029).
 /// </summary>
-page 30129 "Shpfy Shipment Methods Mapping"
+page 98029 "Shpfy Shipment Methods Mapping"
 {
     Caption = 'Shopify Shipment Methods';
     PageType = List;

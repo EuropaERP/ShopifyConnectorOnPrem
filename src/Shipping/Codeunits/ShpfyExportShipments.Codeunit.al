@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Foundation.Shipping;
 using Microsoft.Sales.History;
 
 /// <summary>
-/// Codeunit Shpfy Export Shipments (ID 30190).
+/// Codeunit Shpfy Export Shipments (ID 98090).
 /// </summary>
-codeunit 30190 "Shpfy Export Shipments"
+codeunit 98090 "Shpfy Export Shipments"
 {
     Access = Internal;
     Permissions =

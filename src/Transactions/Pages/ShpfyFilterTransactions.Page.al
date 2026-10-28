@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Page Shpfy Filter Transactions (ID 30176).
+/// Page Shpfy Filter Transactions (ID 98076).
 /// Request dialog used to filter the Shopify transactions list down to the transactions that are
 /// ready to be posted, optionally narrowed by payment gateway and creation date range.
 /// </summary>
-page 30176 "Shpfy Filter Transactions"
+page 98076 "Shpfy Filter Transactions"
 {
     Caption = 'Filter Postable Transactions';
     PageType = StandardDialog;

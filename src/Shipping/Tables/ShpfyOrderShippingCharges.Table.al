@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shpfy Order Shipping Charges (ID 30130).
+/// Table Shpfy Order Shipping Charges (ID 98030).
 /// </summary>
-table 30130 "Shpfy Order Shipping Charges"
+table 98030 "Shpfy Order Shipping Charges"
 {
     Caption = 'Shopify Order Shipping Charges';
     DataClassification = CustomerContent;

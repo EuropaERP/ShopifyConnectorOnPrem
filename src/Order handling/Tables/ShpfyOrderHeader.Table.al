@@ -3,7 +3,7 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Bank.BankAccount;
 using Microsoft.CRM.BusinessRelation;
@@ -16,9 +16,9 @@ using System.IO;
 using System.Reflection;
 
 /// <summary>
-/// Table Shpfy Order Header (ID 30118).
+/// Table Shpfy Order Header (ID 98018).
 /// </summary>
-table 30118 "Shpfy Order Header"
+table 98018 "Shpfy Order Header"
 {
     Caption = 'Shopify Order Header';
     DataCaptionFields = "Shopify Order No.", "Sell-to Customer Name";

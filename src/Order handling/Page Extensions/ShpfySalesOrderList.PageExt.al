@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Document;
 
 /// <summary>
-/// PageExtension Shpfy Sales Order List (ID 30116) extends Record Sales Order List.
+/// PageExtension Shpfy Sales Order List (ID 98016) extends Record Sales Order List.
 /// </summary>
-pageextension 30116 "Shpfy Sales Order List" extends "Sales Order List"
+pageextension 98016 "Shpfy Sales Order List" extends "Sales Order List"
 {
     layout
     {

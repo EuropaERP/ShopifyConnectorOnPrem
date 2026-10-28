@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Location;
 
 /// <summary>
-/// Table Shpfy Shop Location (ID 30113).
+/// Table Shpfy Shop Location (ID 98013).
 /// </summary>
-table 30113 "Shpfy Shop Location"
+table 98013 "Shpfy Shop Location"
 {
     Caption = 'Shopify Shop Location';
     DataClassification = CustomerContent;

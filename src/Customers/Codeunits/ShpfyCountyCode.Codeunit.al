@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Codeunit Shpfy County Code (ID 30108) implements Interface Shpfy ICounty.
+/// Codeunit Shpfy County Code (ID 98008) implements Interface Shpfy ICounty.
 /// </summary>
-codeunit 30108 "Shpfy County Code" implements "Shpfy ICounty"
+codeunit 98008 "Shpfy County Code" implements "Shpfy ICounty"
 {
     Access = Internal;
 

@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Codeunit Shpfy RemoveProductDoNothing (ID 30183) implements Interface Shpfy IRemoveProductAction.
+/// Codeunit Shpfy RemoveProductDoNothing (ID 98083) implements Interface Shpfy IRemoveProductAction.
 /// </summary>
-codeunit 30183 "Shpfy RemoveProductDoNothing" implements "Shpfy IRemoveProductAction"
+codeunit 98083 "Shpfy RemoveProductDoNothing" implements "Shpfy IRemoveProductAction"
 {
     Access = Internal;
 

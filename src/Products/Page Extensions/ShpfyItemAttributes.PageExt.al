@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item.Attribute;
 
-pageextension 30127 "Shpfy Item Attributes" extends "Item Attributes"
+pageextension 98027 "Shpfy Item Attributes" extends "Item Attributes"
 {
     layout
     {

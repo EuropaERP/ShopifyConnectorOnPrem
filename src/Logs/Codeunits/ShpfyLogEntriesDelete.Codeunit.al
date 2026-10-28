@@ -3,11 +3,11 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.DataAdministration;
 
-codeunit 30274 "Shpfy Log Entries Delete"
+codeunit 98174 "Shpfy Log Entries Delete"
 {
     Access = Internal;
     Permissions = tabledata "Shpfy Log Entry" = rd,

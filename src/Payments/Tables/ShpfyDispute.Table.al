@@ -3,13 +3,13 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Table Shopify Payout (ID 30125).
+/// Table Shopify Payout (ID 98025).
 /// </summary>
 /// 
-table 30155 "Shpfy Dispute"
+table 98055 "Shpfy Dispute"
 {
     Access = Internal;
     Caption = 'Shopify Dispute';

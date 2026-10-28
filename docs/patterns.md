@@ -153,7 +153,7 @@ Example with customer mapping:
 
 ```
 // Enum declaration links values to implementations
-enum 30105 "Shpfy Customer Mapping" implements "Shpfy ICustomer Mapping"
+enum 98005 "Shpfy Customer Mapping" implements "Shpfy ICustomer Mapping"
 {
     value(0; "By Email/Phone") { Implementation = "Shpfy ICustomer Mapping" = "Shpfy Cust. By Email/Phone"; }
     value(1; "By Bill-to Info") { Implementation = "Shpfy ICustomer Mapping" = "Shpfy Cust. By Bill-to"; }

@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Environment;
 using System.Integration;
 using System.Telemetry;
 using System.Threading;
 
-codeunit 30269 "Shpfy Webhooks Mgt."
+codeunit 98169 "Shpfy Webhooks Mgt."
 {
     Access = Internal;
     Permissions = TableData "Webhook Subscription" = rimd;

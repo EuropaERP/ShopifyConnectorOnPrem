@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Item;
 using System.Environment.Configuration;
 
 /// <summary>
-/// Page Shpfy Products (ID 30126).
+/// Page Shpfy Products (ID 98026).
 /// </summary>
-page 30126 "Shpfy Products"
+page 98026 "Shpfy Products"
 {
 
     ApplicationArea = All;
@@ -192,7 +192,7 @@ page 30126 "Shpfy Products"
             part(ItemTags; "Shpfy Tag Factbox")
             {
                 ApplicationArea = All;
-                SubPageLink = "Parent Table No." = const(30127), "Parent Id" = field(Id);
+                SubPageLink = "Parent Table No." = const(98027), "Parent Id" = field(Id);
             }
             part(Stock; "Shpfy Inventory FactBox")
             {

@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using System.Security.Authentication;
 
 /// <summary>
-/// Page Shpfy Authentication (ID 30135).
+/// Page Shpfy Authentication (ID 98035).
 /// </summary>
-page 30135 "Shpfy Authentication"
+page 98035 "Shpfy Authentication"
 {
     Extensible = false;
     Caption = 'Waiting for a response - do not close this page';

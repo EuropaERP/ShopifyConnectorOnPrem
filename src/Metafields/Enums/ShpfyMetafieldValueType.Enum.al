@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 #if not CLEANSCHEMA29
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Metafield Value Type (ID 30102).
+/// Enum Shpfy Metafield Value Type (ID 98002).
 /// </summary>
-enum 30102 "Shpfy Metafield Value Type"
+enum 98002 "Shpfy Metafield Value Type"
 {
     Access = Internal;
     Caption = 'Shopify  Metafield Value Type';

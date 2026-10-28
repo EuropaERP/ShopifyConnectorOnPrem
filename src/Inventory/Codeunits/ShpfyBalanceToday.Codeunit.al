@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Inventory.Availability;
 using Microsoft.Inventory.Item;
 
-codeunit 30212 "Shpfy Balance Today" implements "Shpfy Stock Calculation"
+codeunit 98112 "Shpfy Balance Today" implements "Shpfy Stock Calculation"
 {
     procedure GetStock(var Item: Record Item): decimal;
     var

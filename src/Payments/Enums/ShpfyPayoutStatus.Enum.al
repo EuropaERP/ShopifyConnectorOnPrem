@@ -3,13 +3,13 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Enum Shpfy Payout Status (ID 30128).
+/// Enum Shpfy Payout Status (ID 98028).
 /// Represented by shopify.dev/docs/api/admin-graphql/latest/enums/ShopifyPaymentsPayoutStatus
 /// </summary>
-enum 30128 "Shpfy Payout Status"
+enum 98028 "Shpfy Payout Status"
 {
     Caption = 'Payout Status';
     Extensible = false;

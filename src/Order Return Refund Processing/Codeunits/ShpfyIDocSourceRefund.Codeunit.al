@@ -3,9 +3,9 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
-codeunit 30249 "Shpfy IDocSource Refund" implements "Shpfy IDocument Source", "Shpfy Extended IDocument Source"
+codeunit 98149 "Shpfy IDocSource Refund" implements "Shpfy IDocument Source", "Shpfy Extended IDocument Source"
 {
     procedure SetErrorInfo(SourceDocumentId: BigInteger; ErrorDescription: Text)
     var

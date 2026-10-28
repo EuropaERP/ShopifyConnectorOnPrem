@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Sales.RoleCenters;
 
 /// <summary>
-/// PageExtension Shpfy Order Processor RC (ID 30102) extends Record Order Processor Role Center.
+/// PageExtension Shpfy Order Processor RC (ID 98002) extends Record Order Processor Role Center.
 /// </summary>
-pageextension 30102 "Shpfy Order Processor RC" extends "Order Processor Role Center"
+pageextension 98002 "Shpfy Order Processor RC" extends "Order Processor Role Center"
 {
     layout
     {

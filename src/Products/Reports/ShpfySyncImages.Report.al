@@ -3,12 +3,12 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 /// <summary>
-/// Report Shpfy Sync Images (ID 30107).
+/// Report Shpfy Sync Images (ID 98007).
 /// </summary>
-report 30107 "Shpfy Sync Images"
+report 98007 "Shpfy Sync Images"
 {
     Caption = 'Shopify Sync Images';
     UsageCategory = Tasks;

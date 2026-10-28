@@ -3,14 +3,14 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.GeneralLedger.Journal;
 using Microsoft.Finance.GeneralLedger.Posting;
 using Microsoft.Sales.History;
 
 /// <summary>
-/// Codeunit Shpfy Auto Post Transactions (ID 30236).
+/// Codeunit Shpfy Auto Post Transactions (ID 98136).
 /// Automatically posts Shopify order and refund payment transactions as general journal lines when
 /// the related sales invoice or credit memo is posted, provided the transaction's payment method
 /// mapping is configured for automatic posting. Posting is synchronous and best-effort: a failure to
@@ -18,7 +18,7 @@ using Microsoft.Sales.History;
 /// Each transaction is posted through a dedicated, single-use journal batch so that only the generated
 /// lines are posted and pre-existing lines in the configured batch are never touched.
 /// </summary>
-codeunit 30236 "Shpfy Auto Post Transactions"
+codeunit 98136 "Shpfy Auto Post Transactions"
 {
     Access = Internal;
 

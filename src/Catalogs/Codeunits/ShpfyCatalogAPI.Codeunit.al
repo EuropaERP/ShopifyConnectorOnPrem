@@ -3,15 +3,15 @@
 // Licensed under the MIT License. See License.txt in the project root for license information.
 // ------------------------------------------------------------------------------------------------
 
-namespace Microsoft.Integration.Shopify;
+namespace EuropaERP.Integration.Shopify;
 
 using Microsoft.Finance.GeneralLedger.Setup;
 using Microsoft.Sales.Customer;
 
 /// <summary>
-/// Codeunit Shpfy Catalog API (ID 30290).
+/// Codeunit Shpfy Catalog API (ID 98190).
 /// </summary>
-codeunit 30290 "Shpfy Catalog API"
+codeunit 98190 "Shpfy Catalog API"
 {
     Access = Internal;
 
