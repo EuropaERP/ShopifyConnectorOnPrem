@@ -7,8 +7,8 @@ namespace EuropaERP.Integration.Shopify;
 
 page 98038 "Shpfy Languages"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Languages';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Languages';
     PageType = List;
     SourceTable = "Shpfy Language";
     UsageCategory = None;

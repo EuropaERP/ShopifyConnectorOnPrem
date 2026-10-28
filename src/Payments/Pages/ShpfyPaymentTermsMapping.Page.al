@@ -13,8 +13,8 @@ page 98062 "Shpfy Payment Terms Mapping"
     PageType = List;
     ApplicationArea = All;
     UsageCategory = Lists;
-    SourceTable = "Shpfy Payment Terms";
-    Caption = 'Shopify Payment Terms Mapping';
+    SourceTable = "Shpfy Payment Terms";
+    Caption = 'EE Shopify Payment Terms Mapping';
 
     layout
     {

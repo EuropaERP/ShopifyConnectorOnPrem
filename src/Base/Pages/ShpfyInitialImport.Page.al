@@ -6,8 +6,8 @@
 namespace EuropaERP.Integration.Shopify;
 
 page 98037 "Shpfy Initial Import"
-{
-    Caption = 'Shopify Initial Import';
+{
+    Caption = 'EE Shopify Initial Import';
     PageType = Worksheet;
     SourceTable = "Shpfy Initial Import Line";
     Editable = false;

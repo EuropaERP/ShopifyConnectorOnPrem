@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Credit Card Companies (ID 98030).
 /// </summary>
 page 98030 "Shpfy Credit Card Companies"
-{
-    Caption = 'Shopify Credit Card Companies';
+{
+    Caption = 'EE Shopify Credit Card Companies';
     PageType = List;
     SourceTable = "Shpfy Credit Card Company";
     UsageCategory = None;

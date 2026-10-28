@@ -8,8 +8,8 @@ namespace EuropaERP.Integration.Shopify;
 using Microsoft.Sales.History;
 
 page 98053 "Shpfy Order Fulfillment"
-{
-    Caption = 'Shopify Completed Fulfillment';
+{
+    Caption = 'EE Shopify Completed Fulfillment';
     DeleteAllowed = false;
     Editable = false;
     InsertAllowed = false;

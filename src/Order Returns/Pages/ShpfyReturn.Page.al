@@ -7,8 +7,8 @@ namespace EuropaERP.Integration.Shopify;
 
 page 98051 "Shpfy Return"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Return';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Return';
     PageType = Document;
     SourceTable = "Shpfy Return Header";
     UsageCategory = None;

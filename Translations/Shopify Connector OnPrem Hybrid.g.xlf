@@ -7079,7 +7079,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Authentication - NamedType NoStateErr</note>
         </trans-unit>
         <trans-unit id="Page 1285600670 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Bulk Operations</source>
+          <source>EE Shopify Bulk Operations</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Bulk Operations - Property Caption</note>
         </trans-unit>
@@ -7209,7 +7209,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Bulk Operations - Action Refresh - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1843806800 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Cancel Order</source>
+          <source>EE Shopify Cancel Order</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Cancel Order - Property Caption</note>
         </trans-unit>
@@ -7269,7 +7269,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Catalogs - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 2448119952 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify B2B Catalogs</source>
+          <source>EE Shopify B2B Catalogs</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Catalogs - Property Caption</note>
         </trans-unit>
@@ -7309,7 +7309,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Catalogs - Action PriceSync - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1101248975 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Company Locations</source>
+          <source>EE Shopify Company Locations</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Comp. Locations - Property Caption</note>
         </trans-unit>
@@ -7334,7 +7334,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Companies - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 1840591311 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Companies</source>
+          <source>EE Shopify Companies</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Companies - Property Caption</note>
         </trans-unit>
@@ -7444,7 +7444,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Company Card - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 1026698561 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Company Card</source>
+          <source>EE Shopify Company Card</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Company Card - Property Caption</note>
         </trans-unit>
@@ -7964,7 +7964,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Connector Guide - Action ActionNext - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3498346360 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Credit Card Companies</source>
+          <source>EE Shopify Credit Card Companies</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Credit Card Companies - Property Caption</note>
         </trans-unit>
@@ -8064,7 +8064,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Customer Card - Property AboutText</note>
         </trans-unit>
         <trans-unit id="Page 2057228960 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Customer Card</source>
+          <source>EE Shopify Customer Card</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Customer Card - Property Caption</note>
         </trans-unit>
@@ -8194,7 +8194,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Customer Card - Action ShopifyOrders - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 834364629 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Customer Setup by Country/Region</source>
+          <source>EE Shopify Customer Setup by Country/Region</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Customer Templates - Property Caption</note>
         </trans-unit>
@@ -8239,7 +8239,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Customers - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 202493269 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Customers</source>
+          <source>EE Shopify Customers</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Customers - Property Caption</note>
         </trans-unit>
@@ -8349,7 +8349,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Customers - Action Sync - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1266755742 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Data Capture List</source>
+          <source>EE Shopify Data Capture List</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Data Capture List - Property Caption</note>
         </trans-unit>
@@ -8394,7 +8394,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Data Capture List - Action DownloadDataAction - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 275840071 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Disputes</source>
+          <source>EE Disputes</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Disputes - Property Caption</note>
         </trans-unit>
@@ -8489,7 +8489,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Filter Transactions - Control StartDate - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1167635784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Fulfillment Order</source>
+          <source>EE Shopify Fulfillment Order</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Fulfillment Order Card - Property Caption</note>
         </trans-unit>
@@ -8614,7 +8614,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Fulfillment Order Lines - Control Variant Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 864923901 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Fulfillment Orders</source>
+          <source>EE Fulfillment Orders</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Fulfillment Orders - Property Caption</note>
         </trans-unit>
@@ -8724,7 +8724,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Gift Card Transactions - Control Type - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 658868337 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Gift Cards</source>
+          <source>EE Shopify Gift Cards</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Gift Cards - Property Caption</note>
         </trans-unit>
@@ -8754,7 +8754,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Gift Cards - Control Transaction - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 4023966537 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Initial Import</source>
+          <source>EE Shopify Initial Import</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Initial Import - Property Caption</note>
         </trans-unit>
@@ -8819,7 +8819,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Inventory FactBox - Control Stock - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 3968519727 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Languages</source>
+          <source>EE Shopify Languages</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Languages - Property Caption</note>
         </trans-unit>
@@ -8879,7 +8879,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Log Entries - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 3706164926 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Log Entries</source>
+          <source>EE Shopify Log Entries</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Log Entries - Property Caption</note>
         </trans-unit>
@@ -8949,7 +8949,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Log Entries - View WithErrors - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3259998644 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Log Entry</source>
+          <source>EE Shopify Log Entry</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Log Entry Card - Property Caption</note>
         </trans-unit>
@@ -9119,7 +9119,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Market Catalogs - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 1421083852 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Market Catalogs</source>
+          <source>EE Shopify Market Catalogs</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Market Catalogs - Property Caption</note>
         </trans-unit>
@@ -9259,7 +9259,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Metafield Assist Edit - Control WeightValue - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2217355228 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Metafields</source>
+          <source>EE Shopify Metafields</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Metafields - Property Caption</note>
         </trans-unit>
@@ -9309,7 +9309,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 437915150 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Order</source>
+          <source>EE Shopify Order</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order - Property Caption</note>
         </trans-unit>
@@ -10124,7 +10124,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Fulfillment - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 2325977404 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Completed Fulfillment</source>
+          <source>EE Shopify Completed Fulfillment</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Fulfillment - Property Caption</note>
         </trans-unit>
@@ -10234,7 +10234,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Fulfillments - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 2596605181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Completed Fulfillments</source>
+          <source>EE Shopify Completed Fulfillments</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Fulfillments - Property Caption</note>
         </trans-unit>
@@ -10314,7 +10314,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Lines Attributes - Control Value - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2313934814 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Order Risks</source>
+          <source>EE Shopify Order Risks</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Risks - Property Caption</note>
         </trans-unit>
@@ -10339,7 +10339,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Risks - Control Sentiment - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 3869916459 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Order Shipping Charges</source>
+          <source>EE Shopify Order Shipping Charges</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Shipping Charges - Property Caption</note>
         </trans-unit>
@@ -10474,7 +10474,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Tax Lines - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 692526262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Order Tax Lines</source>
+          <source>EE Shopify Order Tax Lines</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Tax Lines - Property Caption</note>
         </trans-unit>
@@ -10714,7 +10714,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Transactions - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 3239388295 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Order Transactions</source>
+          <source>EE Shopify Order Transactions</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Order Transactions - Property Caption</note>
         </trans-unit>
@@ -10804,7 +10804,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Orders - Property AboutText</note>
         </trans-unit>
         <trans-unit id="Page 2760837339 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Orders</source>
+          <source>EE Shopify Orders</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Orders - Property Caption</note>
         </trans-unit>
@@ -11114,7 +11114,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Orders - View UnprocessedOrders - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2016272457 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Orders to Import</source>
+          <source>EE Shopify Orders to Import</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Orders to Import - Property Caption</note>
         </trans-unit>
@@ -11269,7 +11269,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Orders to Import - Action StartImport - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1989093266 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Payment Methods Mapping</source>
+          <source>EE Shopify Payment Methods Mapping</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Payment Methods Mapping - Property Caption</note>
         </trans-unit>
@@ -11304,7 +11304,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Payment Methods Mapping - Control PostAutomatically - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 1015471297 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Payment Terms Mapping</source>
+          <source>EE Shopify Payment Terms Mapping</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Payment Terms Mapping - Property Caption</note>
         </trans-unit>
@@ -11439,7 +11439,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Payouts - Property PromotedActionCategories</note>
         </trans-unit>
         <trans-unit id="Page 746415523 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Payouts</source>
+          <source>EE Shopify Payouts</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Payouts - Property Caption</note>
         </trans-unit>
@@ -11524,7 +11524,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Payouts - Action RetrievedShopifyData - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2461755590 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Custom Product Collections</source>
+          <source>EE Shopify Custom Product Collections</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Product Collections - Property Caption</note>
         </trans-unit>
@@ -11564,7 +11564,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Products - Property AboutText</note>
         </trans-unit>
         <trans-unit id="Page 2806160088 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Products</source>
+          <source>EE Shopify Products</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Products - Property Caption</note>
         </trans-unit>
@@ -11794,7 +11794,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Products - Action Tags - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 685841857 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Available Shopify products</source>
+          <source>EE Available Shopify products</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Products Overview - Property Caption</note>
         </trans-unit>
@@ -11824,7 +11824,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Products Overview - Control URLVar - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 447646366 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Refund</source>
+          <source>EE Shopify Refund</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Refund - Property Caption</note>
         </trans-unit>
@@ -12084,7 +12084,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Refund Lines - Action RetrievedShopifyData - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1861836239 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Refund Shipping Lines</source>
+          <source>EE Refund Shipping Lines</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Refund Shipping Lines - Property Caption</note>
         </trans-unit>
@@ -12114,7 +12114,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Refund Shipping Lines - Action RetrievedShopifyData - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1034121931 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Refunds</source>
+          <source>EE Shopify Refunds</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Refunds - Property Caption</note>
         </trans-unit>
@@ -12209,7 +12209,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Refunds - Action CreateCreditMemo - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1563807450 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Return</source>
+          <source>EE Shopify Return</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Return - Property Caption</note>
         </trans-unit>
@@ -12379,7 +12379,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Return Lines - Action RetrievedShopifyData - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1826476775 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Returns</source>
+          <source>EE Shopify Returns</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Returns - Property Caption</note>
         </trans-unit>
@@ -12439,7 +12439,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Returns - Control Total Quantity - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 263614744 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Sales Channels</source>
+          <source>EE Shopify Sales Channels</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Sales Channels - Property Caption</note>
         </trans-unit>
@@ -12454,7 +12454,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Sales Channels - Action GetSalesChannels - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1872681048 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Shipment Methods</source>
+          <source>EE Shopify Shipment Methods</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shipment Methods Mapping - Property Caption</note>
         </trans-unit>
@@ -12504,7 +12504,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shop Card - Property AboutText</note>
         </trans-unit>
         <trans-unit id="Page 1970429680 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Shop Card</source>
+          <source>EE Shopify Shop Card</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shop Card - Property Caption</note>
         </trans-unit>
@@ -13109,7 +13109,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shop Card - Action ResetProducts - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3081489686 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Shop Locations</source>
+          <source>EE Shopify Shop Locations</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shop Locations Mapping - Property Caption</note>
         </trans-unit>
@@ -13184,7 +13184,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shop Locations Mapping - Action GetLocations - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 4103967884 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Select a Shopify shop</source>
+          <source>EE Select a Shopify shop</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shop Selection - Property Caption</note>
         </trans-unit>
@@ -13209,7 +13209,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shops - Property AboutText</note>
         </trans-unit>
         <trans-unit id="Page 1602962213 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Shops</source>
+          <source>EE Shopify Shops</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shops - Property Caption</note>
         </trans-unit>
@@ -13244,7 +13244,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Shops - Action ProvideFeedback - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2118550646 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Skipped Records</source>
+          <source>EE Shopify Skipped Records</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Skipped Records - Property Caption</note>
         </trans-unit>
@@ -13284,7 +13284,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Skipped Records - Action Category_Category4 - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3875529578 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Staff Member Mapping</source>
+          <source>EE Shopify Staff Member Mapping</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Staff Mapping - Property Caption</note>
         </trans-unit>
@@ -13319,7 +13319,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Tag Factbox - Control Tag - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2270019439 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Tags</source>
+          <source>EE Shopify Tags</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Tags - Property Caption</note>
         </trans-unit>
@@ -13359,7 +13359,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Tax Areas - Control VATBusPostingGroup - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 483124973 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Transaction Gateways</source>
+          <source>EE Shopify Transaction Gateways</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Transaction Gateways - Property Caption</note>
         </trans-unit>
@@ -13369,7 +13369,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Transaction Gateways - Control Name - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 3397571517 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shopify Transactions</source>
+          <source>EE Shopify Transactions</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Shpfy Transactions - Property Caption</note>
         </trans-unit>

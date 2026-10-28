@@ -11,8 +11,8 @@ using Microsoft.Sales.Customer;
 /// Page Shpfy Customer Card (ID 98006).
 /// </summary>
 page 98006 "Shpfy Customer Card"
-{
-    Caption = 'Shopify Customer Card';
+{
+    Caption = 'EE Shopify Customer Card';
     InsertAllowed = false;
     PageType = Card;
     SourceTable = "Shpfy Customer";

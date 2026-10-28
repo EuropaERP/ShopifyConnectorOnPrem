@@ -10,8 +10,8 @@ namespace EuropaERP.Integration.Shopify;
 /// </summary>
 page 98019 "Shpfy Log Entries"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Log Entries';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Log Entries';
     CardPageID = "Shpfy Log Entry Card";
     Description = 'The Synchronization log between your Shopify store and Dynamics 365 Business Central.';
     Editable = false;

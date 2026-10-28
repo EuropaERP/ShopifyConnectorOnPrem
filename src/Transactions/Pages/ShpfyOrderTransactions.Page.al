@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Order Transactions (ID 98031).
 /// </summary>
 page 98031 "Shpfy Order Transactions"
-{
-    Caption = 'Shopify Order Transactions';
+{
+    Caption = 'EE Shopify Order Transactions';
     PromotedActionCategories = 'New,Process,Report,Inspect';
     DeleteAllowed = false;
     Editable = false;

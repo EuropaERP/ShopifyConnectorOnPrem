@@ -11,8 +11,8 @@ namespace EuropaERP.Integration.Shopify;
 page 98025 "Shpfy Payouts"
 {
 
-    ApplicationArea = All;
-    Caption = 'Shopify Payouts';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Payouts';
     Editable = false;
     PageType = List;
     PromotedActionCategories = 'New,Process,Report,Inspect';

@@ -14,8 +14,8 @@ using System.Environment.Configuration;
 page 98026 "Shpfy Products"
 {
 
-    ApplicationArea = All;
-    Caption = 'Shopify Products';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Products';
     InsertAllowed = false;
     ModifyAllowed = true;
     PageType = List;

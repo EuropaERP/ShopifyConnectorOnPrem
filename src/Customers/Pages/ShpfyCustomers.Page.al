@@ -12,8 +12,8 @@ using Microsoft.Sales.Customer;
 /// </summary>
 page 98007 "Shpfy Customers"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Customers';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Customers';
     CardPageId = "Shpfy Customer Card";
     Editable = false;
     InsertAllowed = false;

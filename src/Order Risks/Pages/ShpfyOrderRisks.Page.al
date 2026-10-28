@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Order Risks (ID 98023).
 /// </summary>
 page 98023 "Shpfy Order Risks"
-{
-    Caption = 'Shopify Order Risks';
+{
+    Caption = 'EE Shopify Order Risks';
     PageType = List;
     SourceTable = "Shpfy Order Risk";
     UsageCategory = None;

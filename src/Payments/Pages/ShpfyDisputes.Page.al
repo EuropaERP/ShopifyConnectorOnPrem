@@ -10,8 +10,8 @@ page 98061 "Shpfy Disputes"
     Editable = false;
     PageType = List;
     UsageCategory = None;
-    SourceTable = "Shpfy Dispute";
-    Caption = 'Disputes';
+    SourceTable = "Shpfy Dispute";
+    Caption = 'EE Disputes';
 
     layout
     {

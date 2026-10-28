@@ -10,8 +10,8 @@ namespace EuropaERP.Integration.Shopify;
 /// </summary>
 page 98033 "Shpfy Transaction Gateways"
 {
-
-    Caption = 'Shopify Transaction Gateways';
+
+    Caption = 'EE Shopify Transaction Gateways';
     PageType = List;
     SourceTable = "Shpfy Transaction Gateway";
     UsageCategory = None;

@@ -9,8 +9,8 @@ using Microsoft.Inventory.Item;
 
 page 98075 "Shpfy Product Collections"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Custom Product Collections';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Custom Product Collections';
     PageType = List;
     SourceTable = "Shpfy Product Collection";
     InsertAllowed = false;

@@ -7,8 +7,8 @@ namespace EuropaERP.Integration.Shopify;
 
 page 98052 "Shpfy Bulk Operations"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Bulk Operations';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Bulk Operations';
     PageType = List;
     SourceTable = "Shpfy Bulk Operation";
     UsageCategory = Lists;

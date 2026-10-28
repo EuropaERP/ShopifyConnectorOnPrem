@@ -11,8 +11,8 @@ using Microsoft.Inventory.Location;
 /// Page Shpfy Shop Locations Mapping (ID 98017).
 /// </summary>
 page 98017 "Shpfy Shop Locations Mapping"
-{
-    Caption = 'Shopify Shop Locations';
+{
+    Caption = 'EE Shopify Shop Locations';
     InsertAllowed = false;
 
     PageType = List;

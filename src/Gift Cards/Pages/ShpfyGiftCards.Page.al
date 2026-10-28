@@ -11,8 +11,8 @@ namespace EuropaERP.Integration.Shopify;
 page 98010 "Shpfy Gift Cards"
 {
 
-    ApplicationArea = All;
-    Caption = 'Shopify Gift Cards';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Gift Cards';
     PageType = List;
     SourceTable = "Shpfy Gift Card";
     UsageCategory = Lists;

@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Customer Templates (ID 98008).
 /// </summary>
 page 98008 "Shpfy Customer Templates"
-{
-    Caption = 'Shopify Customer Setup by Country/Region';
+{
+    Caption = 'EE Shopify Customer Setup by Country/Region';
     PageType = List;
     SourceTable = "Shpfy Customer Template";
     UsageCategory = None;

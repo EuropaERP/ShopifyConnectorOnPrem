@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Order Shipping Charges (ID 98028).
 /// </summary>
 page 98028 "Shpfy Order Shipping Charges"
-{
-    Caption = 'Shopify Order Shipping Charges';
+{
+    Caption = 'EE Shopify Order Shipping Charges';
     DeleteAllowed = false;
     Editable = false;
     InsertAllowed = false;

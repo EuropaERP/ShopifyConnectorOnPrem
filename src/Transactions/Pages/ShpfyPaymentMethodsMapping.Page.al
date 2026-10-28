@@ -10,8 +10,8 @@ namespace EuropaERP.Integration.Shopify;
 /// </summary>
 page 98032 "Shpfy Payment Methods Mapping"
 {
-
-    Caption = 'Shopify Payment Methods Mapping';
+
+    Caption = 'EE Shopify Payment Methods Mapping';
     PageType = List;
     SourceTable = "Shpfy Payment Method Mapping";
     UsageCategory = None;

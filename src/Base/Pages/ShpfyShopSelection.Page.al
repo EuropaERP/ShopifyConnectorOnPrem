@@ -9,8 +9,8 @@ page 98042 "Shpfy Shop Selection"
 {
     PageType = List;
     SourceTable = "Shpfy Shop";
-    Editable = false;
-    Caption = 'Select a Shopify shop';
+    Editable = false;
+    Caption = 'EE Select a Shopify shop';
 
     layout
     {

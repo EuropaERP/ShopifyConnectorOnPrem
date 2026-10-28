@@ -11,8 +11,8 @@ using Microsoft.Sales.History;
 /// Page Shpfy Order Fulfillments (ID 98012).
 /// </summary>
 page 98012 "Shpfy Order Fulfillments"
-{
-    Caption = 'Shopify Completed Fulfillments';
+{
+    Caption = 'EE Shopify Completed Fulfillments';
     CardPageID = "Shpfy Order Fulfillment";
     DeleteAllowed = false;
     Editable = false;

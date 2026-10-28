@@ -10,8 +10,8 @@ namespace EuropaERP.Integration.Shopify;
 /// </summary>
 page 98066 "Shpfy Skipped Records"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Skipped Records';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Skipped Records';
     PageType = List;
     SourceTable = "Shpfy Skipped Record";
     UsageCategory = Lists;

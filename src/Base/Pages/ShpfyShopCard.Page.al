@@ -16,8 +16,8 @@ using System.Telemetry;
 /// Page Shpfy Shop Card (ID 98001).
 /// </summary>
 page 98001 "Shpfy Shop Card"
-{
-    Caption = 'Shopify Shop Card';
+{
+    Caption = 'EE Shopify Shop Card';
     PageType = Card;
     PromotedActionCategories = 'New,Process,Report,Related,Synchronization';
     SourceTable = "Shpfy Shop";

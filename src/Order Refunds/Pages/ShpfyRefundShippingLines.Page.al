@@ -6,8 +6,8 @@
 namespace EuropaERP.Integration.Shopify;
 
 page 98069 "Shpfy Refund Shipping Lines"
-{
-    Caption = 'Refund Shipping Lines';
+{
+    Caption = 'EE Refund Shipping Lines';
     PageType = List;
     SourceTable = "Shpfy Refund Shipping Line";
     Editable = false;

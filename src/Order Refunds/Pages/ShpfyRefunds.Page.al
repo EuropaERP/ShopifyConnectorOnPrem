@@ -7,8 +7,8 @@ namespace EuropaERP.Integration.Shopify;
 
 page 98047 "Shpfy Refunds"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Refunds';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Refunds';
     InsertAllowed = false;
     PageType = List;
     SourceTable = "Shpfy Refund Header";

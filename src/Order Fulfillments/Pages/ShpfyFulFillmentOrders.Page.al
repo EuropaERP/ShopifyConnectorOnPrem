@@ -7,8 +7,8 @@ namespace EuropaERP.Integration.Shopify;
 
 page 98041 "Shpfy Fulfillment Orders"
 {
-    ApplicationArea = All;
-    Caption = 'Fulfillment Orders';
+    ApplicationArea = All;
+    Caption = 'EE Fulfillment Orders';
     PageType = List;
     DeleteAllowed = false;
     Editable = false;

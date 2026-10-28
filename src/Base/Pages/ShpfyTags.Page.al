@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Tags (ID 98004).
 /// </summary>
 page 98004 "Shpfy Tags"
-{
-    Caption = 'Shopify Tags';
+{
+    Caption = 'EE Shopify Tags';
     PageType = List;
     SourceTable = "Shpfy Tag";
     UsageCategory = None;

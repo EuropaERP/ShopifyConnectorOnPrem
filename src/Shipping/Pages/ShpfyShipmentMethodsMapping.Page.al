@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Shipment Methods Mapping (ID 98029).
 /// </summary>
 page 98029 "Shpfy Shipment Methods Mapping"
-{
-    Caption = 'Shopify Shipment Methods';
+{
+    Caption = 'EE Shopify Shipment Methods';
     PageType = List;
     SourceTable = "Shpfy Shipment Method Mapping";
     UsageCategory = None;

@@ -10,8 +10,8 @@ namespace EuropaERP.Integration.Shopify;
 /// </summary>
 page 98071 "Shpfy Staff Mapping"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Staff Member Mapping';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Staff Member Mapping';
     DeleteAllowed = false;
     InsertAllowed = false;
     PageType = List;

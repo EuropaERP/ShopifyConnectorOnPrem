@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Metafields (ID 98063).
 /// </summary>
 page 98063 "Shpfy Metafields"
-{
-    Caption = 'Shopify Metafields';
+{
+    Caption = 'EE Shopify Metafields';
     Extensible = false;
     PageType = List;
     SourceTable = "Shpfy Metafield";

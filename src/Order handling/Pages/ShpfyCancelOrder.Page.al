@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Cancel Order (ID 98060).
 /// </summary>
 page 98060 "Shpfy Cancel Order"
-{
-    Caption = 'Shopify Cancel Order';
+{
+    Caption = 'EE Shopify Cancel Order';
     Editable = true;
     InsertAllowed = false;
     ModifyAllowed = true;

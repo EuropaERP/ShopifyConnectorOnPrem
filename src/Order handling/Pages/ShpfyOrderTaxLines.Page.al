@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Order Tax Lines (ID 98068).
 /// </summary>
 page 98068 "Shpfy Order Tax Lines"
-{
-    Caption = 'Shopify Order Tax Lines';
+{
+    Caption = 'EE Shopify Order Tax Lines';
     DeleteAllowed = false;
     Editable = false;
     InsertAllowed = false;

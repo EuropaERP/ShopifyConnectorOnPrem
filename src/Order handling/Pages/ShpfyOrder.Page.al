@@ -15,8 +15,8 @@ using Microsoft.Warehouse.Setup;
 /// Page Shpfy Order (ID 98013).
 /// </summary>
 page 98013 "Shpfy Order"
-{
-    Caption = 'Shopify Order';
+{
+    Caption = 'EE Shopify Order';
     DataCaptionFields = "Shopify Order No.";
     InsertAllowed = false;
     PageType = Document;

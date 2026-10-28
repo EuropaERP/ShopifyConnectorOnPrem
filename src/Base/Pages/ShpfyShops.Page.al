@@ -10,8 +10,8 @@ namespace EuropaERP.Integration.Shopify;
 /// </summary>
 page 98002 "Shpfy Shops"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Shops';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Shops';
     CardPageId = "Shpfy Shop Card";
     PageType = List;
     SourceTable = "Shpfy Shop";

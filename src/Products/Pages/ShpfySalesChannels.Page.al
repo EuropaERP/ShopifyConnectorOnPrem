@@ -7,8 +7,8 @@ namespace EuropaERP.Integration.Shopify;
 
 page 98067 "Shpfy Sales Channels"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Sales Channels';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Sales Channels';
     PageType = List;
     SourceTable = "Shpfy Sales Channel";
     InsertAllowed = false;

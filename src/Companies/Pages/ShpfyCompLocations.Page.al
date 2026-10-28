@@ -10,8 +10,8 @@ namespace EuropaERP.Integration.Shopify;
 /// </summary>
 page 98065 "Shpfy Comp. Locations"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Company Locations';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Company Locations';
     InsertAllowed = false;
     DeleteAllowed = false;
     PageType = List;

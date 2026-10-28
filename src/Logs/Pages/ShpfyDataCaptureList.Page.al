@@ -12,8 +12,8 @@ using System.Utilities;
 /// </summary>
 page 98018 "Shpfy Data Capture List"
 {
-
-    Caption = 'Shopify Data Capture List';
+
+    Caption = 'EE Shopify Data Capture List';
     PageType = List;
     SourceTable = "Shpfy Data Capture";
     SourceTableView = sorting("Entry No.") order(descending);

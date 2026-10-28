@@ -10,8 +10,8 @@ namespace EuropaERP.Integration.Shopify;
 /// </summary>
 page 98074 "Shpfy Market Catalogs"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Market Catalogs';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Market Catalogs';
     InsertAllowed = false;
     PageType = List;
     SourceTable = "Shpfy Catalog";

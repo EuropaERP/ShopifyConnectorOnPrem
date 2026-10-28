@@ -9,8 +9,8 @@ namespace EuropaERP.Integration.Shopify;
 /// Page Shpfy Log Entry Card (ID 98020).
 /// </summary>
 page 98020 "Shpfy Log Entry Card"
-{
-    Caption = 'Shopify Log Entry';
+{
+    Caption = 'EE Shopify Log Entry';
     DeleteAllowed = false;
     Description = 'Details of a log entry of the Synchronization between your Shopify store and Dynamics 365 Business Central.';
     Editable = false;

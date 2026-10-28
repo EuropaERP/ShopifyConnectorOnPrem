@@ -8,8 +8,8 @@ namespace EuropaERP.Integration.Shopify;
 page 98043 "Shpfy Products Overview"
 {
     PageType = List;
-    SourceTable = "Shpfy Product";
-    Caption = 'Available Shopify products';
+    SourceTable = "Shpfy Product";
+    Caption = 'EE Available Shopify products';
     Editable = false;
 
     layout

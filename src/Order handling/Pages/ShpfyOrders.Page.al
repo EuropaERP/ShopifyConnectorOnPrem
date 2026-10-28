@@ -13,8 +13,8 @@ using Microsoft.Sales.Document;
 /// </summary>
 page 98015 "Shpfy Orders"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Orders';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Orders';
     CardPageID = "Shpfy Order";
     Editable = false;
     InsertAllowed = false;

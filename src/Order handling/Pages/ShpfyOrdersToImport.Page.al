@@ -11,8 +11,8 @@ namespace EuropaERP.Integration.Shopify;
 page 98021 "Shpfy Orders to Import"
 {
 
-    ApplicationArea = All;
-    Caption = 'Shopify Orders to Import';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Orders to Import';
     PageType = List;
     SourceTable = "Shpfy Orders to Import";
     UsageCategory = Lists;

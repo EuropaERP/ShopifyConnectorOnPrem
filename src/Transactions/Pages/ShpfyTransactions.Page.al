@@ -12,8 +12,8 @@ using Microsoft.Sales.Receivables;
 /// </summary>
 page 98034 "Shpfy Transactions"
 {
-    ApplicationArea = All;
-    Caption = 'Shopify Transactions';
+    ApplicationArea = All;
+    Caption = 'EE Shopify Transactions';
     PageType = List;
     SourceTable = "Shpfy Order Transaction";
     UsageCategory = History;
