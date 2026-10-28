@@ -178,7 +178,7 @@ page 98034 "Shpfy Transactions"
                 Image = LedgerEntries;
                 ToolTip = 'View the customer ledger entries for the transaction.';
                 RunObject = Page "Customer Ledger Entries";
-                RunPageLink = "Shpfy Transaction Id" = field("Shopify Transaction Id");
+                RunPageLink = "EE Shopify Transaction Id" = field("Shopify Transaction Id");
             }
             action(SuggestShopifyPayments)
             {

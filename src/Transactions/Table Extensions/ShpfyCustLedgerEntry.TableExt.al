@@ -11,7 +11,7 @@ tableextension 98101 "Shpfy Cust. Ledger Entry" extends "Cust. Ledger Entry"
 {
     fields
     {
-        field(98000; "Shpfy Transaction Id"; BigInteger)
+        field(98000; "EE Shopify Transaction Id"; BigInteger)
         {
             Caption = 'Shopify Transaction Id';
             DataClassification = SystemMetadata;

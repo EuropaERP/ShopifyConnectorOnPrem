@@ -429,7 +429,7 @@ report 98018 "Shpfy Suggest Payments"
                     GenJournalLine."Applies-to Doc. Type" := GenJournalLine."Applies-to Doc. Type"::"Credit Memo";
                     GenJournalLine.Validate("Applies-to Doc. No.", TempSuggestPayment."Credit Memo No.");
                 end;
-                GenJournalLine."Shpfy Transaction Id" := TempSuggestPayment."Shpfy Transaction Id";
+                GenJournalLine."EE Shopify Transaction Id" := TempSuggestPayment."Shpfy Transaction Id";
                 GenJournalLine.SetSuppressCommit(false);
                 GenJournalLine.Insert(true);
 

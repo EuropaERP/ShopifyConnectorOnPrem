@@ -15,18 +15,18 @@ codeunit 98211 "Shpfy Suggest Payments"
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Gen. Jnl.-Post Line", 'OnAfterInitCustLedgEntry', '', false, false)]
     local procedure TransferTransactionIdOnAfterInitCustLedgEntry(var CustLedgerEntry: Record "Cust. Ledger Entry"; GenJournalLine: Record "Gen. Journal Line")
     begin
-        CustLedgerEntry."Shpfy Transaction Id" := GenJournalLine."Shpfy Transaction Id";
+        CustLedgerEntry."EE Shopify Transaction Id" := GenJournalLine."EE Shopify Transaction Id";
     end;
 
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Gen. Jnl.-Post Reverse", 'OnReverseCustLedgEntryOnBeforeModifyCustLedgerEntry', '', false, false)]
     local procedure ResetTransactionIdOnReverseCustLedgEntryOnBeforeModifyCustLedgerEntry(NewCustLedgerEntry: Record "Cust. Ledger Entry"; var CustLedgerEntry: Record "Cust. Ledger Entry")
     begin
-        CustLedgerEntry."Shpfy Transaction Id" := 0;
+        CustLedgerEntry."EE Shopify Transaction Id" := 0;
     end;
 
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Gen. Jnl.-Post Reverse", 'OnReverseCustLedgEntryOnBeforeInsertCustLedgEntry', '', false, false)]
     local procedure ResetTransactionIdOnReverseCustLedgEntryOnBeforeInsertCustLedgEntry(var NewCustLedgerEntry: Record "Cust. Ledger Entry"; CustLedgerEntry: Record "Cust. Ledger Entry"; var GenJnlPostLine: Codeunit "Gen. Jnl.-Post Line")
     begin
-        NewCustLedgerEntry."Shpfy Transaction Id" := 0;
+        NewCustLedgerEntry."EE Shopify Transaction Id" := 0;
     end;
 }

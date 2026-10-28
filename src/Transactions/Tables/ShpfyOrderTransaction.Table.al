@@ -270,7 +270,7 @@ table 98033 "Shpfy Order Transaction"
         {
             Caption = 'Used';
             FieldClass = FlowField;
-            CalcFormula = exist("Cust. Ledger Entry" where("Shpfy Transaction Id" = field("Shopify Transaction Id")));
+            CalcFormula = exist("Cust. Ledger Entry" where("EE Shopify Transaction Id" = field("Shopify Transaction Id")));
         }
         field(107; "Manual Payment Gateway"; Boolean)
         {
