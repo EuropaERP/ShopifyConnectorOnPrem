@@ -23,8 +23,8 @@
   "internalsVisibleTo": [],
   "resourceExposurePolicy": {
     "allowDebugging": true,
-    "allowDownloadingSource": true,
-    "includeSourceInSymbolFile": true
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
   },
   "application": "29.0.0.0",
   "target": "OnPrem",
