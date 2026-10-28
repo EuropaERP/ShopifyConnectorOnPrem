@@ -1275,6 +1275,7 @@ page 30101 "Shpfy Shop Card"
     trigger OnOpenPage()
     var
         FeatureTelemetry: Codeunit "Feature Telemetry";
+        EnvironmentInformation: Codeunit "Environment Information";
         AuthenticationMgt: Codeunit "Shpfy Authentication Mgt.";
         CommunicationMgt: Codeunit "Shpfy Communication Mgt.";
         ShopReview: Codeunit "Shpfy Shop Review";
