@@ -1,11 +1,8 @@
 ---
-agent: agent
-model: Claude Sonnet 5.5 (copilot)
+name: al-build
 description: 'Build and package AL extensions; hand deployment to a separately authorized step.'
-tools: [vscode, execute, read, agent, edit, search, web, todo, SShadowSdk.al-lsp-for-agents/bclsp_goToDefinition, SShadowSdk.al-lsp-for-agents/bclsp_hover, SShadowSdk.al-lsp-for-agents/bclsp_findReferences, SShadowSdk.al-lsp-for-agents/bclsp_prepareCallHierarchy, SShadowSdk.al-lsp-for-agents/bclsp_incomingCalls, SShadowSdk.al-lsp-for-agents/bclsp_outgoingCalls, SShadowSdk.al-lsp-for-agents/bclsp_codeLens, SShadowSdk.al-lsp-for-agents/bclsp_codeQualityDiagnostics, SShadowSdk.al-lsp-for-agents/bclsp_documentSymbols, SShadowSdk.al-lsp-for-agents/bclsp_symbolRelations, SShadowSdk.al-lsp-for-agents/bclsp_inspectPage, al/al_symbolsearch, al/al_getdiagnostics, al/al_getpackagedependencies, al/al_compile, al/al_build, al/al_downloadsymbols]
-
+disable-model-invocation: true
 ---
-
 Query AL and compile/build/restore only the authorized App/Test scope. Publication and authentication are separate human steps.
 
 The Chat contract governs tool availability even when older skills describe broader tools.

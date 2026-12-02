@@ -1,10 +1,8 @@
 ---
-agent: agent
-model: Claude Sonnet 5.5 (copilot)
+name: al-initialize
 description: 'Initialize AL development environment and workspace for Business Central.'
-tools: [vscode, execute, read, agent, edit, search, web, 'github/*', 'microsoft-docs/*', 'upstash/context7/*', al/al_addproject, al/al_symbolsearch, al/al_getdiagnostics, al/al_getpackagedependencies, todo, SShadowSdk.al-lsp-for-agents/bclsp_goToDefinition, SShadowSdk.al-lsp-for-agents/bclsp_hover, SShadowSdk.al-lsp-for-agents/bclsp_findReferences, SShadowSdk.al-lsp-for-agents/bclsp_prepareCallHierarchy, SShadowSdk.al-lsp-for-agents/bclsp_incomingCalls, SShadowSdk.al-lsp-for-agents/bclsp_outgoingCalls, SShadowSdk.al-lsp-for-agents/bclsp_codeLens, SShadowSdk.al-lsp-for-agents/bclsp_codeQualityDiagnostics, SShadowSdk.al-lsp-for-agents/bclsp_documentSymbols, SShadowSdk.al-lsp-for-agents/bclsp_symbolRelations, SShadowSdk.al-lsp-for-agents/bclsp_inspectPage, al/al_downloadsymbols]
+disable-model-invocation: true
 ---
-
 Query AL and restore only explicitly approved dependencies. Do not compile, publish or change authentication in this setup workflow.
 
 The Chat contract governs tool availability even when older skills describe broader tools.

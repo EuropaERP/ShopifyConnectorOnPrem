@@ -1,10 +1,8 @@
 ---
-agent: agent
-model: Claude Sonnet 5.5 (copilot)
+name: al-memory-create
 description: "Generate or update memory.md file tracking decisions, changes, and learnings throughout project development for continuity across sessions"
-tools: [read/problems, edit, search/changes, 'markitdown/*', 'upstash/context7/*', todo, read/readFile]
+disable-model-invocation: true
 ---
-
 Coordinate and consume evidence; do not execute AL providers.
 
 The Chat contract governs tool availability even when older skills describe broader tools.
