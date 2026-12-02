@@ -33,6 +33,22 @@ This app is a fork of Microsoft Shopify Connector (W1 App) with minimal changes 
 - API key/secret must come from your Shopify custom app configuration.
 - If token refresh fails after long inactivity, reconnect the shop.
 
+## Publisher Links Before Marketplace Submission
+
+The following optional `app.json` properties were removed because the publisher
+does not yet have suitable URLs. Add valid URLs before Marketplace submission:
+
+- `privacyStatement`: the app's privacy statement.
+- `EULA`: the app's license terms.
+- `help`: app help and troubleshooting.
+- `url`: the publisher or product website.
+- `contextSensitiveHelpUrl`: the base URL for context-sensitive app help.
+
+Until the help URLs are configured, users cannot rely on the app's former
+Microsoft help links for app-specific guidance. See Microsoft's
+[app.json property reference](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files)
+for the Marketplace requirements and context-sensitive help URL format.
+
 ## Migration From Legacy Seal Connector
 
 Recommended migration order:
