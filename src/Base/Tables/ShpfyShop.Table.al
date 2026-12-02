@@ -971,13 +971,19 @@ table 98002 "Shpfy Shop"
             DataClassification = SystemMetadata;
             InitValue = true;
         }
-        field(210; "OnPrem API Key"; Text[250])
+        field(210; "Can Access Staff Members"; Boolean)
+        {
+            Caption = 'Can Access Staff Members';
+            ToolTip = 'Specifies whether the connected Shopify store permits access to staff-member data.';
+            DataClassification = SystemMetadata;
+        }
+        field(98000; "OnPrem API Key"; Text[250])
         {
             Caption = 'OnPrem API Key';
             ToolTip = 'Specifies the Shopify custom app API key used for OAuth in on-premises environments.';
             DataClassification = SystemMetadata;
         }
-        field(211; "OnPrem API Secret"; Text[250])
+        field(98001; "OnPrem API Secret"; Text[250])
         {
             Caption = 'OnPrem API Secret';
             ToolTip = 'Specifies the Shopify custom app API secret used for OAuth in on-premises environments.';
@@ -1173,6 +1179,9 @@ table 98002 "Shpfy Shop"
             if JItem.IsObject then
                 Rec.Validate("Advanced Shopify Plan", JsonHelper.GetValueAsBoolean(JItem, 'shopifyPlus') or
                                                 (JsonHelper.GetValueAsText(JItem, 'publicDisplayName') in ['Plus Trial', 'Development', 'Advanced']));
+        Rec."Can Access Staff Members" := false;
+        if Rec."Advanced Shopify Plan" then
+            Rec."Can Access Staff Members" := CommunicationMgt.CheckGraphQLAccess("Shpfy GraphQL Type"::Base_CheckStaffMemberAccess, 'staffMembers');
         Rec."Weight Unit" := ConvertToWeightUnit(JsonHelper.GetValueAsText(JResponse, 'data.shop.weightUnit'));
     end;
 

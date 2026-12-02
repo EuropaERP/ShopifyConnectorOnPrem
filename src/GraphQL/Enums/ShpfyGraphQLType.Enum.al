@@ -624,4 +624,8 @@ enum 98011 "Shpfy GraphQL Type"
     {
         Caption = 'Get Next Refund Exchange Lines';
     }
+    value(154; Base_CheckStaffMemberAccess)
+    {
+        Caption = 'Check Staff Member Access';
+    }
 }

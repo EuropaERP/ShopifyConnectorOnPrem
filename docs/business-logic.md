@@ -36,6 +36,10 @@ Price sync can run independently of the full product sync via the `OnlyUpdatePri
 
 The product body HTML is assembled from BC data by `CreateProductBody()` in the export codeunit -- it concatenates extended text, marketing text, and item attributes into an HTML structure. Events fire before and after this assembly (`OnBeforeCreateProductBodyHtml`, `OnAfterCreateProductBodyHtml`), allowing extensions to customize the output.
 
+When adding a variant to an existing Shopify product, the export reuses a
+consistent Option 1 name from its existing variants. If no unambiguous name
+is available, it defaults to `Variant`.
+
 When a BC item is added to Shopify, `ShpfyCreateProduct` sets the product status through `ICreateProductStatusValue`. The built-in choices are Active, Draft, and Unlisted; all three feed the same product creation flow and convert to Shopify's uppercase GraphQL status value.
 
 *Updated: 2026-07-29 -- Unlisted added to the product creation status flow*
@@ -80,9 +84,9 @@ Order processing is the most complex flow in the connector. It spans multiple co
 
 ### Import
 
-`ShpfyImportOrder.Codeunit.al` takes an order from the staging table and creates the full Order Header and Order Lines. It parses the GraphQL response to populate all address blocks, financial fields (in both currencies), customer IDs, discount codes, attributes, tax lines, and risk assessments. Order line GraphQL paging now requests 10 line items per page. Staff member handling during order import is gated by the Shop's `"Advanced Shopify Plan"` flag (true for Plus, Plus Trial, Development, and Advanced plans). The `OnAfterImportShopifyOrderHeader` and `OnAfterCreateShopifyOrderAndLines` events fire after import.
+`ShpfyImportOrder.Codeunit.al` takes an order from the staging table and creates the full Order Header and Order Lines. It parses the GraphQL response to populate all address blocks, financial fields (in both currencies), customer IDs, discount codes, attributes, tax lines, and risk assessments. Order line GraphQL paging now requests 10 line items per page. Staff member handling is gated by the Shop's `"Can Access Staff Members"` flag. During settings refresh the connector probes access for plans considered eligible; an explicit access denial disables staff queries, while other GraphQL errors remain errors. The `OnAfterImportShopifyOrderHeader` and `OnAfterCreateShopifyOrderAndLines` events fire after import.
 
-*Updated: 2026-04-08 -- Staff member gating moved from B2B Enabled to Advanced Shopify Plan*
+*Updated: 2026-12-01 -- Staff access checked independently of the plan name*
 
 *Updated: 2026-07-29 -- Order line import page size raised to 10*
 
@@ -158,6 +162,11 @@ The `IDocumentSource` interface determines which Shopify document (return or ref
 Refund lines carry a `"Restock Type"` that affects inventory: Return means items go back to stock, Cancel means they were never shipped, NoRestock is purely financial. Lines with non-restock types are mapped to G/L accounts (`"Refund Acc. non-restock Items"`) instead of item lines on the credit memo.
 
 For return-with-exchange cases, order import fetches exchange line items from the order's returns and flags the matching Shopify order lines as exchange items. Because Shopify adds the exchange line to an order that BC may already have processed, those exchange lines are also excluded from the processed-order conflict check, so a legitimate exchange no longer raises a spurious "already processed / edition received" error on the order. Sales document creation excludes the flagged order lines from the original invoice. Refund import then fetches the refund's return exchange lines and creates synthetic negative-quantity refund lines, so the credit memo offsets the exchange item without adding a balancing refund-account line. When the kept exchange item is more expensive than the returned item, Shopify floors the refund at 0 (the customer pays the difference), so the returned (+qty) and exchange (-qty) item lines net to a negative credit-memo total; that net is left to stand -- no balancing refund-account line is added to force the total back up to the floored refund amount.
+
+For an unverified POS return, an exchange gift card is instead kept on the
+sales invoice; refund import removes any previously created synthetic offset
+for it. Refund shipping lines use the shop or presentment amounts according to
+the order's processed currency handling.
 
 *Updated: 2026-08-14 -- Exchange lines excluded from processed-order conflict detection; no balancing line for more-expensive exchange items*
 

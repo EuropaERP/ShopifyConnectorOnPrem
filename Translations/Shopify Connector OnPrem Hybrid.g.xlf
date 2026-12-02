@@ -4383,6 +4383,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Shpfy Shop - Field Bulk Operation Webhook User Id - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2860632388 - Field 1432591303 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the connected Shopify store permits access to staff-member data.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Shpfy Shop - Field Can Access Staff Members - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2860632388 - Field 1432591303 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Can Access Staff Members</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Shpfy Shop - Field Can Access Staff Members - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2860632388 - Field 2256377146 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies whether Business Central can update companies when synchronizing to Shopify.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -6252,6 +6262,11 @@
           <source>Request length exceeded Shopify API limit.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - NamedType QueryParamTooLongErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3550761784 - Method 1955134453 - NamedType 3695722559" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The response from Shopify did not contain the expected %1 data.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = GraphQL field name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Shpfy Communication Mgt. - Method CheckGraphQLAccess - NamedType InvalidAccessCheckResponseErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3550761784 - Method 2453499666 - NamedType 1006015826" size-unit="char" translate="yes" xml:space="preserve">
           <source>Error(s) on Shopify:\ \%1</source>
@@ -15632,6 +15647,11 @@
           <source>Shopify GraphQL Type</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Shpfy GraphQL Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1984319471 - EnumValue 4210198922 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check Staff Member Access</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Shpfy GraphQL Type - EnumValue Base_CheckStaffMemberAccess - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 1984319471 - EnumValue 2064897914 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Create Webhook Subscription</source>

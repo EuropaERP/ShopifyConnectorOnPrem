@@ -32,6 +32,13 @@ This app is a fork of Microsoft Shopify Connector (W1 App) with minimal changes 
 - Shopify URL must be the internal myshopify URL, not storefront domain.
 - API key/secret must come from your Shopify custom app configuration.
 - If token refresh fails after long inactivity, reconnect the shop.
+- The OnPrem API key and secret fields use Shop field IDs 98000 and 98001,
+  respectively, to separate them from upstream fields. This does not guarantee
+  that future upstream changes cannot use the same IDs.
+- These fields previously used IDs 210 and 211. No credential migration is
+  provided: existing installations must be reinstalled and their shops
+  reconfigured. Reinstallation may remove app data. Do not use this change as
+  a data-preserving upgrade; back up any data that must be retained.
 
 ## Publisher Links Before Marketplace Submission
 
