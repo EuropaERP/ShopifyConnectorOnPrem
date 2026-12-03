@@ -1,6 +1,6 @@
 # Shopify Connector OnPrem Hybrid Setup
 
-This app is a fork of Microsoft Shopify Connector (W1 App) with minimal changes for OnPrem OAuth credentials.
+This app is a fork of Microsoft Shopify Connector (W1 App) with changes for OnPrem OAuth credentials.
 
 ## What Changed
 
